@@ -1,0 +1,97 @@
+# Roman real-space LCDM 3x2pt: Limber vs baseline, EE2-box vs DES Y6 priors (version 2, mean-based bias)
+# task roman-desy6-vs-ee2box-contours-20261212 v2; produced by plot.py / plot.ipynb (identical code)
+# getdist 1.6.2, numpy 1.26.3, scipy 1.12.0, matplotlib 3.10.1; settings {'ignore_rows': 0.3, 'contours': [0.68, 0.95]}
+# fiducial omegam 0.316 sigma8 0.81164266 S8 0.833005
+# S8 = sigma8*(omegam/0.3)**0.5 ; FoM = 1/sqrt(det Cov) from weighted post-burn-in samples (Cov / sum w)
+
+[chains]
+# key label | N_rows_total N_rows_after_burnin sum_weights | FoM(om,S8) FoM(om,sigma8) | mean_om sd_om mean_S8 sd_S8 mean_sigma8 sd_sigma8 corr(om,S8)
+A "Baseline, EE2-box priors" | 638833 447183 510575.0 | 29129.9674 29912.5102 | 0.317719 0.009406 0.832841 0.004504 0.809512 0.010060 0.5859
+B "Limber, EE2-box priors" | 453513 317459 362680.0 | 30848.1455 31314.3525 | 0.311014 0.009133 0.831521 0.004524 0.816889 0.009881 0.6201
+C "Baseline, DES Y6 priors" | 442621 309835 354623.0 | 28349.1643 29130.3926 | 0.313874 0.009894 0.829896 0.004357 0.811610 0.010893 0.5747
+D "Limber, DES Y6 priors" | 561787 393251 450098.0 | 30542.6964 30835.9287 | 0.308227 0.009317 0.829660 0.004264 0.818756 0.010542 0.5663
+
+[per_chain_fom]
+# key file N_rows_total N_rows_after_burnin sum_weights FoM(om,S8) FoM(om,sigma8) mean_om mean_S8
+A 1.txt 87306 61114 69829.0 29300.6525 30146.7702 0.318458 0.832825
+A 2.txt 165729 116010 132630.0 30119.5860 30955.5621 0.317230 0.832957
+A 3.txt 85718 60003 68646.0 26922.5243 27474.5139 0.318103 0.832864
+A 4.txt 300080 210056 239470.0 29396.9512 30233.8581 0.317665 0.832774
+B 1.txt 113456 79419 90821.0 31808.7261 32320.1944 0.310320 0.831375
+B 2.txt 113173 79221 90543.0 30160.5737 30530.5614 0.310786 0.831626
+B 3.txt 113364 79355 90557.0 31175.6441 31659.5504 0.311320 0.831542
+B 4.txt 113520 79464 90759.0 30755.3228 31247.2768 0.311629 0.831542
+C 1.txt 105335 73735 84396.0 27449.3918 28367.0984 0.314006 0.829837
+C 2.txt 104280 72996 83557.0 30553.4623 31479.3993 0.312973 0.829227
+C 3.txt 110079 77055 88111.0 28222.4065 29073.1848 0.314751 0.830215
+C 4.txt 122927 86049 98559.0 28644.7329 29285.5412 0.313740 0.830230
+D 1.txt 69944 48961 55979.0 32035.6177 32066.2922 0.309176 0.829719
+D 2.txt 140698 98489 112600.0 29730.3469 29954.7215 0.307232 0.828967
+D 3.txt 177326 124128 142143.0 31516.8719 32015.6196 0.307839 0.830167
+D 4.txt 173819 121673 139376.0 30870.1448 31041.0684 0.309047 0.829679
+# key | FoM(om,S8): min max mean sd (max-min)/combined | FoM(om,sigma8): min max mean sd (max-min)/combined
+A | 26922.5 30119.6 28934.9 1390.5 0.1098 | 27474.5 30955.6 29702.7 1529.0 0.1164
+B | 30160.6 31808.7 30975.1 694.5 0.0534 | 30530.6 32320.2 31439.4 749.9 0.0572
+C | 27449.4 30553.5 28717.5 1320.3 0.1095 | 28367.1 31479.4 29551.3 1344.0 0.1068
+D | 29730.3 32035.6 31038.2 993.8 0.0755 | 29954.7 32066.3 31269.4 995.4 0.0685
+
+[fom_changes_percent]
+# comparison dFoM(om,S8)[%] dFoM(om,sigma8)[%]
+Limber_vs_Baseline_EE2box +5.898 +4.686
+Limber_vs_Baseline_DESY6 +7.738 +5.855
+DESY6_vs_EE2box_Baseline -2.680 -2.615
+DESY6_vs_EE2box_Limber -0.990 -1.528
+
+[bias_significance]  MAIN METRIC: n = sqrt(2) erfinv(1 - exp(-r^2/2)), r^2 = dmu^T C_ref^-1 dmu,
+#   dmu = mean_test - mean_ref in (omegam, S8), C_ref = weighted Cov(omegam, S8) of the reference chain, ignore_rows 0.3
+#   n = 1 <=> 68.3% enclosed for a Gaussian posterior. r = outdated Mahalanobis distance (not coverage-calibrated)
+# kind case test reference | dmu_om dmu_S8 | n[sigma] P_enclosed | r_outdated r^2
+main "B vs A" B A | -0.006706 -0.001320 | 0.2970 0.233542 | 0.729349 0.53195018
+main "D vs C" D C | -0.005647 -0.000236 | 0.2489 0.196552 | 0.661578 0.43768521
+reverse "A vs B" A B | +0.006706 +0.001320 | 0.3222 0.252705 | 0.763276 0.58258997
+reverse "C vs D" C D | +0.005647 +0.000236 | 0.2754 0.217014 | 0.699486 0.48928129
+fiducial "fiducial vs A" fiducial A | -0.001719 +0.000165 | 0.0400 0.031897 | 0.254625 0.06483406
+fiducial "fiducial vs B" fiducial B | +0.004986 +0.001484 | 0.1745 0.138545 | 0.546136 0.29826502
+fiducial "fiducial vs C" fiducial C | +0.002126 +0.003109 | 0.3141 0.246567 | 0.752483 0.56623028
+fiducial "fiducial vs D" fiducial D | +0.007773 +0.003345 | 0.4437 0.342764 | 0.916200 0.83942283
+# v1 consistency: max |FoM - v1| = 4.8e-05, max |r^2 - v1| = 3.8e-09 -> PASS
+
+[old_notebook_reproduction]  ignore_rows 0.2, posterior means, metric C0 = Cov_A(om,S8)
+C0 [8.891525668504774e-05, 2.5085342708655008e-05, 2.5085342708655008e-05, 2.033374743217068e-05]
+Baseline chi2_bias = 0.06279321 significance = 0.25058573 sigma (vs fiducial)
+Limber   chi2_bias = 0.53261233 significance = 0.72980294 sigma (vs A mean)
+printed: C0 [8.89152567e-05, 2.50853427e-05, 2.50853427e-05, 2.03337474e-05] chi2 [0.06279321, 0.53261233] sigma [0.25058573, 0.72980294]
+max |diff|/half-last-digit: C0 0.643 chi2 0.654 sigma 0.538 -> PASS
+
+######## NOT USED: peak-based DES Y6 metric (version 1, superseded; not the bias significance) ########
+[not_used_peak_based_Y6__peaks_and_grids]
+# key peak_om peak_S8 nx ny dx dy smooth_scale_2D fine_bins_2D
+A 0.317360 0.832623 256 256 3.473e-04 1.716e-04 -1.0 256
+B 0.311147 0.831832 256 256 3.290e-04 1.733e-04 -1.0 256
+C 0.311422 0.829577 256 256 3.796e-04 1.629e-04 -1.0 256
+D 0.307590 0.829327 256 256 3.259e-04 1.544e-04 -1.0 256
+[not_used_peak_based_Y6__bias]  n = sqrt(2) erfinv(P), P = enclosed by the reference contour through the point
+# kind case reference point_om point_S8 | P_direct n_direct n_rawsum | n_Y6 dmin_Y6 n_Y6_literal_fmin0.01 | n_Y6-n_direct
+main "B peak in A" A 0.311147 0.831832 | 0.230983 0.2937 0.2938 | 0.2940 2.90e-12 0.2940 | +0.0003
+main "D peak in C" C 0.307590 0.829327 | 0.112521 0.1415 0.1417 | 0.1417 5.01e-13 0.1417 | +0.0002
+reverse "A peak in B" B 0.317360 0.832623 | 0.251299 0.3204 0.3204 | 0.3204 6.46e-13 0.3204 | +0.0000
+reverse "C peak in D" D 0.311422 0.829577 | 0.102011 0.1282 0.1284 | 0.1284 9.74e-13 0.1284 | +0.0001
+fiducial "fiducial in A" A 0.316000 0.833005 | 0.033429 0.0419 0.0422 | 0.0427 1.07e-12 0.0428 | +0.0008
+fiducial "fiducial in C" C 0.316000 0.833005 | 0.243098 0.3096 0.3097 | 0.3096 2.67e-12 0.3096 | +0.0001
+fiducial "fiducial in B" B 0.316000 0.833005 | 0.144173 0.1817 0.1818 | 0.1819 1.27e-12 0.1819 | +0.0002
+fiducial "fiducial in D" D 0.316000 0.833005 | 0.370085 0.4818 0.4820 | 0.4819 5.75e-13 0.4819 | +0.0001
+# max |n_Y6 - n_direct| = 0.0008 (criterion 0.02); max contour-point distance 2.9e-12
+[not_used_peak_based_Y6__gaussian_test]  synthetic 2D Gaussian (cov of A), 500000 samples
+# d_mahalanobis n_true n_direct n_Y6 n_rawsum
+0.5 0.1478 0.1463 0.1466 0.1464
+1.0 0.5150 0.5167 0.5168 0.5168
+1.5152 1.0000 1.0070 1.0070 1.0072
+2.0 1.4934 1.5050 1.5048 1.5051
+2.5 2.0147 2.0168 2.0159 2.0168
+######## end of NOT USED section ########
+
+[provenance]
+/project/chihway/junzhou/cocoa_approx main cf50828d2f16eb3a55384a1059f2ae556191ed44 porcelain=2
+/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real main 34e83322e81c4af13dc29ce07589298972de6961 porcelain=63
+/project/chihway/junzhou/cocoa_caslake HEAD ecab624dc1319952eaf1e3ab138b53c3df2d57b3 porcelain=8
+/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real main a333e380380f1096b30e029520306085e1a383d3 porcelain=103
