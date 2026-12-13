@@ -1,0 +1,6545 @@
+{
+ "bias": {
+  "lsst_fourier": {
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.00527023863896986,
+      -0.0015568151203190217
+     ],
+     "n_fwd": 0.7354650884593948,
+     "n_rev": 0.852459643696999,
+     "r_old": 1.2426331286772756,
+     "r_rev": 1.364923707364845
+    },
+    "0.3": {
+     "dmu": [
+      -0.005243705619802308,
+      -0.0015235909374942125
+     ],
+     "n_fwd": 0.7107084605127539,
+     "n_rev": 0.8610286210712679,
+     "r_old": 1.2162923688973375,
+     "r_rev": 1.3737573912893948
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      -0.008028726214286797,
+      -0.0013179731321689703
+     ],
+     "n_fwd": 1.4606132307385014,
+     "n_rev": 1.6445160283164484,
+     "r_old": 1.9682976396859555,
+     "r_rev": 2.145641523220146
+    },
+    "0.3": {
+     "dmu": [
+      -0.008067945237049234,
+      -0.0013057833072184222
+     ],
+     "n_fwd": 1.4422451796252633,
+     "n_rev": 1.6630968775758475,
+     "r_old": 1.9505101726429928,
+     "r_rev": 2.1634967930500113
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.012526395120155853,
+      -0.0016843872430297724
+     ],
+     "n_fwd": 2.669071194705217,
+     "n_rev": 3.0019241870190707,
+     "r_old": 3.1237158765153543,
+     "r_rev": 3.4411910895581435
+    },
+    "0.3": {
+     "dmu": [
+      -0.012525818308812664,
+      -0.001678876600811896
+     ],
+     "n_fwd": 2.6212426246893785,
+     "n_rev": 3.0534948267424213,
+     "r_old": 3.078131420249297,
+     "r_rev": 3.490426483962242
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      -0.009283762761420067,
+      -0.0013057031836246624
+     ],
+     "n_fwd": 1.8121391376207483,
+     "n_rev": 2.0952769915706573,
+     "r_old": 2.3064103905695315,
+     "r_rev": 2.5768890424890536
+    },
+    "0.3": {
+     "dmu": [
+      -0.0092467157265127,
+      -0.001293475484942297
+     ],
+     "n_fwd": 1.7679560919582926,
+     "n_rev": 2.1048277782624054,
+     "r_old": 2.264095386413131,
+     "r_rev": 2.585998375101392
+    }
+   }
+  },
+  "lsst_real": {
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.0040427902509208025,
+      -0.0019879132831039925
+     ],
+     "n_fwd": 0.4954928912141868,
+     "n_rev": 0.5164140687982608,
+     "r_old": 0.9773730577029875,
+     "r_rev": 1.0015917064417048
+    },
+    "0.3": {
+     "dmu": [
+      -0.004545696784839903,
+      -0.0019076210632953394
+     ],
+     "n_fwd": 0.580804484594799,
+     "n_rev": 0.5709649177614168,
+     "r_old": 1.074589296305947,
+     "r_rev": 1.06357192675519
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      -0.007853595453825024,
+      -0.0009154669303870211
+     ],
+     "n_fwd": 1.2737248228044173,
+     "n_rev": 1.0490717977792767,
+     "r_old": 1.7864644134573986,
+     "r_rev": 1.564405434123215
+    },
+    "0.3": {
+     "dmu": [
+      -0.008308360992149155,
+      -0.0009217624476627329
+     ],
+     "n_fwd": 1.3903206540569255,
+     "n_rev": 1.1526382070470138,
+     "r_old": 1.9001373814321196,
+     "r_rev": 1.6673726682205061
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.012370656093334764,
+      -0.0019814821090978763
+     ],
+     "n_fwd": 2.291585437677788,
+     "n_rev": 2.0197265743380397,
+     "r_old": 2.764025696164365,
+     "r_rev": 2.5048053717422194
+    },
+    "0.3": {
+     "dmu": [
+      -0.012840336133827845,
+      -0.0019656882796109665
+     ],
+     "n_fwd": 2.4274197109757547,
+     "n_rev": 2.157599811059757,
+     "r_old": 2.8934485638842955,
+     "r_rev": 2.6363204818973625
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      -0.009082365165369866,
+      -0.0011738597058440492
+     ],
+     "n_fwd": 1.5492890893497318,
+     "n_rev": 1.3997084318356556,
+     "r_old": 2.053965700706034,
+     "r_rev": 1.9092548934894593
+    },
+    "0.3": {
+     "dmu": [
+      -0.009592066895376505,
+      -0.0011125912587970355
+     ],
+     "n_fwd": 1.689842864483908,
+     "n_rev": 1.501304585528084,
+     "r_old": 2.189181757865688,
+     "r_rev": 2.007648930556183
+    }
+   }
+  },
+  "roman_fourier": {
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.0034885448747149495,
+      -0.0024147720062644984
+     ],
+     "n_fwd": 0.18363296077216273,
+     "n_rev": 0.20317232203515012,
+     "r_old": 0.5611973192262429,
+     "r_rev": 0.5925270639471202
+    },
+    "0.3": {
+     "dmu": [
+      -0.003582465694766779,
+      -0.002416522407528432
+     ],
+     "n_fwd": 0.18386380541056835,
+     "n_rev": 0.20048010274557326,
+     "r_old": 0.5615749796120395,
+     "r_rev": 0.5882833252043489
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      -0.005828283628883157,
+      -0.0012224072484099402
+     ],
+     "n_fwd": 0.31445760034229375,
+     "n_rev": 0.3437408615803129,
+     "r_old": 0.7529404319069221,
+     "r_rev": 0.7915623653319134
+    },
+    "0.3": {
+     "dmu": [
+      -0.005843294977666558,
+      -0.0012131902494340041
+     ],
+     "n_fwd": 0.31760503907927284,
+     "n_rev": 0.349548789444601,
+     "r_old": 0.7571480051020899,
+     "r_rev": 0.7990903719330014
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.00906483858862478,
+      -0.002567175084946194
+     ],
+     "n_fwd": 0.6257793430726193,
+     "n_rev": 0.706599512015429,
+     "r_old": 1.1243913372846708,
+     "r_rev": 1.2119025113115696
+    },
+    "0.3": {
+     "dmu": [
+      -0.00914311360334541,
+      -0.0026480286984597035
+     ],
+     "n_fwd": 0.6324892560196291,
+     "n_rev": 0.7122099336750223,
+     "r_old": 1.1317483584762706,
+     "r_rev": 1.2178951834304472
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      -0.005777768858462651,
+      -0.001176509279600002
+     ],
+     "n_fwd": 0.312122690676512,
+     "n_rev": 0.3468556650077692,
+     "r_old": 0.7498097844669206,
+     "r_rev": 0.7956047887548071
+    },
+    "0.3": {
+     "dmu": [
+      -0.005803636368706899,
+      -0.0011477050770806185
+     ],
+     "n_fwd": 0.31806729890748603,
+     "n_rev": 0.3500214849547448,
+     "r_old": 0.7577647683909641,
+     "r_rev": 0.7997012523345921
+    }
+   }
+  },
+  "roman_real": {
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.004070405461154447,
+      -0.002722292571032736
+     ],
+     "n_fwd": 0.21499278819378054,
+     "n_rev": 0.23612010336461733,
+     "r_old": 0.610906179924406,
+     "r_rev": 0.6428167678847125
+    },
+    "0.3": {
+     "dmu": [
+      -0.0042078128763072264,
+      -0.0026973574772429787
+     ],
+     "n_fwd": 0.214796125180563,
+     "n_rev": 0.23552508146236908,
+     "r_old": 0.6106036498119258,
+     "r_rev": 0.6419332543339586
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      -0.006759918279538313,
+      -0.0014095360439549953
+     ],
+     "n_fwd": 0.2973431962555893,
+     "n_rev": 0.3258343654222015,
+     "r_old": 0.7298029397997671,
+     "r_rev": 0.7680829439499279
+    },
+    "0.3": {
+     "dmu": [
+      -0.006705618570195804,
+      -0.0013195854438576848
+     ],
+     "n_fwd": 0.2970108587141576,
+     "n_rev": 0.32220789393009724,
+     "r_old": 0.7293491495929446,
+     "r_rev": 0.7632758151292754
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      -0.008794883729914993,
+      -0.0033220045614207327
+     ],
+     "n_fwd": 0.4813624647834728,
+     "n_rev": 0.5212038447208491,
+     "r_old": 0.9608585509083407,
+     "r_rev": 1.0070993209181913
+    },
+    "0.3": {
+     "dmu": [
+      -0.009455571332648738,
+      -0.003409601362972303
+     ],
+     "n_fwd": 0.5381112481023118,
+     "n_rev": 0.5801815488477421,
+     "r_old": 1.026435798579406,
+     "r_rev": 1.0738931578919113
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      -0.006583864857445276,
+      -0.0015710930226650044
+     ],
+     "n_fwd": 0.27767982842306743,
+     "n_rev": 0.3175713701436154,
+     "r_old": 0.7026373894453182,
+     "r_rev": 0.7571030709164189
+    },
+    "0.3": {
+     "dmu": [
+      -0.006562895094715748,
+      -0.0015241939335133292
+     ],
+     "n_fwd": 0.2780363813009265,
+     "n_rev": 0.3108486175335636,
+     "r_old": 0.70313592410417,
+     "r_rev": 0.7480981307661086
+    }
+   }
+  }
+ },
+ "candidates_old_r": {
+  "lsst_fourier": [
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 0.11,
+    "quantity": "Baseline mean vs fiducial",
+    "r_old": 0.1482911056333228,
+    "r_old_2dp": "0.15",
+    "test_version": null
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 1.97,
+    "quantity": "bias Limber",
+    "r_old": 2.2247985509148784,
+    "r_old_2dp": "2.22",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 1.97,
+    "quantity": "bias Limber",
+    "r_old": 1.8292100739622976,
+    "r_old_2dp": "1.83",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 2.31,
+    "quantity": "bias noRSD",
+    "r_old": 2.772952481864954,
+    "r_old_2dp": "2.77",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 2.31,
+    "quantity": "bias noRSD",
+    "r_old": 2.074048545229714,
+    "r_old_2dp": "2.07",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 1.24,
+    "quantity": "bias HMCode",
+    "r_old": 1.5751482577383122,
+    "r_old_2dp": "1.58",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 1.24,
+    "quantity": "bias HMCode",
+    "r_old": 1.3375997789688885,
+    "r_old_2dp": "1.34",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 3.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 3.619524893955032,
+    "r_old_2dp": "3.62",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 3.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 2.7710095700704214,
+    "r_old_2dp": "2.77",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.11,
+    "quantity": "Baseline mean vs fiducial",
+    "r_old": 0.11143645309668102,
+    "r_old_2dp": "0.11",
+    "test_version": null
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 1.97,
+    "quantity": "bias Limber",
+    "r_old": 2.2796997803771912,
+    "r_old_2dp": "2.28",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 1.97,
+    "quantity": "bias Limber",
+    "r_old": 1.9682976396859555,
+    "r_old_2dp": "1.97",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 2.31,
+    "quantity": "bias noRSD",
+    "r_old": 3.2998032982556613,
+    "r_old_2dp": "3.30",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 2.31,
+    "quantity": "bias noRSD",
+    "r_old": 2.3064103905695315,
+    "r_old_2dp": "2.31",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 1.24,
+    "quantity": "bias HMCode",
+    "r_old": 2.8211194121827448,
+    "r_old_2dp": "2.82",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 1.24,
+    "quantity": "bias HMCode",
+    "r_old": 1.2426331286772756,
+    "r_old_2dp": "1.24",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 3.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 4.935271204274442,
+    "r_old_2dp": "4.94",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 3.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 3.1237158765153543,
+    "r_old_2dp": "3.12",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc"
+   }
+  ],
+  "lsst_real": [
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.07,
+    "quantity": "Baseline mean vs fiducial",
+    "r_old": 0.07209787792077316,
+    "r_old_2dp": "0.07",
+    "test_version": null
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 1.79,
+    "quantity": "bias Limber",
+    "r_old": 1.7864644134573986,
+    "r_old_2dp": "1.79",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 2.05,
+    "quantity": "bias noRSD",
+    "r_old": 2.053965700706034,
+    "r_old_2dp": "2.05",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_noRSD_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.98,
+    "quantity": "bias HMCode",
+    "r_old": 0.9773730577029875,
+    "r_old_2dp": "0.98",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 2.76,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 2.764025696164365,
+    "r_old_2dp": "2.76",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc"
+   }
+  ],
+  "roman_fourier": [
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 0.18,
+    "quantity": "Baseline mean vs fiducial",
+    "r_old": 0.19452951794381496,
+    "r_old_2dp": "0.19",
+    "test_version": null
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 0.75,
+    "quantity": "bias Limber",
+    "r_old": 1.0273358981389598,
+    "r_old_2dp": "1.03",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": true,
+    "paper": 0.75,
+    "quantity": "bias Limber",
+    "r_old": 0.7544670420494267,
+    "r_old_2dp": "0.75",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 0.75,
+    "quantity": "bias noRSD",
+    "r_old": 1.205224137814627,
+    "r_old_2dp": "1.21",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": true,
+    "paper": 0.75,
+    "quantity": "bias noRSD",
+    "r_old": 0.7467286486978034,
+    "r_old_2dp": "0.75",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 0.56,
+    "quantity": "bias HMCode",
+    "r_old": 0.8349828401238697,
+    "r_old_2dp": "0.83",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 0.56,
+    "quantity": "bias HMCode",
+    "r_old": 0.6286166753375115,
+    "r_old_2dp": "0.63",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 1.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 1.7445332296084226,
+    "r_old_2dp": "1.74",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+    "match": false,
+    "paper": 1.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 1.183166417587397,
+    "r_old_2dp": "1.18",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.18,
+    "quantity": "Baseline mean vs fiducial",
+    "r_old": 0.18167169999178137,
+    "r_old_2dp": "0.18",
+    "test_version": null
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 0.75,
+    "quantity": "bias Limber",
+    "r_old": 1.5307685527967316,
+    "r_old_2dp": "1.53",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.75,
+    "quantity": "bias Limber",
+    "r_old": 0.7529404319069221,
+    "r_old_2dp": "0.75",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 0.75,
+    "quantity": "bias noRSD",
+    "r_old": 1.8912842072402136,
+    "r_old_2dp": "1.89",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.75,
+    "quantity": "bias noRSD",
+    "r_old": 0.7498097844669206,
+    "r_old_2dp": "0.75",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 0.56,
+    "quantity": "bias HMCode",
+    "r_old": 1.5969991712447107,
+    "r_old_2dp": "1.60",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.56,
+    "quantity": "bias HMCode",
+    "r_old": 0.5611973192262429,
+    "r_old_2dp": "0.56",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": false,
+    "paper": 1.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 2.862240628747371,
+    "r_old_2dp": "2.86",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 1.12,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 1.1243913372846708,
+    "r_old_2dp": "1.12",
+    "test_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc"
+   }
+  ],
+  "roman_real": [
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.25,
+    "quantity": "Baseline mean vs fiducial",
+    "r_old": 0.25058572730763573,
+    "r_old_2dp": "0.25",
+    "test_version": null
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.73,
+    "quantity": "bias Limber",
+    "r_old": 0.7298029397997671,
+    "r_old_2dp": "0.73",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.7,
+    "quantity": "bias noRSD",
+    "r_old": 0.7026373894453182,
+    "r_old_2dp": "0.70",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_noRSD_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.61,
+    "quantity": "bias HMCode",
+    "r_old": 0.610906179924406,
+    "r_old_2dp": "0.61",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_hmcode20_mcmc"
+   },
+   {
+    "baseline_version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc",
+    "match": true,
+    "paper": 0.96,
+    "quantity": "bias Limber+noRSD+HMCode",
+    "r_old": 0.9608585509083407,
+    "r_old_2dp": "0.96",
+    "test_version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc"
+   }
+  ]
+ },
+ "chains": {
+  "lsst_fourier": {
+   "baseline": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       1.7997216012768044e-05,
+       5.523529464419309e-06
+      ],
+      [
+       5.523529464419309e-06,
+       6.186086790141741e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.7997216012768044e-05,
+       -1.7699911876407995e-05
+      ],
+      [
+       -1.7699911876407995e-05,
+       2.167283860592275e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 111232.7354213128,
+     "fom_om_sigma8": 114135.71083671092,
+     "gauss_cover_1sig": 0.6814595908522759,
+     "gauss_cover_2sig": 0.9600462285423563,
+     "mean": {
+      "S8": 0.832879737445611,
+      "omegam": 0.3162469317224529,
+      "sigma8": 0.8112496318009661
+     },
+     "n_files": 4,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 119624.51148738786,
+       "fom_om_sigma8": 122704.48262850277,
+       "rows_kept": 64656,
+       "weight_sum": 79755.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 114759.62827565543,
+       "fom_om_sigma8": 117652.96884596926,
+       "rows_kept": 64296,
+       "weight_sum": 79592.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 117867.18048370961,
+       "fom_om_sigma8": 120509.65914825337,
+       "rows_kept": 64037,
+       "weight_sum": 79207.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 99898.30588760492,
+       "fom_om_sigma8": 102803.69542411117,
+       "rows_kept": 64512,
+       "weight_sum": 79864.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.17734172880911905,
+     "per_file_spread_om_sigma8": 0.17436074177399924,
+     "rows_kept": 257501,
+     "skewness": {
+      "S8": -0.08850532215516872,
+      "omegam": 0.04375911409843593
+     },
+     "weight_sum": 318418.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       1.8614868624759155e-05,
+       5.771087887186022e-06
+      ],
+      [
+       5.771087887186022e-06,
+       6.433493695356076e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.8614868624759155e-05,
+       -1.8253380220763663e-05
+      ],
+      [
+       -1.8253380220763663e-05,
+       2.231174038383772e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 107549.7740566197,
+     "fom_om_sigma8": 110334.5371806306,
+     "gauss_cover_1sig": 0.6796966914402135,
+     "gauss_cover_2sig": 0.959769290367012,
+     "mean": {
+      "S8": 0.8328881661606512,
+      "omegam": 0.3162704520968679,
+      "sigma8": 0.8112291773868328
+     },
+     "n_files": 4,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 116674.5937388311,
+       "fom_om_sigma8": 119657.93180115586,
+       "rows_kept": 56574,
+       "weight_sum": 69814.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 113181.85689114137,
+       "fom_om_sigma8": 116010.17814615589,
+       "rows_kept": 56259,
+       "weight_sum": 69642.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 113465.88282649164,
+       "fom_om_sigma8": 115928.38049156079,
+       "rows_kept": 56032,
+       "weight_sum": 69405.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 95988.10589000877,
+       "fom_om_sigma8": 98768.56326332963,
+       "rows_kept": 56448,
+       "weight_sum": 69931.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.19234338733182188,
+     "per_file_spread_om_sigma8": 0.18932755845640498,
+     "rows_kept": 225313,
+     "skewness": {
+      "S8": -0.09554646283752372,
+      "omegam": 0.0226424001256486
+     },
+     "weight_sum": 278792.0
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       1.5219139389919952e-05,
+       3.307482090321211e-06
+      ],
+      [
+       3.307482090321211e-06,
+       5.175964718153223e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.5219139389919952e-05,
+       -1.6744629155522437e-05
+      ],
+      [
+       -1.6744629155522437e-05,
+       2.273352955164813e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 9.154774876460836,
+     "fom_om_S8": 121415.8419380633,
+     "fom_om_sigma8": 123464.17682221552,
+     "gauss_cover_1sig": 0.679447812576962,
+     "gauss_cover_2sig": 0.9554092150009694,
+     "mean": {
+      "S8": 0.8313229223252919,
+      "omegam": 0.310976693083483,
+      "sigma8": 0.8165623146597436
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 131179.01606344967,
+       "fom_om_sigma8": 133089.57025541694,
+       "rows_kept": 103514,
+       "weight_sum": 127610.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 123992.02738386049,
+       "fom_om_sigma8": 126376.19423081422,
+       "rows_kept": 103222,
+       "weight_sum": 127520.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 113965.57438628912,
+       "fom_om_sigma8": 115491.25622464187,
+       "rows_kept": 103150,
+       "weight_sum": 127339.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 122112.32826781934,
+       "fom_om_sigma8": 124426.5833902849,
+       "rows_kept": 102917,
+       "weight_sum": 126793.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 118108.22144122333,
+       "fom_om_sigma8": 120141.04679456323,
+       "rows_kept": 102816,
+       "weight_sum": 126913.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 123816.05557171511,
+       "fom_om_sigma8": 126063.00094488643,
+       "rows_kept": 103115,
+       "weight_sum": 127189.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.14177261716754783,
+     "per_file_spread_om_sigma8": 0.14253781528966158,
+     "rows_kept": 618734,
+     "skewness": {
+      "S8": 0.013297625904888411,
+      "omegam": -0.04019269819768167
+     },
+     "weight_sum": 763364.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       1.4889551721665298e-05,
+       3.119976669754795e-06
+      ],
+      [
+       3.119976669754795e-06,
+       5.1081480907554424e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.4889551721665298e-05,
+       -1.6488753838394135e-05
+      ],
+      [
+       -1.6488753838394135e-05,
+       2.2567344741459517e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 14.171014487661338,
+     "fom_om_S8": 122790.66811963031,
+     "fom_om_sigma8": 124864.8254365776,
+     "gauss_cover_1sig": 0.6799177395745089,
+     "gauss_cover_2sig": 0.957926845695846,
+     "mean": {
+      "S8": 0.831364575223157,
+      "omegam": 0.3110267464770656,
+      "sigma8": 0.8165367454588979
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 127248.08716927392,
+       "fom_om_sigma8": 129069.97825392122,
+       "rows_kept": 90575,
+       "weight_sum": 111740.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 134497.37290161056,
+       "fom_om_sigma8": 137039.68510941163,
+       "rows_kept": 90320,
+       "weight_sum": 111682.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 112358.9864880781,
+       "fom_om_sigma8": 113885.47345996501,
+       "rows_kept": 90256,
+       "weight_sum": 111412.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 124750.32958735271,
+       "fom_om_sigma8": 127216.68308920963,
+       "rows_kept": 90052,
+       "weight_sum": 110961.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 114306.29268395065,
+       "fom_om_sigma8": 116295.31467764868,
+       "rows_kept": 89964,
+       "weight_sum": 111023.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 131682.38007635635,
+       "fom_om_sigma8": 134108.98295127484,
+       "rows_kept": 90226,
+       "weight_sum": 111304.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.1802937206267489,
+     "per_file_spread_om_sigma8": 0.1854342211146349,
+     "rows_kept": 541393,
+     "skewness": {
+      "S8": 0.043712965692301826,
+      "omegam": -0.01783552808556979
+     },
+     "weight_sum": 668122.0
+    }
+   },
+   "limber": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       1.452192516360794e-05,
+       3.959862431721759e-06
+      ],
+      [
+       3.959862431721759e-06,
+       5.682543969817152e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.452192516360794e-05,
+       -1.542453394008476e-05
+      ],
+      [
+       -1.542453394008476e-05,
+       2.0872963184871653e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 9.96285773009764,
+     "fom_om_S8": 122314.69460063412,
+     "fom_om_sigma8": 123844.95704216717,
+     "gauss_cover_1sig": 0.6833330271482534,
+     "gauss_cover_2sig": 0.951149819185934,
+     "mean": {
+      "S8": 0.831561764313442,
+      "omegam": 0.3082182055081661,
+      "sigma8": 0.8204413530541398
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 120843.21411817407,
+       "fom_om_sigma8": 122276.46602149965,
+       "rows_kept": 95475,
+       "weight_sum": 117694.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 128364.30145744755,
+       "fom_om_sigma8": 130082.88445506364,
+       "rows_kept": 95496,
+       "weight_sum": 117994.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 141166.1349141727,
+       "fom_om_sigma8": 142890.06610294385,
+       "rows_kept": 94538,
+       "weight_sum": 116701.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 111189.96415435172,
+       "fom_om_sigma8": 112618.49025390875,
+       "rows_kept": 96014,
+       "weight_sum": 118339.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 114926.4593989382,
+       "fom_om_sigma8": 116276.95989709388,
+       "rows_kept": 95616,
+       "weight_sum": 118009.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 129293.51511365677,
+       "fom_om_sigma8": 130880.41850514391,
+       "rows_kept": 96413,
+       "weight_sum": 118896.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.24507415775099822,
+     "per_file_spread_om_sigma8": 0.2444312354093524,
+     "rows_kept": 573552,
+     "skewness": {
+      "S8": -0.1144067764105128,
+      "omegam": 0.00987043131616716
+     },
+     "weight_sum": 707633.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       1.446125520512094e-05,
+       3.978565257484995e-06
+      ],
+      [
+       3.978565257484995e-06,
+       5.744446794556483e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.446125520512094e-05,
+       -1.5325626781195345e-05
+      ],
+      [
+       -1.5325626781195345e-05,
+       2.0776072550719893e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 13.388023362742384,
+     "fom_om_S8": 121948.5629338966,
+     "fom_om_sigma8": 123491.37944311276,
+     "gauss_cover_1sig": 0.6823408080723308,
+     "gauss_cover_2sig": 0.9517412903204981,
+     "mean": {
+      "S8": 0.8315823828534328,
+      "omegam": 0.30820250685981865,
+      "sigma8": 0.8204823652057622
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 120805.94635602133,
+       "fom_om_sigma8": 122239.7256996528,
+       "rows_kept": 83541,
+       "weight_sum": 102975.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 129383.60786124102,
+       "fom_om_sigma8": 131034.7584630738,
+       "rows_kept": 83559,
+       "weight_sum": 103318.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 145156.67280791228,
+       "fom_om_sigma8": 146917.78647782982,
+       "rows_kept": 82720,
+       "weight_sum": 102180.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 111275.56450196072,
+       "fom_om_sigma8": 112709.68986078343,
+       "rows_kept": 84013,
+       "weight_sum": 103728.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 112929.04026010443,
+       "fom_om_sigma8": 114337.44950574884,
+       "rows_kept": 83664,
+       "weight_sum": 103344.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 127051.37148060235,
+       "fom_om_sigma8": 128677.08854823063,
+       "rows_kept": 84361,
+       "weight_sum": 104053.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.27783114036626366,
+     "per_file_spread_om_sigma8": 0.27700797230793434,
+     "rows_kept": 501858,
+     "skewness": {
+      "S8": -0.14417868759133207,
+      "omegam": 0.017085151081950824
+     },
+     "weight_sum": 619598.0
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       1.3743907859260742e-05,
+       3.336159637661469e-06
+      ],
+      [
+       3.336159637661469e-06,
+       5.137151171265405e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.3743907859260742e-05,
+       -1.5381594974343262e-05
+      ],
+      [
+       -1.5381594974343262e-05,
+       2.1497074885513756e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 16.574006440997803,
+     "fom_om_S8": 129668.45615453922,
+     "fom_om_sigma8": 130343.25751884298,
+     "gauss_cover_1sig": 0.6840940512534976,
+     "gauss_cover_2sig": 0.9583583026230731,
+     "mean": {
+      "S8": 0.8311953502025812,
+      "omegam": 0.30372053660229703,
+      "sigma8": 0.8261293606221953
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 123516.47284333929,
+       "fom_om_sigma8": 124134.05010344375,
+       "rows_kept": 58424,
+       "weight_sum": 71611.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 129399.82220399966,
+       "fom_om_sigma8": 130082.01749380963,
+       "rows_kept": 57558,
+       "weight_sum": 70437.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 143389.62202915945,
+       "fom_om_sigma8": 144092.49252939702,
+       "rows_kept": 57680,
+       "weight_sum": 70506.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 117381.13125381425,
+       "fom_om_sigma8": 118041.53620631527,
+       "rows_kept": 58445,
+       "weight_sum": 71591.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 140645.00361361148,
+       "fom_om_sigma8": 141527.77945493392,
+       "rows_kept": 57769,
+       "weight_sum": 70568.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 136180.30436807073,
+       "fom_om_sigma8": 136754.197884591,
+       "rows_kept": 56448,
+       "weight_sum": 69141.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.2005768522789244,
+     "per_file_spread_om_sigma8": 0.1998642416874974,
+     "rows_kept": 346324,
+     "skewness": {
+      "S8": -0.03310708747412619,
+      "omegam": -0.008628002250438242
+     },
+     "weight_sum": 423854.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       1.328444633566698e-05,
+       3.127605891295132e-06
+      ],
+      [
+       3.127605891295132e-06,
+       5.066367378474662e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.328444633566698e-05,
+       -1.4966089888082672e-05
+      ],
+      [
+       -1.4966089888082672e-05,
+       2.1143954285566967e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 22.595247165129084,
+     "fom_om_S8": 131850.9113302508,
+     "fom_om_sigma8": 132567.38642531057,
+     "gauss_cover_1sig": 0.6843507477578052,
+     "gauss_cover_2sig": 0.9586184952082019,
+     "mean": {
+      "S8": 0.8312092895598393,
+      "omegam": 0.3037446337880552,
+      "sigma8": 0.8261092462302811
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 123742.48730194915,
+       "fom_om_sigma8": 124239.05487707573,
+       "rows_kept": 51121,
+       "weight_sum": 62653.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 132546.43178505535,
+       "fom_om_sigma8": 133257.21791074198,
+       "rows_kept": 50363,
+       "weight_sum": 61706.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 145711.3708721257,
+       "fom_om_sigma8": 146459.3552712755,
+       "rows_kept": 50470,
+       "weight_sum": 61697.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 116040.08272738184,
+       "fom_om_sigma8": 116682.00258030301,
+       "rows_kept": 51139,
+       "weight_sum": 62634.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 142036.3282843325,
+       "fom_om_sigma8": 143103.45037716205,
+       "rows_kept": 50548,
+       "weight_sum": 61686.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 142177.3440520104,
+       "fom_om_sigma8": 142965.88723815797,
+       "rows_kept": 49392,
+       "weight_sum": 60466.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.22503665576057583,
+     "per_file_spread_om_sigma8": 0.22462050051616025,
+     "rows_kept": 303033,
+     "skewness": {
+      "S8": -0.06151850853723215,
+      "omegam": -0.041520921893182385
+     },
+     "weight_sum": 370842.0
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       1.3379922560134205e-05,
+       3.262213556121501e-06
+      ],
+      [
+       3.262213556121501e-06,
+       5.411292742241908e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.3379922560134205e-05,
+       -1.470463288554903e-05
+      ],
+      [
+       -1.470463288554903e-05,
+       2.067366815879633e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 14.396170589070634,
+     "fom_om_S8": 127245.98976345458,
+     "fom_om_sigma8": 128686.32707200182,
+     "gauss_cover_1sig": 0.6831519064925199,
+     "gauss_cover_2sig": 0.9519815954627463,
+     "mean": {
+      "S8": 0.8315740342619863,
+      "omegam": 0.3069631689610328,
+      "sigma8": 0.8221267550101002
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 131769.9942664106,
+       "fom_om_sigma8": 133317.16868832806,
+       "rows_kept": 63113,
+       "weight_sum": 77307.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 120463.59366318297,
+       "fom_om_sigma8": 121744.01707022105,
+       "rows_kept": 62784,
+       "weight_sum": 76962.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 129189.25251460953,
+       "fom_om_sigma8": 130428.23897773561,
+       "rows_kept": 63234,
+       "weight_sum": 77661.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 127223.08169654792,
+       "fom_om_sigma8": 128882.45293787465,
+       "rows_kept": 63028,
+       "weight_sum": 77054.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 128559.77906807384,
+       "fom_om_sigma8": 129941.20134004475,
+       "rows_kept": 63254,
+       "weight_sum": 77588.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 132825.9121408599,
+       "fom_om_sigma8": 134450.27601008868,
+       "rows_kept": 62552,
+       "weight_sum": 76792.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.09715291225018573,
+     "per_file_spread_om_sigma8": 0.09873822051629699,
+     "rows_kept": 377965,
+     "skewness": {
+      "S8": 0.007595365187455275,
+      "omegam": -0.06092391502835406
+     },
+     "weight_sum": 463364.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       1.3147560926986786e-05,
+       3.159452166574583e-06
+      ],
+      [
+       3.159452166574583e-06,
+       5.441656236811371e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       1.3147560926986786e-05,
+       -1.4483447246104646e-05
+      ],
+      [
+       -1.4483447246104646e-05,
+       2.053096151674426e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 18.503952587710447,
+     "fom_om_S8": 127450.73325624631,
+     "fom_om_sigma8": 128925.70208809388,
+     "gauss_cover_1sig": 0.6836977871537113,
+     "gauss_cover_2sig": 0.951787602244638,
+     "mean": {
+      "S8": 0.8315946906757089,
+      "omegam": 0.3070237363703552,
+      "sigma8": 0.8220654490796447
+     },
+     "n_files": 6,
+     "path": "contours_lsst_fourier_lcdm/data/lsst_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 132012.29624882506,
+       "fom_om_sigma8": 133545.0633212483,
+       "rows_kept": 55224,
+       "weight_sum": 67751.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 119491.34825088941,
+       "fom_om_sigma8": 120748.62649305913,
+       "rows_kept": 54936,
+       "weight_sum": 67358.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 133649.16953983827,
+       "fom_om_sigma8": 135053.4054770885,
+       "rows_kept": 55329,
+       "weight_sum": 68026.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 124380.66048338183,
+       "fom_om_sigma8": 126046.8459810059,
+       "rows_kept": 55149,
+       "weight_sum": 67458.0
+      },
+      {
+       "file": "5.txt",
+       "fom_om_S8": 124369.49957094045,
+       "fom_om_sigma8": 125683.91648545858,
+       "rows_kept": 55348,
+       "weight_sum": 67957.0
+      },
+      {
+       "file": "6.txt",
+       "fom_om_S8": 139605.83097268242,
+       "fom_om_sigma8": 141402.4115004676,
+       "rows_kept": 54733,
+       "weight_sum": 67217.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.1578216319976112,
+     "per_file_spread_om_sigma8": 0.16019912765955627,
+     "rows_kept": 330719,
+     "skewness": {
+      "S8": -0.0196626124454797,
+      "omegam": -0.01658740428121534
+     },
+     "weight_sum": 405767.0
+    }
+   }
+  },
+  "lsst_real": {
+   "baseline": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       2.0693273286957432e-05,
+       5.2653916115662786e-06
+      ],
+      [
+       5.2653916115662786e-06,
+       6.901791009372343e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.0693273286957432e-05,
+       -2.1396313791144757e-05
+      ],
+      [
+       -2.1396313791144757e-05,
+       2.734027648627281e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 93211.46228219687,
+     "fom_om_sigma8": 96243.95276745572,
+     "gauss_cover_1sig": 0.7029471723465789,
+     "gauss_cover_2sig": 0.9477807541370272,
+     "mean": {
+      "S8": 0.8328344417439931,
+      "omegam": 0.31574264279174,
+      "sigma8": 0.8118616717808743
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 99057.19398986455,
+       "fom_om_sigma8": 102276.07639196365,
+       "rows_kept": 120198,
+       "weight_sum": 174093.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 98082.92152604047,
+       "fom_om_sigma8": 100959.10029147874,
+       "rows_kept": 119976,
+       "weight_sum": 173538.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 105116.69333737697,
+       "fom_om_sigma8": 108603.82976692075,
+       "rows_kept": 120096,
+       "weight_sum": 173945.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 89876.10434948701,
+       "fom_om_sigma8": 92788.726615437,
+       "rows_kept": 119107,
+       "weight_sum": 172038.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.16350552404970556,
+     "per_file_spread_om_sigma8": 0.16432308417024544,
+     "rows_kept": 479377,
+     "skewness": {
+      "S8": -0.08684449555518375,
+      "omegam": 0.25679736047813534
+     },
+     "weight_sum": 693614.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       2.014759539784111e-05,
+       4.6939297815143595e-06
+      ],
+      [
+       4.6939297815143595e-06,
+       6.669447256429129e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.014759539784111e-05,
+       -2.120156830180766e-05
+      ],
+      [
+       -2.120156830180766e-05,
+       2.756060145287161e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 94347.87379945154,
+     "fom_om_sigma8": 97232.59426779013,
+     "gauss_cover_1sig": 0.6901381266898614,
+     "gauss_cover_2sig": 0.9505018984520314,
+     "mean": {
+      "S8": 0.8328012374226417,
+      "omegam": 0.3162395592188588,
+      "sigma8": 0.8111902815211355
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 94797.18269841762,
+       "fom_om_sigma8": 97872.74846624643,
+       "rows_kept": 105173,
+       "weight_sum": 146954.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 100627.51184144107,
+       "fom_om_sigma8": 103518.38480734745,
+       "rows_kept": 104979,
+       "weight_sum": 146684.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 97319.48605627188,
+       "fom_om_sigma8": 100453.0641839604,
+       "rows_kept": 105084,
+       "weight_sum": 146734.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 96773.14902064066,
+       "fom_om_sigma8": 99463.69043993289,
+       "rows_kept": 104219,
+       "weight_sum": 145105.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.06179608408999828,
+     "per_file_spread_om_sigma8": 0.05806320795629776,
+     "rows_kept": 419455,
+     "skewness": {
+      "S8": 0.009514315088388828,
+      "omegam": 0.263398651091911
+     },
+     "weight_sum": 585477.0
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       2.3379205961368733e-05,
+       4.215209034159112e-06
+      ],
+      [
+       4.215209034159112e-06,
+       5.972489969940489e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.3379205961368733e-05,
+       -2.64375051557087e-05
+      ],
+      [
+       -2.64375051557087e-05,
+       3.490997013267599e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -2.8164383740817533,
+     "fom_om_S8": 90586.21888943833,
+     "fom_om_sigma8": 92360.98951336864,
+     "gauss_cover_1sig": 0.6803056674457539,
+     "gauss_cover_2sig": 0.9580187975533343,
+     "mean": {
+      "S8": 0.8308465284608891,
+      "omegam": 0.3116998525408192,
+      "sigma8": 0.8151711477949176
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 94863.74213865079,
+       "fom_om_sigma8": 96424.77302541575,
+       "rows_kept": 61786,
+       "weight_sum": 75601.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 89304.14219666041,
+       "fom_om_sigma8": 91070.54064706138,
+       "rows_kept": 61344,
+       "weight_sum": 75208.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 87788.79390535655,
+       "fom_om_sigma8": 89853.0044538568,
+       "rows_kept": 61738,
+       "weight_sum": 75493.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 92479.3247248295,
+       "fom_om_sigma8": 94105.4377462444,
+       "rows_kept": 61718,
+       "weight_sum": 75333.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.07810181636932335,
+     "per_file_spread_om_sigma8": 0.07115307670678135,
+     "rows_kept": 246586,
+     "skewness": {
+      "S8": 0.016401994198260984,
+      "omegam": 0.011869392385263019
+     },
+     "weight_sum": 301635.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       2.317921246067122e-05,
+       4.103489837979743e-06
+      ],
+      [
+       4.103489837979743e-06,
+       5.800398003347013e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.317921246067122e-05,
+       -2.6284894125104632e-05
+      ],
+      [
+       -2.6284894125104632e-05,
+       3.4687490244420073e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -2.265993102518804,
+     "fom_om_S8": 92209.95748678282,
+     "fom_om_sigma8": 94016.75515105683,
+     "gauss_cover_1sig": 0.6780724589903032,
+     "gauss_cover_2sig": 0.9586852645499638,
+     "mean": {
+      "S8": 0.8308936163593463,
+      "omegam": 0.3116938624340189,
+      "sigma8": 0.8152247213966601
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 98985.28665576802,
+       "fom_om_sigma8": 100720.19182295508,
+       "rows_kept": 54063,
+       "weight_sum": 66112.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 89884.0253376293,
+       "fom_om_sigma8": 91724.70447346778,
+       "rows_kept": 53676,
+       "weight_sum": 65809.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 89754.85833501058,
+       "fom_om_sigma8": 91752.54618406,
+       "rows_kept": 54021,
+       "weight_sum": 66070.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 92662.24225058686,
+       "fom_om_sigma8": 94299.74166566017,
+       "rows_kept": 54004,
+       "weight_sum": 65910.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.1001022945063229,
+     "per_file_spread_om_sigma8": 0.09567961939373724,
+     "rows_kept": 215764,
+     "skewness": {
+      "S8": 0.03303974958276778,
+      "omegam": 0.0217718082834012
+     },
+     "weight_sum": 263901.0
+    }
+   },
+   "limber": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       2.5584866371725857e-05,
+       4.418151968299075e-06
+      ],
+      [
+       4.418151968299075e-06,
+       6.069688972075524e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.5584866371725857e-05,
+       -2.9731523767437808e-05
+      ],
+      [
+       -2.9731523767437808e-05,
+       3.971695597414457e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -7.9284640717666495,
+     "fom_om_S8": 85821.22498438456,
+     "fom_om_sigma8": 86976.41653818934,
+     "gauss_cover_1sig": 0.6887848427137986,
+     "gauss_cover_2sig": 0.9489111534321437,
+     "mean": {
+      "S8": 0.8319189748136061,
+      "omegam": 0.307889047337915,
+      "sigma8": 0.8212676346672487
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 91274.83818878653,
+       "fom_om_sigma8": 92402.88435858689,
+       "rows_kept": 54570,
+       "weight_sum": 66520.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 78872.47223630035,
+       "fom_om_sigma8": 80087.4000622657,
+       "rows_kept": 54432,
+       "weight_sum": 66428.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 91981.00402681026,
+       "fom_om_sigma8": 93189.79521058564,
+       "rows_kept": 54192,
+       "weight_sum": 66201.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 83807.15607674008,
+       "fom_om_sigma8": 84784.21657629365,
+       "rows_kept": 54534,
+       "weight_sum": 66545.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.15274230579783782,
+     "per_file_spread_om_sigma8": 0.15064307854724016,
+     "rows_kept": 217728,
+     "skewness": {
+      "S8": 0.011554149939738235,
+      "omegam": 0.10258949952604979
+     },
+     "weight_sum": 265694.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       2.5248273529316215e-05,
+       4.306571766342833e-06
+      ],
+      [
+       4.306571766342833e-06,
+       6.054665896750967e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.5248273529316215e-05,
+       -2.9378103591191003e-05
+      ],
+      [
+       -2.9378103591191003e-05,
+       3.9360435902665366e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -8.548211007414686,
+     "fom_om_S8": 86282.8184660651,
+     "fom_om_sigma8": 87467.24703008424,
+     "gauss_cover_1sig": 0.6884255139893656,
+     "gauss_cover_2sig": 0.9493081615020568,
+     "mean": {
+      "S8": 0.8318794749749789,
+      "omegam": 0.30793119822670967,
+      "sigma8": 0.8211714781037736
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 93288.9903500254,
+       "fom_om_sigma8": 94535.96233346542,
+       "rows_kept": 47749,
+       "weight_sum": 58223.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 77623.90548121584,
+       "fom_om_sigma8": 78871.03928934278,
+       "rows_kept": 47628,
+       "weight_sum": 58169.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 96115.0132179384,
+       "fom_om_sigma8": 97055.14451916945,
+       "rows_kept": 47418,
+       "weight_sum": 58023.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 82847.30054092196,
+       "fom_om_sigma8": 83934.65849096124,
+       "rows_kept": 47717,
+       "weight_sum": 58226.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.21430810983527473,
+     "per_file_spread_om_sigma8": 0.2078961651047766,
+     "rows_kept": 190512,
+     "skewness": {
+      "S8": 0.015093166946683327,
+      "omegam": 0.12070171076653925
+     },
+     "weight_sum": 232641.0
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       2.4490381739192622e-05,
+       4.611883006251339e-06
+      ],
+      [
+       4.611883006251339e-06,
+       5.648783719960957e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.4490381739192622e-05,
+       -2.8778231750886993e-05
+      ],
+      [
+       -2.8778231750886993e-05,
+       3.8559703625319056e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -0.8471358152693287,
+     "fom_om_S8": 92421.83460126811,
+     "fom_om_sigma8": 92785.60394879372,
+     "gauss_cover_1sig": 0.6773450705950563,
+     "gauss_cover_2sig": 0.9603009987016062,
+     "mean": {
+      "S8": 0.8308529596348952,
+      "omegam": 0.30337198669840526,
+      "sigma8": 0.8262975131764102
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 81721.34235276844,
+       "fom_om_sigma8": 81777.68984946495,
+       "rows_kept": 50571,
+       "weight_sum": 61643.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 98055.01113900446,
+       "fom_om_sigma8": 98663.57078031098,
+       "rows_kept": 50068,
+       "weight_sum": 61184.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 92927.78309695906,
+       "fom_om_sigma8": 93429.89757511174,
+       "rows_kept": 50444,
+       "weight_sum": 61481.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 101483.16679407565,
+       "fom_om_sigma8": 101941.07730410251,
+       "rows_kept": 49824,
+       "weight_sum": 60610.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.21382203162883395,
+     "per_file_spread_om_sigma8": 0.21731159357183552,
+     "rows_kept": 200907,
+     "skewness": {
+      "S8": 0.08132087776030149,
+      "omegam": 0.0034549337648330783
+     },
+     "weight_sum": 244918.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       2.3941333131851267e-05,
+       4.683593806212903e-06
+      ],
+      [
+       4.683593806212903e-06,
+       5.608312655842209e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.3941333131851267e-05,
+       -2.7985128066049018e-05
+      ],
+      [
+       -2.7985128066049018e-05,
+       3.7375289012488584e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.002633795590578636,
+     "fom_om_S8": 94350.35872959148,
+     "fom_om_sigma8": 94640.44166384953,
+     "gauss_cover_1sig": 0.6765819714946646,
+     "gauss_cover_2sig": 0.9611642787851653,
+     "mean": {
+      "S8": 0.8308355491430307,
+      "omegam": 0.303399223085031,
+      "sigma8": 0.8262412141546803
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 83867.16615217204,
+       "fom_om_sigma8": 83842.98782726962,
+       "rows_kept": 44250,
+       "weight_sum": 54022.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 105409.81595165141,
+       "fom_om_sigma8": 105918.91227269535,
+       "rows_kept": 43809,
+       "weight_sum": 53540.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 94619.32968024674,
+       "fom_om_sigma8": 95157.31848177704,
+       "rows_kept": 44139,
+       "weight_sum": 53818.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 98897.59185907901,
+       "fom_om_sigma8": 99241.60105755308,
+       "rows_kept": 43596,
+       "weight_sum": 53036.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.2283261037853677,
+     "per_file_spread_om_sigma8": 0.23326100404134337,
+     "rows_kept": 175794,
+     "skewness": {
+      "S8": 0.09612434662946151,
+      "omegam": -0.07717289690531247
+     },
+     "weight_sum": 214416.0
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       2.3037257553392414e-05,
+       4.421748942739686e-06
+      ],
+      [
+       4.421748942739686e-06,
+       5.870594056652722e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.3037257553392414e-05,
+       -2.6520897227728976e-05
+      ],
+      [
+       -2.6520897227728976e-05,
+       3.545363241440291e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -0.25714718897366096,
+     "fom_om_S8": 92971.77162713696,
+     "fom_om_sigma8": 93907.4893584989,
+     "gauss_cover_1sig": 0.6783528223682538,
+     "gauss_cover_2sig": 0.9565429031215149,
+     "mean": {
+      "S8": 0.8316605820381491,
+      "omegam": 0.30666027762637016,
+      "sigma8": 0.8226481195995753
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 96513.5886148035,
+       "fom_om_sigma8": 97441.68825033605,
+       "rows_kept": 56920,
+       "weight_sum": 69531.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 93096.07493905845,
+       "fom_om_sigma8": 94104.83671279147,
+       "rows_kept": 56764,
+       "weight_sum": 69258.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 97382.56514021673,
+       "fom_om_sigma8": 98761.92886062678,
+       "rows_kept": 55872,
+       "weight_sum": 68127.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 88112.26537204301,
+       "fom_om_sigma8": 88593.57850671934,
+       "rows_kept": 56099,
+       "weight_sum": 68367.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.09971090800928513,
+     "per_file_spread_om_sigma8": 0.10828050481776808,
+     "rows_kept": 225655,
+     "skewness": {
+      "S8": -0.015204340778015458,
+      "omegam": 0.045182312657433735
+     },
+     "weight_sum": 275283.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       2.346363085966414e-05,
+       4.524205757880018e-06
+      ],
+      [
+       4.524205757880018e-06,
+       5.838099362094791e-06
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       2.346363085966414e-05,
+       -2.698471911228008e-05
+      ],
+      [
+       -2.698471911228008e-05,
+       3.589991660925201e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -1.8076253388144448,
+     "fom_om_S8": 92642.41772601998,
+     "fom_om_sigma8": 93589.92215879816,
+     "gauss_cover_1sig": 0.6789273937659429,
+     "gauss_cover_2sig": 0.9556813704141521,
+     "mean": {
+      "S8": 0.8316886461638446,
+      "omegam": 0.3066474923234823,
+      "sigma8": 0.8226942433837282
+     },
+     "n_files": 4,
+     "path": "contours_lsst_real_lcdm/data/lsst_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 97498.64572002036,
+       "fom_om_sigma8": 98462.62725948691,
+       "rows_kept": 49805,
+       "weight_sum": 60867.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 93707.6909386914,
+       "fom_om_sigma8": 94677.69892011031,
+       "rows_kept": 49669,
+       "weight_sum": 60692.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 99419.70264995034,
+       "fom_om_sigma8": 100971.65053417397,
+       "rows_kept": 48888,
+       "weight_sum": 59674.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 85165.74203316035,
+       "fom_om_sigma8": 85631.46649608166,
+       "rows_kept": 49087,
+       "weight_sum": 59862.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.15385998084532457,
+     "per_file_spread_om_sigma8": 0.16390850301236431,
+     "rows_kept": 197449,
+     "skewness": {
+      "S8": -0.026885746461427832,
+      "omegam": 0.07079883131854625
+     },
+     "weight_sum": 241095.0
+    }
+   }
+  },
+  "roman_fourier": {
+   "baseline": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       6.648552704626145e-05,
+       2.294458099964009e-05
+      ],
+      [
+       2.294458099964009e-05,
+       1.903439617376337e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       6.648552704626145e-05,
+       -6.28270170270521e-05
+      ],
+      [
+       -6.28270170270521e-05,
+       6.99721567824238e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 36784.14957355834,
+     "fom_om_sigma8": 37664.80603684283,
+     "gauss_cover_1sig": 0.6838015766126374,
+     "gauss_cover_2sig": 0.9544289252851371,
+     "mean": {
+      "S8": 0.8327656231605296,
+      "omegam": 0.3167900702162611,
+      "sigma8": 0.8105630568813778
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 38149.98386186912,
+       "fom_om_sigma8": 39101.48205130298,
+       "rows_kept": 116601,
+       "weight_sum": 133320.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 37461.66196598139,
+       "fom_om_sigma8": 38463.22596507988,
+       "rows_kept": 116005,
+       "weight_sum": 132874.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 37988.65185380466,
+       "fom_om_sigma8": 38878.16580423707,
+       "rows_kept": 115378,
+       "weight_sum": 132063.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 34581.663317154555,
+       "fom_om_sigma8": 35334.136011655624,
+       "rows_kept": 115808,
+       "weight_sum": 132628.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.09700701487141607,
+     "per_file_spread_om_sigma8": 0.10002297731102673,
+     "rows_kept": 463792,
+     "skewness": {
+      "S8": -0.010812501403549585,
+      "omegam": -0.017707736245946952
+     },
+     "weight_sum": 530885.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       6.660997844122107e-05,
+       2.319926376756042e-05
+      ],
+      [
+       2.319926376756042e-05,
+       1.921437193149865e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       6.660997844122107e-05,
+       -6.269447095276183e-05
+      ],
+      [
+       -6.269447095276183e-05,
+       6.963316693784922e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 36719.492944977545,
+     "fom_om_sigma8": 37591.14112351703,
+     "gauss_cover_1sig": 0.6832703065105237,
+     "gauss_cover_2sig": 0.9537597634180411,
+     "mean": {
+      "S8": 0.8327975388212856,
+      "omegam": 0.3168626466170844,
+      "sigma8": 0.8105011320621931
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 37716.10998107312,
+       "fom_om_sigma8": 38736.484982680064,
+       "rows_kept": 102026,
+       "weight_sum": 116721.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 37327.95233974259,
+       "fom_om_sigma8": 38321.8532393926,
+       "rows_kept": 101504,
+       "weight_sum": 116321.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 37467.350076489,
+       "fom_om_sigma8": 38238.45795480272,
+       "rows_kept": 100955,
+       "weight_sum": 115547.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 35416.668215593134,
+       "fom_om_sigma8": 36179.01561840659,
+       "rows_kept": 101332,
+       "weight_sum": 116028.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.06262182783748105,
+     "per_file_spread_om_sigma8": 0.06803383158468465,
+     "rows_kept": 405817,
+     "skewness": {
+      "S8": -0.014757273979353882,
+      "omegam": -0.0018239997603166163
+     },
+     "weight_sum": 464617.0
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       6.642782938527849e-05,
+       1.9147786095311876e-05
+      ],
+      [
+       1.9147786095311876e-05,
+       1.7348108854178195e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       6.642782938527849e-05,
+       -6.739083477329532e-05
+      ],
+      [
+       -6.739083477329532e-05,
+       7.971780552850055e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -3.0172579226778296,
+     "fom_om_S8": 35674.276906260486,
+     "fom_om_sigma8": 36418.910490328315,
+     "gauss_cover_1sig": 0.6830158811213808,
+     "gauss_cover_2sig": 0.9509191645815248,
+     "mean": {
+      "S8": 0.8303508511542651,
+      "omegam": 0.31330152534154615,
+      "sigma8": 0.8127092848427211
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 38042.08595788157,
+       "fom_om_sigma8": 38865.274057034534,
+       "rows_kept": 85563,
+       "weight_sum": 98106.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 35270.073162235174,
+       "fom_om_sigma8": 35924.38077086777,
+       "rows_kept": 85095,
+       "weight_sum": 97659.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 33833.558234783224,
+       "fom_om_sigma8": 34694.96821406194,
+       "rows_kept": 85881,
+       "weight_sum": 98377.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 36720.696777207646,
+       "fom_om_sigma8": 37320.558392281695,
+       "rows_kept": 85184,
+       "weight_sum": 97518.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.11797093278602076,
+     "per_file_spread_om_sigma8": 0.11450935205983419,
+     "rows_kept": 341723,
+     "skewness": {
+      "S8": 0.037137336517424305,
+      "omegam": 0.06748540871129877
+     },
+     "weight_sum": 391660.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       6.72107779357528e-05,
+       1.986639443680604e-05
+      ],
+      [
+       1.986639443680604e-05,
+       1.7753515334534954e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       6.72107779357528e-05,
+       -6.767882971572722e-05
+      ],
+      [
+       -6.767882971572722e-05,
+       7.95559591768162e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": -3.6279285907823033,
+     "fom_om_S8": 35387.33596203641,
+     "fom_om_sigma8": 36117.46964590471,
+     "gauss_cover_1sig": 0.6803920309608728,
+     "gauss_cover_2sig": 0.951921336968006,
+     "mean": {
+      "S8": 0.8303810164137572,
+      "omegam": 0.31328018092231763,
+      "sigma8": 0.8127677347224668
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 38178.00415049292,
+       "fom_om_sigma8": 38916.70684052474,
+       "rows_kept": 74868,
+       "weight_sum": 85800.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 34167.81330787108,
+       "fom_om_sigma8": 34782.185101190604,
+       "rows_kept": 74458,
+       "weight_sum": 85412.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 34113.42019898117,
+       "fom_om_sigma8": 35006.83447573342,
+       "rows_kept": 75146,
+       "weight_sum": 86094.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 36593.805829383055,
+       "fom_om_sigma8": 37204.6502108602,
+       "rows_kept": 74536,
+       "weight_sum": 85320.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.11485984578981134,
+     "per_file_spread_om_sigma8": 0.11447429124656142,
+     "rows_kept": 299008,
+     "skewness": {
+      "S8": 0.05150100992949859,
+      "omegam": 0.09321719265110107
+     },
+     "weight_sum": 342626.0
+    }
+   },
+   "limber": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       6.147503712102144e-05,
+       2.2561204072103498e-05
+      ],
+      [
+       2.2561204072103498e-05,
+       1.9631300975419435e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       6.147503712102144e-05,
+       -5.841904222427386e-05
+      ],
+      [
+       -5.841904222427386e-05,
+       6.642771162118645e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 2.911850437933028,
+     "fom_om_S8": 37855.24899400594,
+     "fom_om_sigma8": 38608.55534574741,
+     "gauss_cover_1sig": 0.680163020677255,
+     "gauss_cover_2sig": 0.9590746179202877,
+     "mean": {
+      "S8": 0.8315432159121197,
+      "omegam": 0.31096178658737794,
+      "sigma8": 0.8169139418405028
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 41587.967062653006,
+       "fom_om_sigma8": 42428.093345795074,
+       "rows_kept": 91238,
+       "weight_sum": 104254.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 38414.19831844627,
+       "fom_om_sigma8": 38934.625348394424,
+       "rows_kept": 90931,
+       "weight_sum": 103919.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 34995.22817657991,
+       "fom_om_sigma8": 35714.87889540554,
+       "rows_kept": 90464,
+       "weight_sum": 103570.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 37600.71934783216,
+       "fom_om_sigma8": 38523.92684861946,
+       "rows_kept": 92026,
+       "weight_sum": 105382.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.17415653208665985,
+     "per_file_spread_om_sigma8": 0.17387893409300972,
+     "rows_kept": 364659,
+     "skewness": {
+      "S8": 0.056968177564971564,
+      "omegam": 0.17133373928931872
+     },
+     "weight_sum": 417125.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       6.123524121149039e-05,
+       2.27800718570219e-05
+      ],
+      [
+       2.27800718570219e-05,
+       1.987179801828429e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       6.123524121149039e-05,
+       -5.7918465679228973e-05
+      ],
+      [
+       -5.7918465679228973e-05,
+       6.57516240858923e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 3.08599603569657,
+     "fom_om_S8": 37852.65504158744,
+     "fom_om_sigma8": 38582.501174623656,
+     "gauss_cover_1sig": 0.676598962657307,
+     "gauss_cover_2sig": 0.9594214334837562,
+     "mean": {
+      "S8": 0.8315843485718516,
+      "omegam": 0.31101935163941785,
+      "sigma8": 0.8168776993289598
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 41118.597757748204,
+       "fom_om_sigma8": 41946.322813630875,
+       "rows_kept": 79833,
+       "weight_sum": 91169.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 38355.810524740846,
+       "fom_om_sigma8": 38803.98907311592,
+       "rows_kept": 79565,
+       "weight_sum": 90923.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 34706.446955112915,
+       "fom_om_sigma8": 35506.14011330994,
+       "rows_kept": 79156,
+       "weight_sum": 90642.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 38300.079732786064,
+       "fom_om_sigma8": 39137.69900497759,
+       "rows_kept": 80523,
+       "weight_sum": 92237.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.16939764979736494,
+     "per_file_spread_om_sigma8": 0.1669197823949461,
+     "rows_kept": 319077,
+     "skewness": {
+      "S8": 0.05519975791346267,
+      "omegam": 0.13899642521171224
+     },
+     "weight_sum": 364971.0
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       5.627065709200453e-05,
+       1.7802493694714192e-05
+      ],
+      [
+       1.7802493694714192e-05,
+       1.6369258432126636e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       5.627065709200453e-05,
+       -5.733210370099507e-05
+      ],
+      [
+       -5.733210370099507e-05,
+       6.8967664643056e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 10.600236364589065,
+     "fom_om_S8": 40683.356373059505,
+     "fom_om_sigma8": 41034.44544335754,
+     "gauss_cover_1sig": 0.6851083745283295,
+     "gauss_cover_2sig": 0.9552900225231813,
+     "mean": {
+      "S8": 0.8301984480755834,
+      "omegam": 0.3077252316276363,
+      "sigma8": 0.8198654357227894
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 41730.66644753851,
+       "fom_om_sigma8": 42283.31312333933,
+       "rows_kept": 74976,
+       "weight_sum": 85731.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 40408.08738717863,
+       "fom_om_sigma8": 40426.688611540514,
+       "rows_kept": 74415,
+       "weight_sum": 85041.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 38639.08749352841,
+       "fom_om_sigma8": 39006.67913451138,
+       "rows_kept": 74922,
+       "weight_sum": 85774.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 43556.35075651859,
+       "fom_om_sigma8": 44049.75993961359,
+       "rows_kept": 74518,
+       "weight_sum": 85324.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.12086670573341356,
+     "per_file_spread_om_sigma8": 0.1228987196150487,
+     "rows_kept": 298831,
+     "skewness": {
+      "S8": 0.04173990376500327,
+      "omegam": 0.10576667683340175
+     },
+     "weight_sum": 341870.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       5.655109425184469e-05,
+       1.782267284412703e-05
+      ],
+      [
+       1.782267284412703e-05,
+       1.6477790246432502e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       5.655109425184469e-05,
+       -5.764343995448502e-05
+      ],
+      [
+       -5.764343995448502e-05,
+       6.944240922341145e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 9.888479804696049,
+     "fom_om_S8": 40350.49258922844,
+     "fom_om_sigma8": 40680.06021770571,
+     "gauss_cover_1sig": 0.6835935149590506,
+     "gauss_cover_2sig": 0.954584656526826,
+     "mean": {
+      "S8": 0.8301495101228259,
+      "omegam": 0.307719533013739,
+      "sigma8": 0.8198254698556579
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 40575.839238004264,
+       "fom_om_sigma8": 41114.36383145459,
+       "rows_kept": 65604,
+       "weight_sum": 75030.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 40163.024823492335,
+       "fom_om_sigma8": 40193.3449345306,
+       "rows_kept": 65113,
+       "weight_sum": 74390.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 38089.51613520298,
+       "fom_om_sigma8": 38399.831051110596,
+       "rows_kept": 65556,
+       "weight_sum": 75057.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 43764.1499427636,
+       "fom_om_sigma8": 44204.522353999426,
+       "rows_kept": 65204,
+       "weight_sum": 74673.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.14063356959055964,
+     "per_file_spread_om_sigma8": 0.14269131539688282,
+     "rows_kept": 261477,
+     "skewness": {
+      "S8": 0.048952345356640864,
+      "omegam": 0.14228403682253546
+     },
+     "weight_sum": 299150.0
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       5.744384315985686e-05,
+       1.915809948236467e-05
+      ],
+      [
+       1.915809948236467e-05,
+       1.7250132653648366e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       5.744384315985686e-05,
+       -5.669687025949794e-05
+      ],
+      [
+       -5.669687025949794e-05,
+       6.643955051482316e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 8.83995460892406,
+     "fom_om_S8": 40035.851699139625,
+     "fom_om_sigma8": 40756.685739096836,
+     "gauss_cover_1sig": 0.6808582565003453,
+     "gauss_cover_2sig": 0.9581100096215801,
+     "mean": {
+      "S8": 0.8315891138809296,
+      "omegam": 0.31101230135779845,
+      "sigma8": 0.8168858959422358
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 42274.56412668601,
+       "fom_om_sigma8": 43080.67725296005,
+       "rows_kept": 75926,
+       "weight_sum": 86965.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 35018.237636006204,
+       "fom_om_sigma8": 35689.119509719865,
+       "rows_kept": 75530,
+       "weight_sum": 86358.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 45441.2983900019,
+       "fom_om_sigma8": 46417.90344478145,
+       "rows_kept": 75328,
+       "weight_sum": 86394.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 39612.573136689665,
+       "fom_om_sigma8": 40159.14068523522,
+       "rows_kept": 75351,
+       "weight_sum": 86380.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.2603431752201163,
+     "per_file_spread_om_sigma8": 0.2632398523212043,
+     "rows_kept": 302135,
+     "skewness": {
+      "S8": -0.057997009370264974,
+      "omegam": -0.027134592116283204
+     },
+     "weight_sum": 346097.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       5.799534610484986e-05,
+       1.9446079637295822e-05
+      ],
+      [
+       1.9446079637295822e-05,
+       1.7367498617680973e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       5.799534610484986e-05,
+       -5.7144995644673024e-05
+      ],
+      [
+       -5.7144995644673024e-05,
+       6.676078569679139e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 8.579784941709946,
+     "fom_om_S8": 39869.94647134297,
+     "fom_om_sigma8": 40613.36609805711,
+     "gauss_cover_1sig": 0.6801859199936618,
+     "gauss_cover_2sig": 0.9577850696209635,
+     "mean": {
+      "S8": 0.831649833744205,
+      "omegam": 0.3110590102483775,
+      "sigma8": 0.8168854944147418
+     },
+     "n_files": 4,
+     "path": "contours_roman_fourier_lcdm/data/roman_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 42125.87923611572,
+       "fom_om_sigma8": 43049.351064541595,
+       "rows_kept": 66435,
+       "weight_sum": 76150.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 35400.309402356004,
+       "fom_om_sigma8": 36095.081844563894,
+       "rows_kept": 66089,
+       "weight_sum": 75632.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 45144.210150143816,
+       "fom_om_sigma8": 46096.92090915509,
+       "rows_kept": 65912,
+       "weight_sum": 75588.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 38959.39244609807,
+       "fom_om_sigma8": 39507.981940579804,
+       "rows_kept": 65932,
+       "weight_sum": 75556.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.24439212013468248,
+     "per_file_spread_om_sigma8": 0.24626964040465654,
+     "rows_kept": 264368,
+     "skewness": {
+      "S8": -0.05943057567433257,
+      "omegam": -0.042861552981550526
+     },
+     "weight_sum": 302926.0
+    }
+   }
+  },
+  "roman_real": {
+   "baseline": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       8.891525668504828e-05,
+       2.508534270865496e-05
+      ],
+      [
+       2.508534270865496e-05,
+       2.0333747432170392e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.891525668504828e-05,
+       -8.890346858616271e-05
+      ],
+      [
+       -8.890346858616271e-05,
+       0.00010145004701685418
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 29127.10097966067,
+     "fom_om_sigma8": 29925.76812874424,
+     "gauss_cover_1sig": 0.6905817825593903,
+     "gauss_cover_2sig": 0.9512010170171956,
+     "mean": {
+      "S8": 0.8328482493509068,
+      "omegam": 0.3176955672666802,
+      "sigma8": 0.8095503125567823
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 28767.054829636065,
+       "fom_om_sigma8": 29554.838834051614,
+       "rows_kept": 69845,
+       "weight_sum": 79741.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 30671.690593178282,
+       "fom_om_sigma8": 31514.630529211514,
+       "rows_kept": 132583,
+       "weight_sum": 151310.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 27412.736321690416,
+       "fom_om_sigma8": 27962.368099052073,
+       "rows_kept": 68574,
+       "weight_sum": 78333.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 29104.729283726305,
+       "fom_om_sigma8": 29981.53554893659,
+       "rows_kept": 240064,
+       "weight_sum": 273497.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.11188735445259657,
+     "per_file_spread_om_sigma8": 0.11870246454083257,
+     "rows_kept": 511066,
+     "skewness": {
+      "S8": 0.03502784826364426,
+      "omegam": 0.05636723758022401
+     },
+     "weight_sum": 582881.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       8.847045581351196e-05,
+       2.4822589292444683e-05
+      ],
+      [
+       2.4822589292444683e-05,
+       2.028513267439201e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.847045581351196e-05,
+       -8.852180231403165e-05
+      ],
+      [
+       -8.852180231403165e-05,
+       0.00010120587379625964
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 0.0,
+     "fom_om_S8": 29129.96737847687,
+     "fom_om_sigma8": 29912.510156003886,
+     "gauss_cover_1sig": 0.6902492288106546,
+     "gauss_cover_2sig": 0.951021887088087,
+     "mean": {
+      "S8": 0.8328407364692252,
+      "omegam": 0.3177192628253244,
+      "sigma8": 0.8095116923442393
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 29300.652532299486,
+       "fom_om_sigma8": 30146.770198902832,
+       "rows_kept": 61114,
+       "weight_sum": 69829.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 30119.586039598707,
+       "fom_om_sigma8": 30955.562092412278,
+       "rows_kept": 116010,
+       "weight_sum": 132630.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 26922.524260666145,
+       "fom_om_sigma8": 27474.513886949295,
+       "rows_kept": 60003,
+       "weight_sum": 68646.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 29396.951192107586,
+       "fom_om_sigma8": 30233.858116949978,
+       "rows_kept": 210056,
+       "weight_sum": 239470.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.10975164295222525,
+     "per_file_spread_om_sigma8": 0.11637432590271214,
+     "rows_kept": 447183,
+     "skewness": {
+      "S8": 0.06916220798606451,
+      "omegam": 0.08523633608050736
+     },
+     "weight_sum": 510575.0
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       8.51340917934384e-05,
+       2.12109791775694e-05
+      ],
+      [
+       2.12109791775694e-05,
+       1.8632356016455547e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.51340917934384e-05,
+       -8.94743024094031e-05
+      ],
+      [
+       -8.94743024094031e-05,
+       0.00010693502648848063
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 1.8469445981108334,
+     "fom_om_S8": 29665.062397790804,
+     "fom_om_sigma8": 30176.30693068811,
+     "gauss_cover_1sig": 0.6882234316601,
+     "gauss_cover_2sig": 0.9520327347415026,
+     "mean": {
+      "S8": 0.8301259567798741,
+      "omegam": 0.31362516180552574,
+      "sigma8": 0.8121242277488739
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 30198.3770835651,
+       "fom_om_sigma8": 30817.049097101364,
+       "rows_kept": 82016,
+       "weight_sum": 93526.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 30087.5939395074,
+       "fom_om_sigma8": 30602.03645881516,
+       "rows_kept": 82280,
+       "weight_sum": 93989.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 29738.476129694936,
+       "fom_om_sigma8": 30302.638267963746,
+       "rows_kept": 82008,
+       "weight_sum": 93679.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 29220.47137779255,
+       "fom_om_sigma8": 29633.086311472456,
+       "rows_kept": 82287,
+       "weight_sum": 94187.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.032964896303247865,
+     "per_file_spread_om_sigma8": 0.03923484700590928,
+     "rows_kept": 328591,
+     "skewness": {
+      "S8": 0.0213030139781612,
+      "omegam": 0.06609137300370906
+     },
+     "weight_sum": 375381.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       8.56554891809518e-05,
+       2.154289828351671e-05
+      ],
+      [
+       2.154289828351671e-05,
+       1.8499614646502915e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.56554891809518e-05,
+       -8.989308130722013e-05
+      ],
+      [
+       -8.989308130722013e-05,
+       0.00010701105607732621
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 2.5544802620640406,
+     "fom_om_S8": 29874.086645505755,
+     "fom_om_sigma8": 30354.385071204033,
+     "gauss_cover_1sig": 0.6864297410985506,
+     "gauss_cover_2sig": 0.9521339737385175,
+     "mean": {
+      "S8": 0.8301433789919822,
+      "omegam": 0.3135114499490172,
+      "sigma8": 0.8122898437408004
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 30205.683943938202,
+       "fom_om_sigma8": 30827.635215357714,
+       "rows_kept": 71764,
+       "weight_sum": 81821.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 29741.446836166015,
+       "fom_om_sigma8": 30256.368428351772,
+       "rows_kept": 71995,
+       "weight_sum": 82280.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 30140.314746055927,
+       "fom_om_sigma8": 30628.63121849958,
+       "rows_kept": 71757,
+       "weight_sum": 82011.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 30019.572256303505,
+       "fom_om_sigma8": 30364.734491110285,
+       "rows_kept": 72001,
+       "weight_sum": 82430.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.015539792505824674,
+     "per_file_spread_om_sigma8": 0.01881990973185218,
+     "rows_kept": 287517,
+     "skewness": {
+      "S8": 0.07338926210743095,
+      "omegam": 0.06561416595365918
+     },
+     "weight_sum": 328542.0
+    }
+   },
+   "limber": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       8.253439431740216e-05,
+       2.5444207869477374e-05
+      ],
+      [
+       2.5444207869477374e-05,
+       2.038047994917753e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.253439431740216e-05,
+       -8.351059711687331e-05
+      ],
+      [
+       -8.351059711687331e-05,
+       9.666896298227564e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 6.733097262413779,
+     "fom_om_S8": 31088.257018342698,
+     "fom_om_sigma8": 31551.95131420473,
+     "gauss_cover_1sig": 0.675942391259763,
+     "gauss_cover_2sig": 0.9581132630877957,
+     "mean": {
+      "S8": 0.8314387133069518,
+      "omegam": 0.3109356489871419,
+      "sigma8": 0.8169085250245021
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 31970.298327971395,
+       "fom_om_sigma8": 32501.050702504934,
+       "rows_kept": 90765,
+       "weight_sum": 103682.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 30187.453741222605,
+       "fom_om_sigma8": 30576.640339800317,
+       "rows_kept": 90538,
+       "weight_sum": 103479.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 31775.19927614538,
+       "fom_om_sigma8": 32237.791898864303,
+       "rows_kept": 90691,
+       "weight_sum": 103530.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 30889.236958780915,
+       "fom_om_sigma8": 31372.85448410374,
+       "rows_kept": 90816,
+       "weight_sum": 103760.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.0573478463490853,
+     "per_file_spread_om_sigma8": 0.06099180185531806,
+     "rows_kept": 362810,
+     "skewness": {
+      "S8": -0.03919072383505876,
+      "omegam": 0.01352430588764875
+     },
+     "weight_sum": 414451.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       8.341163402819116e-05,
+       2.5624273568917157e-05
+      ],
+      [
+       2.5624273568917157e-05,
+       2.047024013750654e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.341163402819116e-05,
+       -8.440639488861717e-05
+      ],
+      [
+       -8.440639488861717e-05,
+       9.763907849686662e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 5.898318046673245,
+     "fom_om_S8": 30848.1455013516,
+     "fom_om_sigma8": 31314.35252723085,
+     "gauss_cover_1sig": 0.6783721186721077,
+     "gauss_cover_2sig": 0.9576954891364288,
+     "mean": {
+      "S8": 0.8315211510253675,
+      "omegam": 0.3110136442551286,
+      "sigma8": 0.8168893085955938
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 31808.726141214775,
+       "fom_om_sigma8": 32320.19439218479,
+       "rows_kept": 79419,
+       "weight_sum": 90821.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 30160.573658841015,
+       "fom_om_sigma8": 30530.561382100856,
+       "rows_kept": 79221,
+       "weight_sum": 90543.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 31175.64411431488,
+       "fom_om_sigma8": 31659.550366684365,
+       "rows_kept": 79355,
+       "weight_sum": 90557.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 30755.32275530296,
+       "fom_om_sigma8": 31247.276795749316,
+       "rows_kept": 79464,
+       "weight_sum": 90759.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.05342792753300346,
+     "per_file_spread_om_sigma8": 0.05715056725275334,
+     "rows_kept": 317459,
+     "skewness": {
+      "S8": -0.039900077065119166,
+      "omegam": 0.03965504912194694
+     },
+     "weight_sum": 362680.0
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       8.112857693693846e-05,
+       2.2831422962794013e-05
+      ],
+      [
+       2.2831422962794013e-05,
+       1.821792809404828e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.112857693693846e-05,
+       -8.508601539753273e-05
+      ],
+      [
+       -8.508601539753273e-05,
+       0.00010078528052325306
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 10.996721626864957,
+     "fom_om_S8": 32330.12719236981,
+     "fom_om_sigma8": 32669.685328827698,
+     "gauss_cover_1sig": 0.6763975013678644,
+     "gauss_cover_2sig": 0.9531848440634689,
+     "mean": {
+      "S8": 0.8295262447894861,
+      "omegam": 0.3089006835367652,
+      "sigma8": 0.8177127710137773
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 30683.639841208867,
+       "fom_om_sigma8": 30854.136772341215,
+       "rows_kept": 57441,
+       "weight_sum": 66160.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 34018.389657192805,
+       "fom_om_sigma8": 34352.481943259154,
+       "rows_kept": 57634,
+       "weight_sum": 66593.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 29315.79383523781,
+       "fom_om_sigma8": 29673.220685226333,
+       "rows_kept": 55968,
+       "weight_sum": 64505.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 38715.25970557366,
+       "fom_om_sigma8": 39181.0859867896,
+       "rows_kept": 57144,
+       "weight_sum": 65926.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.2907339588986896,
+     "per_file_spread_om_sigma8": 0.29103020754147074,
+     "rows_kept": 228187,
+     "skewness": {
+      "S8": -0.1291694384570144,
+      "omegam": -0.044656205160522135
+     },
+     "weight_sum": 263184.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       8.178147712714531e-05,
+       2.2232258251270907e-05
+      ],
+      [
+       2.2232258251270907e-05,
+       1.7780110954130648e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       8.178147712714531e-05,
+       -8.670942044391888e-05
+      ],
+      [
+       -8.670942044391888e-05,
+       0.00010335169706561814
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 10.807018432946759,
+     "fom_om_S8": 32278.048322580245,
+     "fom_om_sigma8": 32725.715057487647,
+     "gauss_cover_1sig": 0.6740275384236627,
+     "gauss_cover_2sig": 0.9565733478704322,
+     "mean": {
+      "S8": 0.8294311351062529,
+      "omegam": 0.3082636914926757,
+      "sigma8": 0.818467054073348
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 30550.10799203849,
+       "fom_om_sigma8": 30879.504072020572,
+       "rows_kept": 50261,
+       "weight_sum": 57213.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 33488.48696305246,
+       "fom_om_sigma8": 33984.36798361468,
+       "rows_kept": 50430,
+       "weight_sum": 57487.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 30190.052432380773,
+       "fom_om_sigma8": 30635.790729952783,
+       "rows_kept": 48972,
+       "weight_sum": 55776.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 36379.3866798895,
+       "fom_om_sigma8": 36823.85694186436,
+       "rows_kept": 50001,
+       "weight_sum": 56988.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.19175057257656297,
+     "per_file_spread_om_sigma8": 0.18908880068903938,
+     "rows_kept": 199664,
+     "skewness": {
+      "S8": -0.1318860300297254,
+      "omegam": 0.009820836305281435
+     },
+     "weight_sum": 227464.0
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "cov_om_S8": [
+      [
+       7.64756441189478e-05,
+       2.1535694982934052e-05
+      ],
+      [
+       2.1535694982934052e-05,
+       1.8585437950026124e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       7.64756441189478e-05,
+       -7.907705871243699e-05
+      ],
+      [
+       -7.907705871243699e-05,
+       9.38173889556484e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 10.948809805538628,
+     "fom_om_S8": 32316.171867790894,
+     "fom_om_sigma8": 32941.03504786115,
+     "gauss_cover_1sig": 0.6709535068018375,
+     "gauss_cover_2sig": 0.9624180803593448,
+     "mean": {
+      "S8": 0.8312771563282418,
+      "omegam": 0.3111117024092349,
+      "sigma8": 0.8165048025429041
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 33635.65808021102,
+       "fom_om_sigma8": 34071.92215578746,
+       "rows_kept": 67279,
+       "weight_sum": 76744.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 33395.89756420439,
+       "fom_om_sigma8": 34055.0526824756,
+       "rows_kept": 66948,
+       "weight_sum": 76458.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 30218.78277553421,
+       "fom_om_sigma8": 30951.912597034912,
+       "rows_kept": 66556,
+       "weight_sum": 75772.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 32752.306568593096,
+       "fom_om_sigma8": 33426.51505247116,
+       "rows_kept": 65824,
+       "weight_sum": 75135.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.10573267522699252,
+     "per_file_spread_om_sigma8": 0.09471498252011153,
+     "rows_kept": 266607,
+     "skewness": {
+      "S8": -0.03676413652251877,
+      "omegam": 0.10892020009978665
+     },
+     "weight_sum": 304109.0
+    },
+    "0.3": {
+     "cov_om_S8": [
+      [
+       7.785008596332855e-05,
+       2.1445763798074263e-05
+      ],
+      [
+       2.1445763798074263e-05,
+       1.8509986571079394e-05
+      ]
+     ],
+     "cov_om_sigma8": [
+      [
+       7.785008596332855e-05,
+       -8.095040036081513e-05
+      ],
+      [
+       -8.095040036081513e-05,
+       9.628904021298467e-05
+      ]
+     ],
+     "dfom_om_S8_pct_vs_baseline": 9.599120423859508,
+     "fom_om_S8": 31926.188026567856,
+     "fom_om_sigma8": 32562.01613287832,
+     "gauss_cover_1sig": 0.671621149314703,
+     "gauss_cover_2sig": 0.9627906452352408,
+     "mean": {
+      "S8": 0.8313165425357119,
+      "omegam": 0.3111563677306087,
+      "sigma8": 0.8164893007162262
+     },
+     "n_files": 4,
+     "path": "contours_roman_real_lcdm/data/roman_lcdm_noRSD_mcmc",
+     "per_file": [
+      {
+       "file": "1.txt",
+       "fom_om_S8": 32978.677151167656,
+       "fom_om_sigma8": 33393.975913327755,
+       "rows_kept": 58869,
+       "weight_sum": 67120.0
+      },
+      {
+       "file": "2.txt",
+       "fom_om_S8": 33099.70985177161,
+       "fom_om_sigma8": 33790.92636922533,
+       "rows_kept": 58579,
+       "weight_sum": 66916.0
+      },
+      {
+       "file": "3.txt",
+       "fom_om_S8": 29973.817379575426,
+       "fom_om_sigma8": 30757.7004948056,
+       "rows_kept": 58237,
+       "weight_sum": 66263.0
+      },
+      {
+       "file": "4.txt",
+       "fom_om_S8": 32192.0995128618,
+       "fom_om_sigma8": 32844.224882947594,
+       "rows_kept": 57596,
+       "weight_sum": 65790.0
+      }
+     ],
+     "per_file_spread_om_S8": 0.09790998128542383,
+     "per_file_spread_om_sigma8": 0.09315227478672738,
+     "rows_kept": 233281,
+     "skewness": {
+      "S8": -0.03693473457213433,
+      "omegam": 0.10706921521768374
+     },
+     "weight_sum": 266089.0
+    }
+   }
+  }
+ },
+ "conventions": {
+  "S8": "sigma8*(omegam/0.3)**0.5",
+  "check_values": {
+   "r2=1": 0.515031998812217,
+   "r2=2.2958": 1.0000167430645808,
+   "r2=R2_1SIG": 0.9999999999999997,
+   "r2=R2_2SIG": 2.0000000000000004
+  },
+  "contours": [
+   0.68,
+   0.95
+  ],
+  "covariance": "weighted, normalised by sum(w) (getdist)",
+  "fom": "1/sqrt(det Cov(omegam,S8)); also (omegam,sigma8)",
+  "gauss_cover_targets": [
+   0.6826894921370859,
+   0.9544997361036416
+  ],
+  "ignore_rows": [
+   0.2,
+   0.3
+  ],
+  "metric": "r^2 = dmu^T C_ref^-1 dmu; n = sqrt(2) erfinv(1-exp(-r^2/2))",
+  "paper_ignore_rows": 0.2,
+  "r_old_label": "outdated (not coverage-calibrated) raw Mahalanobis r"
+ },
+ "convergence": {
+  "lsst_fourier": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc": {
+     "Rminus1_last": 0.046505551977036,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_baseline_mcmc/lsst_lcdm_baseline_mcmc_49577762.out",
+       "mtime": "2026-05-13T23:44:44"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+     "primary": true,
+     "progress_N": 321876,
+     "progress_Rminus1": 0.046506,
+     "progress_time": "2026-05-13T23:44:43.828499",
+     "rows_raw": [
+      80820,
+      80370,
+      80046,
+      80640
+     ],
+     "rows_raw_total": 321876
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy": {
+     "Rminus1_last": 0.04572308353146196,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_baseline_mcmc/lsst_lcdm_baseline_mcmc_49577762.out",
+       "mtime": "2026-05-13T23:44:44"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (lsst_lcdm_baseline_mcmc_legacy); the sbatch/lsst_lcdm_baseline_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+     "primary": false,
+     "progress_N": 262899,
+     "progress_Rminus1": 0.045723,
+     "progress_time": "2026-02-20T05:45:18.157307",
+     "rows_raw": [
+      65850,
+      65910,
+      65160,
+      65979
+     ],
+     "rows_raw_total": 262899
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc": {
+     "Rminus1_last": 0.04882762678191406,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_hmcode20_mcmc/lsst_lcdm_hmcode20_mcmc_49691994.out",
+       "mtime": "2026-05-16T23:10:52"
+      }
+     ],
+     "mpi_size": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 773418,
+     "progress_Rminus1": 0.048828,
+     "progress_time": "2026-05-16T23:10:52.287734",
+     "rows_raw": [
+      129393,
+      129028,
+      128937,
+      128646,
+      128520,
+      128894
+     ],
+     "rows_raw_total": 773418
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy": {
+     "Rminus1_last": 0.04757774549641744,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_hmcode20_mcmc/lsst_lcdm_hmcode20_mcmc_49691994.out",
+       "mtime": "2026-05-16T23:10:52"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (lsst_lcdm_hmcode20_mcmc_legacy); the sbatch/lsst_lcdm_hmcode20_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy",
+     "primary": false,
+     "progress_N": 400798,
+     "progress_Rminus1": 0.047578,
+     "progress_time": "2026-02-19T04:48:38.915948",
+     "rows_raw": [
+      100188,
+      100440,
+      100445,
+      99725
+     ],
+     "rows_raw_total": 400798
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc": {
+     "Rminus1_last": 0.04764816761784435,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_limber_mcmc/lsst_lcdm_limber_mcmc_49691862.out",
+       "mtime": "2026-05-15T22:45:39"
+      }
+     ],
+     "mpi_size": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc",
+     "primary": true,
+     "progress_N": 716940,
+     "progress_Rminus1": 0.047648,
+     "progress_time": "2026-05-15T22:45:38.510871",
+     "rows_raw": [
+      119344,
+      119370,
+      118172,
+      120018,
+      119520,
+      120516
+     ],
+     "rows_raw_total": 716940
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy": {
+     "Rminus1_last": 0.046577129337171036,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_limber_mcmc/lsst_lcdm_limber_mcmc_49691862.out",
+       "mtime": "2026-05-15T22:45:39"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (lsst_lcdm_limber_mcmc_legacy); the sbatch/lsst_lcdm_limber_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy",
+     "primary": false,
+     "progress_N": 360621,
+     "progress_Rminus1": 0.046577,
+     "progress_time": "2026-02-18T08:33:30.112492",
+     "rows_raw": [
+      90305,
+      90362,
+      90360,
+      89594
+     ],
+     "rows_raw_total": 360621
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "Rminus1_last": 0.047331815120606566,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_limber_noRSD_hmcode20_mcmc/lsst_lcdm_limber_noRSD_hmcode20_mcmc_49603667.out",
+       "mtime": "2026-05-14T20:40:19"
+      }
+     ],
+     "mpi_size": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 432904,
+     "progress_Rminus1": 0.047332,
+     "progress_time": "2026-05-14T20:40:19.287694",
+     "rows_raw": [
+      73030,
+      71947,
+      72100,
+      73056,
+      72211,
+      70560
+     ],
+     "rows_raw_total": 432904
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy": {
+     "Rminus1_last": 0.04783668538647541,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_limber_noRSD_hmcode20_mcmc/lsst_lcdm_limber_noRSD_hmcode20_mcmc_49603667.out",
+       "mtime": "2026-05-14T20:40:19"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy); the sbatch/lsst_lcdm_limber_noRSD_hmcode20_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy",
+     "primary": false,
+     "progress_N": 147044,
+     "progress_Rminus1": 0.047837,
+     "progress_time": "2026-02-17T21:48:34.856560",
+     "rows_raw": [
+      36786,
+      36720,
+      36510,
+      37028
+     ],
+     "rows_raw_total": 147044
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc": {
+     "Rminus1_last": 0.04725619953294321,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_noRSD_mcmc/lsst_lcdm_noRSD_mcmc_49578252.out",
+       "mtime": "2026-05-14T22:35:14"
+      }
+     ],
+     "mpi_size": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc",
+     "primary": true,
+     "progress_N": 472456,
+     "progress_Rminus1": 0.047256,
+     "progress_time": "2026-05-14T22:35:14.332176",
+     "rows_raw": [
+      78891,
+      78480,
+      79042,
+      78785,
+      79068,
+      78190
+     ],
+     "rows_raw_total": 472456
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy": {
+     "Rminus1_last": 0.04867724146661257,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/sbatch/lsst_lcdm_noRSD_mcmc/lsst_lcdm_noRSD_mcmc_49578252.out",
+       "mtime": "2026-05-14T22:35:14"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (lsst_lcdm_noRSD_mcmc_legacy); the sbatch/lsst_lcdm_noRSD_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy",
+     "primary": false,
+     "progress_N": 291196,
+     "progress_Rminus1": 0.048677,
+     "progress_time": "2026-02-25T04:23:18.130994",
+     "rows_raw": [
+      73198,
+      72720,
+      72641,
+      72637
+     ],
+     "rows_raw_total": 291196
+    }
+   }
+  },
+  "lsst_real": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc": {
+     "Rminus1_last": 0.045943677734423746,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/sbatch/lsst_lcdm_baseline_mcmc/lsst_lcdm_baseline_mcmc_45039168.out",
+       "mtime": "2026-02-08T10:21:15"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc",
+     "primary": true,
+     "progress_N": 599221,
+     "progress_Rminus1": 0.045944,
+     "progress_time": "2026-02-08T10:21:14.899095",
+     "rows_raw": [
+      150247,
+      149970,
+      150120,
+      148884
+     ],
+     "rows_raw_total": 599221
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_hmcode20_mcmc": {
+     "Rminus1_last": 0.04943482906417849,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/sbatch/lsst_lcdm_hmcode20_mcmc/lsst_lcdm_hmcode20_mcmc_45389526.out",
+       "mtime": "2026-02-15T06:18:27"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 308234,
+     "progress_Rminus1": 0.049435,
+     "progress_time": "2026-02-15T06:18:27.157540",
+     "rows_raw": [
+      77233,
+      76680,
+      77173,
+      77148
+     ],
+     "rows_raw_total": 308234
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_mcmc": {
+     "Rminus1_last": 0.046244538128320606,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/sbatch/lsst_lcdm_limber_mcmc/lsst_lcdm_limber_mcmc_45389498.out",
+       "mtime": "2026-02-14T17:51:46"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_mcmc",
+     "primary": true,
+     "progress_N": 272160,
+     "progress_Rminus1": 0.046245,
+     "progress_time": "2026-02-14T17:51:45.891683",
+     "rows_raw": [
+      68213,
+      68040,
+      67740,
+      68167
+     ],
+     "rows_raw_total": 272160
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "Rminus1_last": 0.043480974183302296,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/sbatch/lsst_lcdm_limber_noRSD_hmcode20_mcmc/lsst_lcdm_limber_noRSD_hmcode20_mcmc_45634385.out",
+       "mtime": "2026-02-18T06:03:00"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 251134,
+     "progress_Rminus1": 0.043481,
+     "progress_time": "2026-02-18T06:03:00.257195",
+     "rows_raw": [
+      63214,
+      62585,
+      63055,
+      62280
+     ],
+     "rows_raw_total": 251134
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_noRSD_mcmc": {
+     "Rminus1_last": 0.048796131200215684,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/sbatch/lsst_lcdm_noRSD_mcmc/lsst_lcdm_noRSD_mcmc_45389514.out",
+       "mtime": "2026-02-15T07:56:32"
+      },
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/sbatch/lsst_lcdm_noRSD_mcmc/lsst_lcdm_noRSD_mcmc_45935830.out",
+       "mtime": "2026-02-25T22:42:04"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_noRSD_mcmc",
+     "primary": true,
+     "progress_N": 282069,
+     "progress_Rminus1": 0.048796,
+     "progress_time": "2026-02-25T22:42:03.340792",
+     "rows_raw": [
+      71150,
+      70955,
+      69840,
+      70124
+     ],
+     "rows_raw_total": 282069
+    }
+   }
+  },
+  "roman_fourier": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc": {
+     "Rminus1_last": 0.04702644015631982,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_baseline_mcmc/roman_lcdm_baseline_mcmc_49488731.out",
+       "mtime": "2026-05-12T03:36:16"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+     "primary": true,
+     "progress_N": 579739,
+     "progress_Rminus1": 0.047026,
+     "progress_time": "2026-05-12T03:36:13.904234",
+     "rows_raw": [
+      145751,
+      145006,
+      144222,
+      144760
+     ],
+     "rows_raw_total": 579739
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy": {
+     "Rminus1_last": 0.04577474135737318,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_baseline_mcmc/roman_lcdm_baseline_mcmc_49488731.out",
+       "mtime": "2026-05-12T03:36:16"
+      }
+     ],
+     "mpi_size": 8,
+     "note": "original folder renamed (roman_lcdm_baseline_mcmc_legacy); the sbatch/roman_lcdm_baseline_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+     "primary": false,
+     "progress_N": 318056,
+     "progress_Rminus1": 0.045775,
+     "progress_time": "2026-02-12T03:23:04.137002",
+     "rows_raw": [
+      40094,
+      39160,
+      39705,
+      39372,
+      39674,
+      39748,
+      39936,
+      40367
+     ],
+     "rows_raw_total": 318056
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc": {
+     "Rminus1_last": 0.04558558525528676,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_hmcode20_mcmc/roman_lcdm_hmcode20_mcmc_49576742.out",
+       "mtime": "2026-05-14T18:13:22"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 427154,
+     "progress_Rminus1": 0.045586,
+     "progress_time": "2026-05-14T18:13:17.906604",
+     "rows_raw": [
+      106954,
+      106369,
+      107351,
+      106480
+     ],
+     "rows_raw_total": 427154
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy": {
+     "Rminus1_last": 0.04777263697845111,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_hmcode20_mcmc/roman_lcdm_hmcode20_mcmc_49576742.out",
+       "mtime": "2026-05-14T18:13:22"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (roman_lcdm_hmcode20_mcmc_legacy); the sbatch/roman_lcdm_hmcode20_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy",
+     "primary": false,
+     "progress_N": 309649,
+     "progress_Rminus1": 0.047773,
+     "progress_time": "2026-02-13T16:38:27.018997",
+     "rows_raw": [
+      77030,
+      77440,
+      77189,
+      77990
+     ],
+     "rows_raw_total": 309649
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc": {
+     "Rminus1_last": 0.04923710600935945,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_limber_mcmc/roman_lcdm_limber_mcmc_49577072.out",
+       "mtime": "2026-05-14T03:14:48"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc",
+     "primary": true,
+     "progress_N": 455824,
+     "progress_Rminus1": 0.049237,
+     "progress_time": "2026-05-14T03:14:43.278106",
+     "rows_raw": [
+      114047,
+      113664,
+      113080,
+      115033
+     ],
+     "rows_raw_total": 455824
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy": {
+     "Rminus1_last": 0.046252981152773084,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_limber_mcmc/roman_lcdm_limber_mcmc_49577072.out",
+       "mtime": "2026-05-14T03:14:48"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (roman_lcdm_limber_mcmc_legacy); the sbatch/roman_lcdm_limber_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy",
+     "primary": false,
+     "progress_N": 306705,
+     "progress_Rminus1": 0.046253,
+     "progress_time": "2026-02-13T10:18:39.240927",
+     "rows_raw": [
+      76702,
+      76150,
+      76853,
+      77000
+     ],
+     "rows_raw_total": 306705
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "Rminus1_last": 0.04913094664018594,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_limber_noRSD_hmcode20_mcmc/roman_lcdm_limber_noRSD_hmcode20_mcmc_49523707.out",
+       "mtime": "2026-05-13T04:50:29"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 373539,
+     "progress_Rminus1": 0.049131,
+     "progress_time": "2026-05-13T04:50:29.183815",
+     "rows_raw": [
+      93720,
+      93019,
+      93652,
+      93148
+     ],
+     "rows_raw_total": 373539
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy": {
+     "Rminus1_last": 0.047208330180327884,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_limber_noRSD_hmcode20_mcmc/roman_lcdm_limber_noRSD_hmcode20_mcmc_49523707.out",
+       "mtime": "2026-05-13T04:50:29"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy); the sbatch/roman_lcdm_limber_noRSD_hmcode20_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy",
+     "primary": false,
+     "progress_N": 329958,
+     "progress_Rminus1": 0.047208,
+     "progress_time": "2026-02-18T06:45:29.536388",
+     "rows_raw": [
+      82278,
+      82446,
+      82280,
+      82954
+     ],
+     "rows_raw_total": 329958
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc": {
+     "Rminus1_last": 0.04781922461961028,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_noRSD_mcmc/roman_lcdm_noRSD_mcmc_49576773.out",
+       "mtime": "2026-05-14T03:34:39"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc",
+     "primary": true,
+     "progress_N": 377669,
+     "progress_Rminus1": 0.047819,
+     "progress_time": "2026-05-14T03:34:34.661388",
+     "rows_raw": [
+      94907,
+      94413,
+      94160,
+      94189
+     ],
+     "rows_raw_total": 377669
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy": {
+     "Rminus1_last": 0.04924867826241438,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/sbatch/roman_lcdm_noRSD_mcmc/roman_lcdm_noRSD_mcmc_49576773.out",
+       "mtime": "2026-05-14T03:34:39"
+      }
+     ],
+     "mpi_size": 4,
+     "note": "original folder renamed (roman_lcdm_noRSD_mcmc_legacy); the sbatch/roman_lcdm_noRSD_mcmc/ logs may belong to the rerun, not to this version",
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy",
+     "primary": false,
+     "progress_N": 267158,
+     "progress_Rminus1": 0.049249,
+     "progress_time": "2026-02-25T07:04:52.879480",
+     "rows_raw": [
+      67124,
+      67066,
+      66440,
+      66528
+     ],
+     "rows_raw_total": 267158
+    }
+   }
+  },
+  "roman_real": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc": {
+     "Rminus1_last": 0.035705400750264196,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/sbatch/roman_lcdm_baseline_mcmc/roman_lcdm_baseline_mcmc_45021874.out",
+       "mtime": "2026-05-06T11:01:28"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc",
+     "primary": true,
+     "progress_N": 638833,
+     "progress_Rminus1": 0.035705,
+     "progress_time": "2026-02-03T21:45:33.230721",
+     "rows_raw": [
+      87306,
+      165729,
+      85718,
+      300080
+     ],
+     "rows_raw_total": 638833
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_hmcode20_mcmc": {
+     "Rminus1_last": 0.044680216388810215,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/sbatch/roman_lcdm_hmcode20_mcmc/roman_lcdm_hmcode20_mcmc.out",
+       "mtime": "2026-02-04T04:50:19"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 410739,
+     "progress_Rminus1": 0.04468,
+     "progress_time": "2026-02-04T04:50:15.486546",
+     "rows_raw": [
+      102520,
+      102850,
+      102510,
+      102859
+     ],
+     "rows_raw_total": 410739
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_mcmc": {
+     "Rminus1_last": 0.030160132831828675,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/sbatch/roman_lcdm_limber_mcmc/roman_lcdm_limber_mcmc.out",
+       "mtime": "2026-02-03T21:43:22"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_mcmc",
+     "primary": true,
+     "progress_N": 453513,
+     "progress_Rminus1": 0.03016,
+     "progress_time": "2026-02-03T21:43:21.882633",
+     "rows_raw": [
+      113456,
+      113173,
+      113364,
+      113520
+     ],
+     "rows_raw_total": 453513
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "Rminus1_last": 0.04448350605502422,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/sbatch/roman_lcdm_limber_noRSD_hmcode20_mcmc/roman_lcdm_limber_noRSD_hmcode20_mcmc_45634383.out",
+       "mtime": "2026-02-18T13:02:45"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "progress_N": 285234,
+     "progress_Rminus1": 0.044484,
+     "progress_time": "2026-02-18T13:02:45.057435",
+     "rows_raw": [
+      71801,
+      72043,
+      69960,
+      71430
+     ],
+     "rows_raw_total": 285234
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_noRSD_mcmc": {
+     "Rminus1_last": 0.048486479722012824,
+     "converged": true,
+     "converged_logs": [
+      {
+       "log": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/sbatch/roman_lcdm_noRSD_mcmc/roman_lcdm_noRSD_mcmc_45935848.out",
+       "mtime": "2026-02-26T10:29:13"
+      }
+     ],
+     "mpi_size": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_noRSD_mcmc",
+     "primary": true,
+     "progress_N": 333259,
+     "progress_Rminus1": 0.048486,
+     "progress_time": "2026-02-26T10:29:12.702174",
+     "rows_raw": [
+      84099,
+      83685,
+      83195,
+      82280
+     ],
+     "rows_raw_total": 333259
+    }
+   }
+  }
+ },
+ "fiducial": {
+  "lsst_fourier": {
+   "S8": 0.8330053284744996,
+   "equals_notebook": true,
+   "inputs": {
+    "As_1e9": 2.1,
+    "H0": 67.32,
+    "mnu": 0.06,
+    "ns": 0.96605,
+    "omegab": 0.0495,
+    "w": -1.0
+   },
+   "omegam": 0.316,
+   "sigma8": 0.81164266,
+   "source": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_baseline_evaluate/1.txt"
+  },
+  "lsst_real": {
+   "S8": 0.8330053284744996,
+   "equals_notebook": true,
+   "inputs": {
+    "As_1e9": 2.1,
+    "H0": 67.32,
+    "mnu": 0.06,
+    "ns": 0.96605,
+    "omegab": 0.0495,
+    "w": -1.0
+   },
+   "omegam": 0.316,
+   "sigma8": 0.81164266,
+   "source": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_baseline_evaluate/1.txt"
+  },
+  "roman_fourier": {
+   "S8": 0.8330053284744996,
+   "equals_notebook": true,
+   "inputs": {
+    "As_1e9": 2.1,
+    "H0": 67.32,
+    "mnu": 0.06,
+    "ns": 0.96605,
+    "omegab": 0.0495,
+    "w": -1.0
+   },
+   "omegam": 0.316,
+   "sigma8": 0.81164266,
+   "source": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_baseline_evaluate/1.txt"
+  },
+  "roman_real": {
+   "S8": 0.8330053284744996,
+   "equals_notebook": true,
+   "inputs": {
+    "As_1e9": 2.1,
+    "H0": 67.32,
+    "mnu": 0.06,
+    "ns": 0.96605,
+    "omegab": 0.0495,
+    "w": -1.0
+   },
+   "omegam": 0.316,
+   "sigma8": 0.81164266,
+   "source": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_baseline_evaluate/1.txt"
+  }
+ },
+ "fiducial_bias": {
+  "lsst_fourier": {
+   "baseline": {
+    "0.2": {
+     "dmu": [
+      -0.0002469317224528811,
+      0.0001255910288886497
+     ],
+     "n": 0.007757848273694222,
+     "r": 0.11143645309668102
+    },
+    "0.3": {
+     "dmu": [
+      -0.0002704520968678792,
+      0.0001171623138483957
+     ],
+     "n": 0.0078893247830664,
+     "r": 0.11237971641561456
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.005023306916516979,
+      0.0016824061492076714
+     ],
+     "n": 0.8068974633160362,
+     "r": 1.317690562206617
+    },
+    "0.3": {
+     "dmu": [
+      0.004973253522934429,
+      0.0016407532513426082
+     ],
+     "n": 0.8088131370073421,
+     "r": 1.319685863184685
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      0.0077817944918339155,
+      0.00144356416105762
+     ],
+     "n": 1.5621789073302164,
+     "r": 2.066392684481751
+    },
+    "0.3": {
+     "dmu": [
+      0.007797493140181355,
+      0.0014229456210668179
+     ],
+     "n": 1.5738529110890171,
+     "r": 2.0776424039694485
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.012279463397702972,
+      0.001809978271918422
+     ],
+     "n": 2.9165660479258193,
+     "r": 3.3597288828342
+    },
+    "0.3": {
+     "dmu": [
+      0.012255366211944785,
+      0.0017960389146602918
+     ],
+     "n": 2.9618533248723358,
+     "r": 3.402944518196304
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      0.009036831038967186,
+      0.0014312942125133121
+     ],
+     "n": 2.011046934586782,
+     "r": 2.496520766008501
+    },
+    "0.3": {
+     "dmu": [
+      0.00897626362964482,
+      0.0014106377987906926
+     ],
+     "n": 2.0141411148817117,
+     "r": 2.499474206237958
+    }
+   }
+  },
+  "lsst_real": {
+   "baseline": {
+    "0.2": {
+     "dmu": [
+      0.00025735720825997843,
+      0.00017088673050646985
+     ],
+     "n": 0.0032532049057301293,
+     "r": 0.07209787792077316
+    },
+    "0.3": {
+     "dmu": [
+      -0.00023955921885882026,
+      0.0002040910518579242
+     ],
+     "n": 0.009341833348300537,
+     "r": 0.12232344861779709
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.004300147459180781,
+      0.0021588000136104624
+     ],
+     "n": 0.5822160496867346,
+     "r": 1.0761660646780196
+    },
+    "0.3": {
+     "dmu": [
+      0.004306137565981083,
+      0.0021117121151532636
+     ],
+     "n": 0.5825083502684041,
+     "r": 1.0764924583934896
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      0.008110952662085003,
+      0.001086353660893491
+     ],
+     "n": 1.0941179774132774,
+     "r": 1.6093355013407127
+    },
+    "0.3": {
+     "dmu": [
+      0.008068801773290335,
+      0.001125853499520657
+     ],
+     "n": 1.0942561189253046,
+     "r": 1.6094729281548419
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.012628013301594743,
+      0.002152368839604346
+     ],
+     "n": 2.071105083861629,
+     "r": 2.553831407992716
+    },
+    "0.3": {
+     "dmu": [
+      0.012600776914969025,
+      0.0021697793314688907
+     ],
+     "n": 2.0973620352084974,
+     "r": 2.5788777669175493
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      0.009339722373629844,
+      0.001344746436350519
+     ],
+     "n": 1.4480462404471404,
+     "r": 1.956129577056301
+    },
+    "0.3": {
+     "dmu": [
+      0.009352507676517685,
+      0.0013166823106549597
+     ],
+     "n": 1.4345782742534905,
+     "r": 1.9430808842772493
+    }
+   }
+  },
+  "roman_fourier": {
+   "baseline": {
+    "0.2": {
+     "dmu": [
+      -0.0007900702162610962,
+      0.00023970531396999561
+     ],
+     "n": 0.020514288630164544,
+     "r": 0.18167169999178137
+    },
+    "0.3": {
+     "dmu": [
+      -0.000862646617084406,
+      0.00020778965321399667
+     ],
+     "n": 0.021356207275024162,
+     "r": 0.18539319391744188
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.0026984746584538533,
+      0.002654477320234494
+     ],
+     "n": 0.2330438102856824,
+     "r": 0.6382398687531404
+    },
+    "0.3": {
+     "dmu": [
+      0.0027198190776823727,
+      0.0026243120607424286
+     ],
+     "n": 0.22335540630746945,
+     "r": 0.6236738522199863
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      0.005038213412622061,
+      0.0014621125623799358
+     ],
+     "n": 0.242855541358678,
+     "r": 0.6527603672320258
+    },
+    "0.3": {
+     "dmu": [
+      0.004980648360582152,
+      0.0014209799026480008
+     ],
+     "n": 0.24044152648316805,
+     "r": 0.6492085337257257
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.008274768372363683,
+      0.0028068803989161895
+     ],
+     "n": 0.6078172558795768,
+     "r": 1.104606394295966
+    },
+    "0.3": {
+     "dmu": [
+      0.008280466986261004,
+      0.0028558183516737
+     ],
+     "n": 0.6069514751020002,
+     "r": 1.1036493248511878
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      0.004987698642201555,
+      0.0014162145935699977
+     ],
+     "n": 0.24941229509898416,
+     "r": 0.6623419322180463
+    },
+    "0.3": {
+     "dmu": [
+      0.004940989751622493,
+      0.0013554947302946152
+     ],
+     "n": 0.24453598462756715,
+     "r": 0.6552251046274643
+    }
+   }
+  },
+  "roman_real": {
+   "baseline": {
+    "0.2": {
+     "dmu": [
+      -0.0016955672666801869,
+      0.00015707912359275156
+     ],
+     "n": 0.03874819016838646,
+     "r": 0.25058572730763573
+    },
+    "0.3": {
+     "dmu": [
+      -0.001719262825324419,
+      0.00016459200527441098
+     ],
+     "n": 0.039987905852373724,
+     "r": 0.2546253393810908
+    }
+   },
+   "hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.0023748381944742603,
+      0.0028793716946254877
+     ],
+     "n": 0.2595715702111915,
+     "r": 0.6770063977674777
+    },
+    "0.3": {
+     "dmu": [
+      0.0024885500509828073,
+      0.0028619494825173897
+     ],
+     "n": 0.25760222703688834,
+     "r": 0.674180424289097
+    }
+   },
+   "limber": {
+    "0.2": {
+     "dmu": [
+      0.005064351012858126,
+      0.0015666151675477469
+     ],
+     "n": 0.18135027175105953,
+     "r": 0.5574525520637731
+    },
+    "0.3": {
+     "dmu": [
+      0.004986355744871385,
+      0.0014841774491320958
+     ],
+     "n": 0.1745223644015822,
+     "r": 0.5461364475704001
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "0.2": {
+     "dmu": [
+      0.007099316463234806,
+      0.0034790836850134843
+     ],
+     "n": 0.4290520856494785,
+     "r": 0.898486278530374
+    },
+    "0.3": {
+     "dmu": [
+      0.007736308507324319,
+      0.003574193368246714
+     ],
+     "n": 0.4782449359886699,
+     "r": 0.957197146801168
+    }
+   },
+   "noRSD": {
+    "0.2": {
+     "dmu": [
+      0.004888297590765089,
+      0.001728172146257756
+     ],
+     "n": 0.18765065982454876,
+     "r": 0.5677434325397414
+    },
+    "0.3": {
+     "dmu": [
+      0.004843632269391329,
+      0.0016887859387877402
+     ],
+     "n": 0.18166451883639162,
+     "r": 0.5579691945331234
+    }
+   }
+  }
+ },
+ "flags_burnin": [
+  {
+   "chain": "limber_noRSD_hmcode20",
+   "delta": 0.056748783318839036,
+   "quantity": "n_fwd",
+   "scenario": "roman_real"
+  },
+  {
+   "chain": "limber_noRSD_hmcode20",
+   "delta": 0.05897770412689296,
+   "quantity": "n_rev",
+   "scenario": "roman_real"
+  },
+  {
+   "chain": "limber",
+   "delta": 0.11659583125250816,
+   "quantity": "n_fwd",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "limber",
+   "delta": 0.10356640926773708,
+   "quantity": "n_rev",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "noRSD",
+   "delta": 0.14055377513417633,
+   "quantity": "n_fwd",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "noRSD",
+   "delta": 0.10159615369242836,
+   "quantity": "n_rev",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "hmcode20",
+   "delta": 0.08531159338061223,
+   "quantity": "n_fwd",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "hmcode20",
+   "delta": 0.054550848963155985,
+   "quantity": "n_rev",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "limber_noRSD_hmcode20",
+   "delta": 0.1358342732979665,
+   "quantity": "n_fwd",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "limber_noRSD_hmcode20",
+   "delta": 0.13787323672171725,
+   "quantity": "n_rev",
+   "scenario": "lsst_real"
+  },
+  {
+   "chain": "limber_noRSD_hmcode20",
+   "delta": 0.05157063972335063,
+   "quantity": "n_rev",
+   "scenario": "lsst_fourier"
+  }
+ ],
+ "fom_setting_search": {
+  "lsst_fourier": [
+   {
+    "fom": 63128.296959217885,
+    "fom_2sig": 63000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": false,
+    "pair": "om_S8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 64857.44576707488,
+    "fom_2sig": 65000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 64298.56579082817,
+    "fom_2sig": 64000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_S8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 66043.4060642486,
+    "fom_2sig": 66000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 111232.7354213128,
+    "fom_2sig": 110000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": true,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 114135.71083671092,
+    "fom_2sig": 110000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": true,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 107549.7740566197,
+    "fom_2sig": 110000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": true,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 110334.5371806306,
+    "fom_2sig": 110000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": true,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc"
+   }
+  ],
+  "lsst_real": [
+   {
+    "fom": 93211.46228219687,
+    "fom_2sig": 93000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": true,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 96243.95276745572,
+    "fom_2sig": 96000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 94347.87379945154,
+    "fom_2sig": 94000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 97232.59426779013,
+    "fom_2sig": 97000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc"
+   }
+  ],
+  "roman_fourier": [
+   {
+    "fom": 21243.68468699231,
+    "fom_2sig": 21000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": false,
+    "pair": "om_S8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 21775.909277837127,
+    "fom_2sig": 22000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 20945.00286654931,
+    "fom_2sig": 21000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_S8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 21451.508336850195,
+    "fom_2sig": 21000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": false,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy"
+   },
+   {
+    "fom": 36784.14957355834,
+    "fom_2sig": 37000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": true,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 37664.80603684283,
+    "fom_2sig": 38000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 36719.492944977545,
+    "fom_2sig": 37000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": true,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 37591.14112351703,
+    "fom_2sig": 38000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc"
+   }
+  ],
+  "roman_real": [
+   {
+    "fom": 29127.10097966067,
+    "fom_2sig": 29000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": true,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 29925.76812874424,
+    "fom_2sig": 30000.0,
+    "ignore_rows": 0.2,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 29129.96737847687,
+    "fom_2sig": 29000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": true,
+    "pair": "om_S8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc"
+   },
+   {
+    "fom": 29912.510156003886,
+    "fom_2sig": 30000.0,
+    "ignore_rows": 0.3,
+    "matches_paper": false,
+    "pair": "om_sigma8",
+    "primary": true,
+    "version": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc"
+   }
+  ]
+ },
+ "missing_originals": [],
+ "notebook_fiducial_0p107": {
+  "baseline": {
+   "match": true,
+   "printed": 0.107,
+   "r": 0.1071209057721748
+  },
+  "limber": {
+   "match": true,
+   "printed": 0.733,
+   "r": 0.7325634917781929
+  },
+  "noRSD": {
+   "match": true,
+   "printed": 0.729,
+   "r": 0.7293434564879943
+  }
+ },
+ "numpy_check": {
+  "lsst_fourier": {
+   "fom_LNH": [
+    129668.45615453967,
+    129668.45615453922
+   ],
+   "fom_baseline": [
+    111232.73542131258,
+    111232.7354213128
+   ],
+   "max_rel_diff": 3.413852678074926e-11,
+   "n_fwd_LNH": [
+    2.6690711947074472,
+    2.669071194705217
+   ],
+   "r_fid_baseline": [
+    0.11143645310048529,
+    0.11143645309668102
+   ],
+   "r_old_LNH": [
+    3.123715876517478,
+    3.1237158765153543
+   ],
+   "rows_kept_baseline": [
+    257501,
+    257501
+   ]
+  },
+  "lsst_real": {
+   "fom_LNH": [
+    92421.83460127813,
+    92421.83460126811
+   ],
+   "fom_baseline": [
+    93211.46228219637,
+    93211.46228219687
+   ],
+   "max_rel_diff": 2.815062187164946e-10,
+   "n_fwd_LNH": [
+    2.2915854376800953,
+    2.291585437677788
+   ],
+   "r_fid_baseline": [
+    0.07209787790047716,
+    0.07209787792077316
+   ],
+   "r_old_LNH": [
+    2.7640256961665615,
+    2.764025696164365
+   ],
+   "rows_kept_baseline": [
+    479377,
+    479377
+   ]
+  },
+  "roman_fourier": {
+   "fom_LNH": [
+    40683.356373059505,
+    40683.356373059505
+   ],
+   "fom_baseline": [
+    36784.149573557945,
+    36784.14957355834
+   ],
+   "max_rel_diff": 2.042714577020757e-11,
+   "n_fwd_LNH": [
+    0.6257793430854022,
+    0.6257793430726193
+   ],
+   "r_fid_baseline": [
+    0.18167169999245109,
+    0.18167169999178137
+   ],
+   "r_old_LNH": [
+    1.1243913372987038,
+    1.1243913372846708
+   ],
+   "rows_kept_baseline": [
+    463792,
+    463792
+   ]
+  },
+  "roman_real": {
+   "fom_LNH": [
+    32330.127192369408,
+    32330.12719236981
+   ],
+   "fom_baseline": [
+    29127.10097966051,
+    29127.10097966067
+   ],
+   "max_rel_diff": 3.140107301264563e-11,
+   "n_fwd_LNH": [
+    0.4813624647985881,
+    0.4813624647834728
+   ],
+   "r_fid_baseline": [
+    0.2505857273010616,
+    0.25058572730763573
+   ],
+   "r_old_LNH": [
+    0.960858550926077,
+    0.9608585509083407
+   ],
+   "rows_kept_baseline": [
+    511066,
+    511066
+   ]
+  }
+ },
+ "numpy_check_ok": true,
+ "paper_sync": [
+  {
+   "match": true,
+   "n_fwd": 0.2973431962555893,
+   "n_rev": 0.3258343654222015,
+   "paper": 0.73,
+   "quantity": "bias Limber",
+   "r_old": 0.7298029397997671,
+   "r_old_2dp": "0.73",
+   "scenario": "Roman-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.27767982842306743,
+   "n_rev": 0.3175713701436154,
+   "paper": 0.7,
+   "quantity": "bias noRSD",
+   "r_old": 0.7026373894453182,
+   "r_old_2dp": "0.70",
+   "scenario": "Roman-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.21499278819378054,
+   "n_rev": 0.23612010336461733,
+   "paper": 0.61,
+   "quantity": "bias HMCode",
+   "r_old": 0.610906179924406,
+   "r_old_2dp": "0.61",
+   "scenario": "Roman-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.4813624647834728,
+   "n_rev": 0.5212038447208491,
+   "paper": 0.96,
+   "quantity": "bias Limber+noRSD+HMCode",
+   "r_old": 0.9608585509083407,
+   "r_old_2dp": "0.96",
+   "scenario": "Roman-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.03874819016838646,
+   "n_rev": null,
+   "paper": 0.25,
+   "quantity": "Baseline mean vs fiducial",
+   "r_old": 0.25058572730763573,
+   "r_old_2dp": "0.25",
+   "scenario": "Roman-Real",
+   "where": "main.tex:620"
+  },
+  {
+   "fom": 29127.10097966067,
+   "fom_2sig": 29000.0,
+   "match": true,
+   "paper": 29000.0,
+   "per_file_spread": 0.11188735445259657,
+   "quantity": "Baseline FoM(Om,S8)",
+   "scenario": "Roman-Real",
+   "where": "main.tex:636"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.31445760034229375,
+   "n_rev": 0.3437408615803129,
+   "paper": 0.75,
+   "quantity": "bias Limber",
+   "r_old": 0.7529404319069221,
+   "r_old_2dp": "0.75",
+   "scenario": "Roman-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.312122690676512,
+   "n_rev": 0.3468556650077692,
+   "paper": 0.75,
+   "quantity": "bias noRSD",
+   "r_old": 0.7498097844669206,
+   "r_old_2dp": "0.75",
+   "scenario": "Roman-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.18363296077216273,
+   "n_rev": 0.20317232203515012,
+   "paper": 0.56,
+   "quantity": "bias HMCode",
+   "r_old": 0.5611973192262429,
+   "r_old_2dp": "0.56",
+   "scenario": "Roman-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.6257793430726193,
+   "n_rev": 0.706599512015429,
+   "paper": 1.12,
+   "quantity": "bias Limber+noRSD+HMCode",
+   "r_old": 1.1243913372846708,
+   "r_old_2dp": "1.12",
+   "scenario": "Roman-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.020514288630164544,
+   "n_rev": null,
+   "paper": 0.18,
+   "quantity": "Baseline mean vs fiducial",
+   "r_old": 0.18167169999178137,
+   "r_old_2dp": "0.18",
+   "scenario": "Roman-Harmonic",
+   "where": "main.tex:620"
+  },
+  {
+   "fom": 36784.14957355834,
+   "fom_2sig": 37000.0,
+   "match": true,
+   "paper": 37000.0,
+   "per_file_spread": 0.09700701487141607,
+   "quantity": "Baseline FoM(Om,S8)",
+   "scenario": "Roman-Harmonic",
+   "where": "main.tex:636"
+  },
+  {
+   "match": true,
+   "n_fwd": 1.2737248228044173,
+   "n_rev": 1.0490717977792767,
+   "paper": 1.79,
+   "quantity": "bias Limber",
+   "r_old": 1.7864644134573986,
+   "r_old_2dp": "1.79",
+   "scenario": "Rubin-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 1.5492890893497318,
+   "n_rev": 1.3997084318356556,
+   "paper": 2.05,
+   "quantity": "bias noRSD",
+   "r_old": 2.053965700706034,
+   "r_old_2dp": "2.05",
+   "scenario": "Rubin-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.4954928912141868,
+   "n_rev": 0.5164140687982608,
+   "paper": 0.98,
+   "quantity": "bias HMCode",
+   "r_old": 0.9773730577029875,
+   "r_old_2dp": "0.98",
+   "scenario": "Rubin-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 2.291585437677788,
+   "n_rev": 2.0197265743380397,
+   "paper": 2.76,
+   "quantity": "bias Limber+noRSD+HMCode",
+   "r_old": 2.764025696164365,
+   "r_old_2dp": "2.76",
+   "scenario": "Rubin-Real",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.0032532049057301293,
+   "n_rev": null,
+   "paper": 0.07,
+   "quantity": "Baseline mean vs fiducial",
+   "r_old": 0.07209787792077316,
+   "r_old_2dp": "0.07",
+   "scenario": "Rubin-Real",
+   "where": "main.tex:620"
+  },
+  {
+   "fom": 93211.46228219687,
+   "fom_2sig": 93000.0,
+   "match": true,
+   "paper": 93000.0,
+   "per_file_spread": 0.16350552404970556,
+   "quantity": "Baseline FoM(Om,S8)",
+   "scenario": "Rubin-Real",
+   "where": "main.tex:636"
+  },
+  {
+   "match": true,
+   "n_fwd": 1.4606132307385014,
+   "n_rev": 1.6445160283164484,
+   "paper": 1.97,
+   "quantity": "bias Limber",
+   "r_old": 1.9682976396859555,
+   "r_old_2dp": "1.97",
+   "scenario": "Rubin-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 1.8121391376207483,
+   "n_rev": 2.0952769915706573,
+   "paper": 2.31,
+   "quantity": "bias noRSD",
+   "r_old": 2.3064103905695315,
+   "r_old_2dp": "2.31",
+   "scenario": "Rubin-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.7354650884593948,
+   "n_rev": 0.852459643696999,
+   "paper": 1.24,
+   "quantity": "bias HMCode",
+   "r_old": 1.2426331286772756,
+   "r_old_2dp": "1.24",
+   "scenario": "Rubin-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 2.669071194705217,
+   "n_rev": 3.0019241870190707,
+   "paper": 3.12,
+   "quantity": "bias Limber+noRSD+HMCode",
+   "r_old": 3.1237158765153543,
+   "r_old_2dp": "3.12",
+   "scenario": "Rubin-Harmonic",
+   "where": "main.tex:584-589"
+  },
+  {
+   "match": true,
+   "n_fwd": 0.007757848273694222,
+   "n_rev": null,
+   "paper": 0.11,
+   "quantity": "Baseline mean vs fiducial",
+   "r_old": 0.11143645309668102,
+   "r_old_2dp": "0.11",
+   "scenario": "Rubin-Harmonic",
+   "where": "main.tex:620"
+  },
+  {
+   "fom": 111232.7354213128,
+   "fom_2sig": 110000.0,
+   "match": true,
+   "paper": 110000.0,
+   "per_file_spread": 0.17734172880911905,
+   "quantity": "Baseline FoM(Om,S8)",
+   "scenario": "Rubin-Harmonic",
+   "where": "main.tex:636"
+  }
+ ],
+ "paper_sync_n_match": 24,
+ "paper_sync_n_total": 24,
+ "sources": {
+  "lsst_fourier": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc": {
+     "bytes": 303854720,
+     "copies": [
+      "contours_lsst_fourier_lcdm/data/lsst_lcdm_baseline_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_baseline_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_baseline_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_fourier_lcdm/data/lsst_lcdm_baseline_mcmc",
+     "txt_sha256": {
+      "1.txt": "65a28f9947a48abdc8f1c3a81dff62e00406dc76fc57528bc9a3cc3523a4715b",
+      "2.txt": "34c417a3934febf0d1d0b98de9a536d9d71a4dc3bf67ce4251239f24c00b908b",
+      "3.txt": "0ff8a7ecb6113484462acb0221435aebdffdeecbfcd2baef8e1666381f8d2eb3",
+      "4.txt": "053080f7f36910b1c9962f04da7de8bc87d345a8bf8ee01efd34dc68b0dd017e"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy": {
+     "bytes": 248180432,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_baseline_mcmc",
+      "contours_all_lcdm/data/lsst_fourier/lsst_lcdm_baseline_mcmc",
+      "contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_baseline_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_baseline_mcmc_legacy"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_baseline_mcmc",
+     "txt_sha256": {
+      "1.txt": "fb2515e2c8d88beb01b9a49e8a7a60e61f79afe1056726472b9392bf3271cc70",
+      "2.txt": "42ccecd34f394d0bd832f7903a36439777e3fa695586d2d9a1d4a0fc052fb2ee",
+      "3.txt": "a39326f7bf0ee93c413249db4c34a0ece3e7e91d408977f1a423ece0e22fe4a3",
+      "4.txt": "3462e9ac9aa7f9716b74b8f3f69bb176e65ec4a69215bc02e10a3060a88991e9"
+     }
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc": {
+     "bytes": 730112256,
+     "copies": [
+      "contours_lsst_fourier_lcdm/data/lsst_lcdm_hmcode20_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_hmcode20_mcmc"
+     ],
+     "n_files": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_fourier_lcdm/data/lsst_lcdm_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "fe8291a7e421cb7f1add8e0b398007875bb39738ab976d36f731462851003dc9",
+      "2.txt": "96fb0af21c1bdd4412096ffb673ef05b56874d2babfb57fbc0280c85dd3a6b9e",
+      "3.txt": "e11799f8d021c179e01e037151c19b8d9365304d180ab34b8d2e1dfc82de4314",
+      "4.txt": "5d984c83118694138971c63a2abf6619e3f96de7d36ed230516bc2f64c853de5",
+      "5.txt": "d427a945acde96b0f191d5fa7f93b424af5e80cf4d40120cee0ccc3f12c3ec65",
+      "6.txt": "7564604df928cd6836da09afb80e1d23bed398311c34feaadad32f9a7a4f2d39"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy": {
+     "bytes": 378357088,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_hmcode20_mcmc",
+      "contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_hmcode20_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "17ce6412c57609b36993bb12d025f54cd60d26e781cb423703e9ba4905e1c7e5",
+      "2.txt": "89fdc9fd32aaa05060a16bd2b0f9bb98909282e31cec43a222a4713196069d58",
+      "3.txt": "1a60c5d6c76762e950ab86c935a47f81d516bc89caedc32655c3d79ef88bd3e0",
+      "4.txt": "a7110be71fac8b75db7fe44418b60559313cedac7c9633252caa445123055986"
+     }
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc": {
+     "bytes": 676797024,
+     "copies": [
+      "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_limber_mcmc"
+     ],
+     "n_files": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_mcmc",
+     "txt_sha256": {
+      "1.txt": "ce2015816867d75a397fe24b0f3a381a7d8716fdf3601bd7d6d4600cf8ec80df",
+      "2.txt": "623a2f1e19b6970fefddf85fe55dc6f0be2ae29c5a7df9b33abc44fc5f668470",
+      "3.txt": "e26948bf4bea4730119de5eb94bc7a6ead51ef515fd1130cc2218f2a349ece71",
+      "4.txt": "0864166b63b01b2f36c1bf70e09b36ff79d2e541c407fe6cfdced61167efe4e9",
+      "5.txt": "54088a12cf7ddcb56f8a8ff4cba2905ee43f8a74d26e6446fb5f83b02bb829db",
+      "6.txt": "a0c3fe2c38925962b3532f44034182471fa945ea50487435825a4dff14f2e64e"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy": {
+     "bytes": 340430000,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_limber_mcmc",
+      "contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_limber_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_limber_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_limber_mcmc",
+     "txt_sha256": {
+      "1.txt": "b881dee233acf05b31836806d4fae71ac648f177f3bc8075acd6b89b96a07393",
+      "2.txt": "b60af8538e136fe97e9346fb7c26bcdcb66c1116567d67f87118a7f963c211d0",
+      "3.txt": "27d8956a51338bcb1f68fcc1d2db799f5bbf8a7827dc4d2498384f7040c5d5ff",
+      "4.txt": "05de9d7b8b5e06a77610e383d8520d8582074fbf2af5f8d257123a512c991868"
+     }
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "bytes": 408667040,
+     "copies": [
+      "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_limber_noRSD_hmcode20_mcmc"
+     ],
+     "n_files": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "9aa08f5d96a7b607eea67564dee97a4f5e3ace01a90e47a6e301b3591d5cfbaa",
+      "2.txt": "3ff600351a69dc0dd642e8f0fe11fd7892000b5fbb516943e5cace2e13725ba8",
+      "3.txt": "5120de3fc165e92394f78db904025137ba28e3ef0df0bf24f17e1f3385159a7c",
+      "4.txt": "add9ce52b6c929ce6fb26cafc415561e9ffabcf348b230cb90125522535039d2",
+      "5.txt": "8a78132d41bb918c9bdefdf151439ad3883064bd8464876b923db9c0268388a7",
+      "6.txt": "dd9be0602c08ec3c85fad06e44e9e5cc54fa60daa985f7733521841f900c313d"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy": {
+     "bytes": 138813312,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_limber_noRSD_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "24dd6f4f8b006955981e1cdf2dd4281f557afba27b385b7e18f6c05ca111ddeb",
+      "2.txt": "67cb26e6ea51aef2efa7d4280e06d38f569e3d200a8a07426e8aead0fdf61cbf",
+      "3.txt": "d04f610ad00a46fa25db4a56e1f3c30ede89666b0a1b9941569e4c6bbda767e1",
+      "4.txt": "78b3f3ede60f56e315f237c78fa8fe6b3806c77aa42ec6d88faffbeb545fa8ed"
+     }
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc": {
+     "bytes": 446004128,
+     "copies": [
+      "contours_lsst_fourier_lcdm/data/lsst_lcdm_noRSD_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_noRSD_mcmc"
+     ],
+     "n_files": 6,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_fourier_lcdm/data/lsst_lcdm_noRSD_mcmc",
+     "txt_sha256": {
+      "1.txt": "9f08fdcb6d0b708fe11b617fdfd3b6ea890bb39469db4e9eac2c8503bacaee9f",
+      "2.txt": "4325bdeb792975d6ae1c1cb625991b7ff663bd5ae03c88768989355425b2bf90",
+      "3.txt": "22d0987ed41b00994637711499145c8121951a1afa19a8deae0488d9ed92e030",
+      "4.txt": "12cf52da00651fd0017cffdf02b3040d96c631d4f4c67c8ab14b2103e60faf7c",
+      "5.txt": "83a458e25b290eb18e89b8a028661ff291e3e59e9bb3a82fad894cb8e1d58939",
+      "6.txt": "51136f6c63603723ae899c79ebdf0314de07f856120e1788de2d1a53fb22f07c"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy": {
+     "bytes": 274892800,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_noRSD_mcmc",
+      "contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_noRSD_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_noRSD_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_noRSD_mcmc",
+     "txt_sha256": {
+      "1.txt": "e229c19b0a7ff03c5157e37a97b825b7573774d52c16e07d1fa96b791b3a7d5c",
+      "2.txt": "7777a75387c4ab29abdc891d1f4d1aca782cbf3b3b173b79c8b447dad88f8738",
+      "3.txt": "51a136872c17546e6f4a81bd1025ae0b908182662b9db179375b3bfe69837312",
+      "4.txt": "f4fa80d96f206d6b2f7e59023c427d9786391cd1ce48a03562b5af6697de057c"
+     }
+    }
+   }
+  },
+  "lsst_real": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc": {
+     "bytes": 563870725,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_real/lsst_lcdm_baseline_mcmc",
+      "contours_all_lcdm/data/lsst_real/lsst_lcdm_baseline_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_baseline_mcmc",
+      "contours_lsst_real_lcdm/data/lsst_lcdm_baseline_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_real_lcdm/data/lsst_lcdm_baseline_mcmc",
+     "txt_sha256": {
+      "1.txt": "2cddc51750da9e8b42f78920687c374d7f5214533fa6fc9f0c192ee88883117d",
+      "2.txt": "673d1bd92161c46989b9534f70f318cdfceeec286b8b1e5de9e3f3ba686939aa",
+      "3.txt": "d6ed1af0829897596fc36f89a8ed3db549c6164b59509afaea5894256270d5c4",
+      "4.txt": "222fed703c78b66dad8046c8e31ac902fd94b371b7ba6553dde13932109fbf47"
+     }
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_hmcode20_mcmc": {
+     "bytes": 290051958,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_real/lsst_lcdm_hmcode20_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_hmcode20_mcmc",
+      "contours_lsst_real_lcdm/data/lsst_lcdm_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_real_lcdm/data/lsst_lcdm_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "247619460214ea5cb67d2836d17f5bcade6129ddba264225dd7bf70438e97774",
+      "2.txt": "43eefcb3f0c56bf99bc521b884b205ebd5bde3cafd261a71f00b13f3e640527a",
+      "3.txt": "94de9d4fe5e3d219102c9edf38695bf741c12b3f94baa44e7f46793cc13bed05",
+      "4.txt": "cd7c60cd94441e57acd75aa196862a222fda962e0d94ab8f88fbac9a7492ef70"
+     }
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_mcmc": {
+     "bytes": 256106324,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_real/lsst_lcdm_limber_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_limber_mcmc",
+      "contours_lsst_real_lcdm/data/lsst_lcdm_limber_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_real_lcdm/data/lsst_lcdm_limber_mcmc",
+     "txt_sha256": {
+      "1.txt": "fb8dc5f504667c763d2bc1c0283d032a3a75880a4df089ef03f719f0bdd72799",
+      "2.txt": "761e4569582c3a2681d2120bb5305ab719412e04e902f6ac40018b0049f9c2d8",
+      "3.txt": "a0a2b2ada4d936f32ed8ad9e5b9f767341fa53943b21750cd1a65e28eb852bb1",
+      "4.txt": "78bff406f3db62fb409241d7df067fe3a545ff791a041986e8edd04b1ba72368"
+     }
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "bytes": 236320858,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_real/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_lsst_real_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_real_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "9f2c138e42913d6e29b07b47dc9ca9729b8f9a1ef20ba9bab86a20900714e616",
+      "2.txt": "5c3094319d24ca2ee140f5b73c5f2420a618b1e7a3af4eead4799b1a215eca8a",
+      "3.txt": "20811f262f23db8737d49ac5ccf514f4e44bac955e6e350c95136340b75fd028",
+      "4.txt": "95c33be6b7372ba7112b2bb62900a65dcb076e74d7a9aff9270ecdb55b54c550"
+     }
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_noRSD_mcmc": {
+     "bytes": 265430693,
+     "copies": [
+      "FoM_all_lcdm/data/lsst_real/lsst_lcdm_noRSD_mcmc",
+      "contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_noRSD_mcmc",
+      "contours_lsst_real_lcdm/data/lsst_lcdm_noRSD_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_noRSD_mcmc",
+     "primary": true,
+     "representative": "contours_lsst_real_lcdm/data/lsst_lcdm_noRSD_mcmc",
+     "txt_sha256": {
+      "1.txt": "094dfdff6dd80a1ebb4376a7729aedd51c9bb44e59c83eafac5be7c28009d074",
+      "2.txt": "cfb01b81d129132cbdcbb74d689ced18f884295f88f0ca9dc41c9c4bf3682e8e",
+      "3.txt": "daf7c205be6fbe1e1110164aeb7cf263383d40d2a4b695f1fbc0740593538930",
+      "4.txt": "de0d080cee5e495f5e5b958e167c4bde785847c581c3fd9e0a04993700e49b80"
+     }
+    }
+   }
+  },
+  "roman_fourier": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc": {
+     "bytes": 603512463,
+     "copies": [
+      "contours_roman_fourier_lcdm/data/roman_lcdm_baseline_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_baseline_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc",
+     "primary": true,
+     "representative": "contours_roman_fourier_lcdm/data/roman_lcdm_baseline_mcmc",
+     "txt_sha256": {
+      "1.txt": "ba55ba33813391475df7fd9ec9b1e73fcbab4399c6dcee1c8204b6dd0657c686",
+      "2.txt": "acab230890c9cf916ca2f46d533a6044bfe401fbccffe3f579d1df22dfd606ff",
+      "3.txt": "50ecc38665b87e19ecdee08f288f4a425870bdae16cba3ce1d2bdd55a44695b0",
+      "4.txt": "8eed4a8bc81b41cd7c47c9fd15a8dd93460714b5fa530b7dc5c73200bafea977"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy": {
+     "bytes": 331104624,
+     "copies": [
+      "FoM_all_lcdm/data/roman_fourier/roman_lcdm_baseline_mcmc",
+      "contours_all_lcdm/data/roman_fourier/roman_lcdm_baseline_mcmc",
+      "contours_roman_fourier_lcdm/data/legacy/roman_lcdm_baseline_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_baseline_mcmc_legacy"
+     ],
+     "n_files": 8,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/roman_fourier/roman_lcdm_baseline_mcmc",
+     "txt_sha256": {
+      "1.txt": "06e28c73d54e73a011355aba7b72b9604deb3dde01551905e847f949a319c735",
+      "2.txt": "5dca26f12321e209d3790b47149356eaf8890fd01528b1d923659761606147ea",
+      "3.txt": "05b9e1b55b798126d6e8251dead6611ee7f63c91746963d4014525ac696c63a1",
+      "4.txt": "8636d55adc4650be0ccd4d79f455a01ff65d7bc00f669be061572d113aa6c268",
+      "5.txt": "0c8139b4627f70efbc349280dbd00f3ad159d962ac97e7212fb73f70eb30d080",
+      "6.txt": "78f55d66426870cea5c35e1f91f4cfcf4492ed5788fbdd95e848ea7085b26e73",
+      "7.txt": "80c2554cedd098cf8f92fc6d4f6c9f53ad75dc7af0954677976bb978c4590432",
+      "8.txt": "4324fd35c6ceb92a7ba4b578eeb8ff48d2d954380eef5236e4a061f1aea5d02b"
+     }
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc": {
+     "bytes": 444671478,
+     "copies": [
+      "contours_roman_fourier_lcdm/data/roman_lcdm_hmcode20_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_roman_fourier_lcdm/data/roman_lcdm_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "ed42f9b27da8962485cd3cae2f896af70c7c040352bdf9f3303b460ca71375d8",
+      "2.txt": "f6f50c72046e7780afc668b73d8b5736ed4c6f865552c4b56990f8b9fcbab27d",
+      "3.txt": "4a8ba6d13ac3f368b19bc13160ca93949980711e1aefe42571fe941e54f92bc6",
+      "4.txt": "7bccd94f52aa40cb13cbfaf1a79d230800850b0f986e56944234223e092bab00"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy": {
+     "bytes": 322348773,
+     "copies": [
+      "FoM_all_lcdm/data/roman_fourier/roman_lcdm_hmcode20_mcmc",
+      "contours_roman_fourier_lcdm/data/legacy/roman_lcdm_hmcode20_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_hmcode20_mcmc_legacy"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/roman_fourier/roman_lcdm_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "7c350ce4efce0c5be8a5777283fe8213bb4bcf31489fd5d1479c7c20ddce97b2",
+      "2.txt": "06dd70ab0b47653eabcf29385241e89bbffbcfe5f7bbf0af35057d832282be34",
+      "3.txt": "8670960e8a306fcd47aa0371463220dec75e264bc6e6eb612379aec8c5f28510",
+      "4.txt": "c2bda6d6525bdafef623ea8e2e0f6ece11262b8932b359716119b439a5f21d2f"
+     }
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc": {
+     "bytes": 474516948,
+     "copies": [
+      "contours_roman_fourier_lcdm/data/roman_lcdm_limber_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc",
+     "primary": true,
+     "representative": "contours_roman_fourier_lcdm/data/roman_lcdm_limber_mcmc",
+     "txt_sha256": {
+      "1.txt": "44d7a1f525d275009cc139fcacf23cdf83baa41c6b55f5ad528433e513948fe4",
+      "2.txt": "0aad6f19ec8805f728046fd83a19e62f8b86f74c3b934234bd2c740ee2c2a9af",
+      "3.txt": "a0a1e0ea954f1511dbeac321374462140ddb4a4bef6debffec29011bbcceeab1",
+      "4.txt": "92a3693861f2a1a3e8766344c15a1b967108cd30e2cb15ebad2173cb854586bf"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy": {
+     "bytes": 319284069,
+     "copies": [
+      "FoM_all_lcdm/data/roman_fourier/roman_lcdm_limber_mcmc",
+      "contours_roman_fourier_lcdm/data/legacy/roman_lcdm_limber_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_mcmc_legacy"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/roman_fourier/roman_lcdm_limber_mcmc",
+     "txt_sha256": {
+      "1.txt": "ffe97ff1bd882002eda3ca6e99919e7f9a1c90bcbe8dafdd043bc26af5e83151",
+      "2.txt": "1c503b18fef060143c60a524dc7795995bc6e8ce5146ede94b855665e27d17d8",
+      "3.txt": "7e18e5ca47430c5420728cee7930700594786a62de5161554370a166133ca003",
+      "4.txt": "0632215d49fcba5460b0be894a0690244de0dcb1ec40e222cebaa2d72d86c01d"
+     }
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "bytes": 388858263,
+     "copies": [
+      "contours_roman_fourier_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_noRSD_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_roman_fourier_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "3ac71d93a49db2f1167927a6b8fee43efba9b776d9bb78f87a26b6df856e5e67",
+      "2.txt": "12d9e5e7b222b1cec6513fd4b20b88b399265bf9447f833d66b4e8478d61a98d",
+      "3.txt": "0ca058f1590214b7657b1eff7ecd376a6df036681147de5d3489ffc7e9dbb408",
+      "4.txt": "077e9edf8745fe89724e81a5d10dd9669e652b7083b53009e3f9cd125702d1a1"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy": {
+     "bytes": 343490442,
+     "copies": [
+      "FoM_all_lcdm/data/roman_fourier/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_roman_fourier_lcdm/data/legacy/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/roman_fourier/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "791dc8725bad31dea1d9187b3dbfd5cbaee88cf77a0339bedd9f530642275598",
+      "2.txt": "6f17c625a27eb470059c6f0aa52a92d8ed8dff9fc9616e33f3098cde3bafff65",
+      "3.txt": "3e17c2f905cebd7cbc9cd41b8243d0813edd6bc12ed7a4926dc98b46f89b8688",
+      "4.txt": "c0985224eea4b32a453a3f886a69c9aa290619a956f2bb085ae4396cc9a42e6c"
+     }
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc": {
+     "bytes": 393157593,
+     "copies": [
+      "contours_roman_fourier_lcdm/data/roman_lcdm_noRSD_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_noRSD_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc",
+     "primary": true,
+     "representative": "contours_roman_fourier_lcdm/data/roman_lcdm_noRSD_mcmc",
+     "txt_sha256": {
+      "1.txt": "b9d55add1d7f6f1bca6f858586a18a04c840c4a4d80cfa80d7fc9e4c3603a451",
+      "2.txt": "744986865daa7df435d207b07a8045458226042fe3a67ebb14625fbcbcabf62c",
+      "3.txt": "10b8b94c2f98c8cfc74afc7ab36f109e74361a90a3c704329a442352286e9839",
+      "4.txt": "90dc848faef44ce1f2f4c0ecdfe792a3c8ade3db21d09e392f55b76802200446"
+     }
+    },
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy": {
+     "bytes": 278115642,
+     "copies": [
+      "FoM_all_lcdm/data/roman_fourier/roman_lcdm_noRSD_mcmc",
+      "contours_roman_fourier_lcdm/data/legacy/roman_lcdm_noRSD_mcmc",
+      "contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_noRSD_mcmc_legacy"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy",
+     "primary": false,
+     "representative": "FoM_all_lcdm/data/roman_fourier/roman_lcdm_noRSD_mcmc",
+     "txt_sha256": {
+      "1.txt": "a3214e0eef67e93512dcc84c680eb66584ed3e4099620eeb4e5d8d5b0c959274",
+      "2.txt": "02c0e70f538eaf2712e818c45d492f5387dab80f6931dd4317f5674bd9eeeb72",
+      "3.txt": "23d3663d4c83db409eff47f92cb6d58e5b0bbd9b51eb8d3ee89cd9f98be7be12",
+      "4.txt": "689e4f4d8910296caa45bf0686f8ef9d6a233527d265f96211caa5bf774558a9"
+     }
+    }
+   }
+  },
+  "roman_real": {
+   "baseline": {
+    "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc": {
+     "bytes": 663112806,
+     "copies": [
+      "FoM_all_lcdm/data/roman_real/roman_lcdm_baseline_mcmc",
+      "contours_all_lcdm/data/roman_real/roman_lcdm_baseline_mcmc",
+      "contours_roman_real_fourier_lcdm/data/real/roman_lcdm_baseline_mcmc",
+      "contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc",
+     "primary": true,
+     "representative": "contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc",
+     "txt_sha256": {
+      "1.txt": "2d2f17e8f1579a940bfe4e86183d2b06d3c634b9a92980e95adba1b05e48f544",
+      "2.txt": "ad143adac252fcb5a7eac6dfec8eb31da7203b7d004fd79e4eec00357edd7e70",
+      "3.txt": "f285d058e098916907ab82503e1f68ea9fcada611b683ae1f505df3aa2716008",
+      "4.txt": "42a54e3b301966bbdd6befc973cbf2a5a602b0262fa1445696435ac9358d6364"
+     }
+    }
+   },
+   "hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_hmcode20_mcmc": {
+     "bytes": 426351234,
+     "copies": [
+      "FoM_all_lcdm/data/roman_real/roman_lcdm_hmcode20_mcmc",
+      "contours_roman_real_fourier_lcdm/data/real/roman_lcdm_hmcode20_mcmc",
+      "contours_roman_real_lcdm/data/roman_lcdm_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_roman_real_lcdm/data/roman_lcdm_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "27818247ffff7ebf261d019eebe8f8bad72d56f7079e355a8f1444e55fad03e7",
+      "2.txt": "0d4a4f89b32fd313220294cde9423673c6dec11a7c76a5de3c0741686cc38e8a",
+      "3.txt": "013fcf9b91d5b9e320f8fd4ed5f254440a97b790e59efef320be05aa2c25edf1",
+      "4.txt": "c09aa7e2ce04a12d57845d718966282c59f25e4156d6dd0df280f17ae84608a4"
+     }
+    }
+   },
+   "limber": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_mcmc": {
+     "bytes": 470750646,
+     "copies": [
+      "FoM_all_lcdm/data/roman_real/roman_lcdm_limber_mcmc",
+      "contours_roman_real_fourier_lcdm/data/real/roman_lcdm_limber_mcmc",
+      "contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_mcmc",
+     "primary": true,
+     "representative": "contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc",
+     "txt_sha256": {
+      "1.txt": "5b131bf78cfcedcb46778312a07292af1e8192075f13a816f61fa9e618328a28",
+      "2.txt": "bed647719ef878e568f79bb67d9a9832a8825c1eb0f9c448e1705f5fe33e360e",
+      "3.txt": "15816d2508ebf4bcd3b7057aabc4e83300a8482c4939777b9e38880bf3689c0e",
+      "4.txt": "da29078d9ec74a61916b779ac8c7e0a796ef7005114152473c513a33925ffc97"
+     }
+    }
+   },
+   "limber_noRSD_hmcode20": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc": {
+     "bytes": 296077044,
+     "copies": [
+      "FoM_all_lcdm/data/roman_real/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_roman_real_fourier_lcdm/data/real/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+      "contours_roman_real_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "primary": true,
+     "representative": "contours_roman_real_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc",
+     "txt_sha256": {
+      "1.txt": "03faaee2c3c773e6596c885b004d25c16317c11a1524c32bc9e2eb2a67891c06",
+      "2.txt": "7344cf9f2d4ce2180ba2bfbbc3df91605bcd5bd0978b85c9572c088d4f770d57",
+      "3.txt": "c02ef46b9c87f570406562451128376921456366f3efdaab15aa523501d305ca",
+      "4.txt": "0141371649664ad3c22249dbd7aa7edb18c9504bdcaf6391460648e713f0b69b"
+     }
+    }
+   },
+   "noRSD": {
+    "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_noRSD_mcmc": {
+     "bytes": 345926994,
+     "copies": [
+      "FoM_all_lcdm/data/roman_real/roman_lcdm_noRSD_mcmc",
+      "contours_roman_real_fourier_lcdm/data/real/roman_lcdm_noRSD_mcmc",
+      "contours_roman_real_lcdm/data/roman_lcdm_noRSD_mcmc"
+     ],
+     "n_files": 4,
+     "original": "/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_noRSD_mcmc",
+     "primary": true,
+     "representative": "contours_roman_real_lcdm/data/roman_lcdm_noRSD_mcmc",
+     "txt_sha256": {
+      "1.txt": "0806cb3423066394100d5e068d506b227861f2129e0b68a5aa1832264a553ca4",
+      "2.txt": "473ee315a68b396ed749dd2586d375455dc8c90783121b353de30cd1b24389df",
+      "3.txt": "7a8db5ad44f10974047f465f9a5c9283b6218f700c6025812a3629346c6236df",
+      "4.txt": "1b89a5cfe4e78508abaed6696a6ae1443ee03f3f67aebfdc1116eeedf2a3cfea"
+     }
+    }
+   }
+  }
+ },
+ "task": "bias-coverage-all-lcdm-20261212",
+ "yaml_diff_vs_baseline": {
+  "lsst_fourier": {
+   "hmcode20": {
+    "likelihood.lsst_fourier.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ],
+    "sampler.mcmc.covmat": [
+     "./projects/lsst_fourier/data/baseline_stop1.covmat",
+     "./projects/lsst_fourier/data/baseline.covmat"
+    ]
+   },
+   "limber": {
+    "likelihood.lsst_fourier.combo_3x2pt.adopt_nolimber_gg": [
+     "1",
+     "0"
+    ],
+    "sampler.mcmc.covmat": [
+     "./projects/lsst_fourier/data/baseline_stop1.covmat",
+     "./projects/lsst_fourier/data/baseline.covmat"
+    ]
+   },
+   "limber_noRSD_hmcode20": {
+    "likelihood.lsst_fourier.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.lsst_fourier.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ],
+    "likelihood.lsst_fourier.combo_3x2pt.adopt_nolimber_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.lsst_fourier.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ],
+    "sampler.mcmc.covmat": [
+     "./projects/lsst_fourier/data/baseline_stop1.covmat",
+     "./projects/lsst_fourier/data/baseline.covmat"
+    ]
+   },
+   "noRSD": {
+    "likelihood.lsst_fourier.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.lsst_fourier.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ],
+    "sampler.mcmc.covmat": [
+     "./projects/lsst_fourier/data/baseline_stop1.covmat",
+     "./projects/lsst_fourier/data/baseline.covmat"
+    ]
+   }
+  },
+  "lsst_real": {
+   "hmcode20": {
+    "likelihood.lsst_real.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ],
+    "sampler.mcmc.covmat": [
+     "None",
+     "./projects/lsst_real/data/baseline.covmat"
+    ]
+   },
+   "limber": {
+    "likelihood.lsst_real.combo_3x2pt.adopt_limber_gg": [
+     "0",
+     "1"
+    ],
+    "sampler.mcmc.covmat": [
+     "None",
+     "./projects/lsst_real/data/baseline.covmat"
+    ]
+   },
+   "limber_noRSD_hmcode20": {
+    "likelihood.lsst_real.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.lsst_real.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ],
+    "likelihood.lsst_real.combo_3x2pt.adopt_limber_gg": [
+     "0",
+     "1"
+    ],
+    "likelihood.lsst_real.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ],
+    "sampler.mcmc.covmat": [
+     "None",
+     "./projects/lsst_real/data/baseline.covmat"
+    ]
+   },
+   "noRSD": {
+    "likelihood.lsst_real.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.lsst_real.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ],
+    "sampler.mcmc.covmat": [
+     "None",
+     "./projects/lsst_real/data/baseline.covmat"
+    ]
+   }
+  },
+  "roman_fourier": {
+   "hmcode20": {
+    "likelihood.roman_fourier.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ]
+   },
+   "limber": {
+    "likelihood.roman_fourier.combo_3x2pt.adopt_nolimber_gg": [
+     "1",
+     "0"
+    ]
+   },
+   "limber_noRSD_hmcode20": {
+    "likelihood.roman_fourier.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.roman_fourier.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ],
+    "likelihood.roman_fourier.combo_3x2pt.adopt_nolimber_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.roman_fourier.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ]
+   },
+   "noRSD": {
+    "likelihood.roman_fourier.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.roman_fourier.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ]
+   }
+  },
+  "roman_real": {
+   "hmcode20": {
+    "likelihood.roman_real.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ]
+   },
+   "limber": {
+    "likelihood.roman_real.combo_3x2pt.adopt_limber_gg": [
+     "0",
+     "1"
+    ]
+   },
+   "limber_noRSD_hmcode20": {
+    "likelihood.roman_real.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.roman_real.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ],
+    "likelihood.roman_real.combo_3x2pt.adopt_limber_gg": [
+     "0",
+     "1"
+    ],
+    "likelihood.roman_real.combo_3x2pt.non_linear_emul": [
+     "1",
+     "2"
+    ],
+    "sampler.mcmc.covmat": [
+     "None",
+     "./projects/roman_real/data/baseline.covmat"
+    ]
+   },
+   "noRSD": {
+    "likelihood.roman_real.combo_3x2pt.adopt_RSD_gg": [
+     "1",
+     "0"
+    ],
+    "likelihood.roman_real.combo_3x2pt.adopt_RSD_gs": [
+     "1",
+     "0"
+    ]
+   }
+  }
+ }
+}

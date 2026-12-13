@@ -1,0 +1,382 @@
+bias-coverage-all-lcdm-20261212: Omega_m-S8 bias significance and FoM, all LCDM approximation chains
+metric: r^2 = dmu^T C_ref^-1 dmu (posterior means in (omegam,S8)); n = sqrt2 erfinv(1-exp(-r^2/2)).
+"old r" = raw Mahalanobis r: outdated (not coverage-calibrated); it is what the paper quotes.
+forward: C_ref = C_baseline (paper direction); reverse: C_ref = C_test; fid: fiducial vs each chain.
+check values: n(r^2=1) = 0.5150, n(r^2=2.2958) = 1.0000
+
+PAPER SYNC (primary copies, ignore_rows 0.2; bias = old r to 2 decimals, FoM to 2 significant digits)
+scenario        quantity                       where               paper  reproduced match  n fwd  n rev
+Roman-Real      bias Limber                    main.tex:584-589     0.73        0.73 True   0.297  0.326
+Roman-Real      bias noRSD                     main.tex:584-589     0.70        0.70 True   0.278  0.318
+Roman-Real      bias HMCode                    main.tex:584-589     0.61        0.61 True   0.215  0.236
+Roman-Real      bias Limber+noRSD+HMCode       main.tex:584-589     0.96        0.96 True   0.481  0.521
+Roman-Real      Baseline mean vs fiducial      main.tex:620         0.25        0.25 True   0.039      -
+Roman-Real      Baseline FoM(Om,S8)            main.tex:636      2.9e+04     29127.1 True   (2 s.f. 2.9e+04; per-file spread 11.2%)
+Roman-Harmonic  bias Limber                    main.tex:584-589     0.75        0.75 True   0.314  0.344
+Roman-Harmonic  bias noRSD                     main.tex:584-589     0.75        0.75 True   0.312  0.347
+Roman-Harmonic  bias HMCode                    main.tex:584-589     0.56        0.56 True   0.184  0.203
+Roman-Harmonic  bias Limber+noRSD+HMCode       main.tex:584-589     1.12        1.12 True   0.626  0.707
+Roman-Harmonic  Baseline mean vs fiducial      main.tex:620         0.18        0.18 True   0.021      -
+Roman-Harmonic  Baseline FoM(Om,S8)            main.tex:636      3.7e+04     36784.1 True   (2 s.f. 3.7e+04; per-file spread 9.7%)
+Rubin-Real      bias Limber                    main.tex:584-589     1.79        1.79 True   1.274  1.049
+Rubin-Real      bias noRSD                     main.tex:584-589     2.05        2.05 True   1.549  1.400
+Rubin-Real      bias HMCode                    main.tex:584-589     0.98        0.98 True   0.495  0.516
+Rubin-Real      bias Limber+noRSD+HMCode       main.tex:584-589     2.76        2.76 True   2.292  2.020
+Rubin-Real      Baseline mean vs fiducial      main.tex:620         0.07        0.07 True   0.003      -
+Rubin-Real      Baseline FoM(Om,S8)            main.tex:636      9.3e+04     93211.5 True   (2 s.f. 9.3e+04; per-file spread 16.4%)
+Rubin-Harmonic  bias Limber                    main.tex:584-589     1.97        1.97 True   1.461  1.645
+Rubin-Harmonic  bias noRSD                     main.tex:584-589     2.31        2.31 True   1.812  2.095
+Rubin-Harmonic  bias HMCode                    main.tex:584-589     1.24        1.24 True   0.735  0.852
+Rubin-Harmonic  bias Limber+noRSD+HMCode       main.tex:584-589     3.12        3.12 True   2.669  3.002
+Rubin-Harmonic  Baseline mean vs fiducial      main.tex:620         0.11        0.11 True   0.008      -
+Rubin-Harmonic  Baseline FoM(Om,S8)            main.tex:636      1.1e+05    111232.7 True   (2 s.f. 1.1e+05; per-file spread 17.7%)
+24/24 paper numbers reproduced
+
+FoM SETTING SEARCH (baseline; every version, burn-in, parameter pair)
+  Roman-Real      PRIMARY ib=0.2 om_S8         29127.1 -> 2.9e+04 (paper 2.9e+04) MATCH  /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc
+  Roman-Real      PRIMARY ib=0.2 om_sigma8     29925.8 -> 3e+04 (paper 2.9e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc
+  Roman-Real      PRIMARY ib=0.3 om_S8         29130.0 -> 2.9e+04 (paper 2.9e+04) MATCH  /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc
+  Roman-Real      PRIMARY ib=0.3 om_sigma8     29912.5 -> 3e+04 (paper 2.9e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc
+  Roman-Harmonic  other   ib=0.2 om_S8         21243.7 -> 2.1e+04 (paper 3.7e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy
+  Roman-Harmonic  other   ib=0.2 om_sigma8     21775.9 -> 2.2e+04 (paper 3.7e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy
+  Roman-Harmonic  other   ib=0.3 om_S8         20945.0 -> 2.1e+04 (paper 3.7e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy
+  Roman-Harmonic  other   ib=0.3 om_sigma8     21451.5 -> 2.1e+04 (paper 3.7e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy
+  Roman-Harmonic  PRIMARY ib=0.2 om_S8         36784.1 -> 3.7e+04 (paper 3.7e+04) MATCH  /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc
+  Roman-Harmonic  PRIMARY ib=0.2 om_sigma8     37664.8 -> 3.8e+04 (paper 3.7e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc
+  Roman-Harmonic  PRIMARY ib=0.3 om_S8         36719.5 -> 3.7e+04 (paper 3.7e+04) MATCH  /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc
+  Roman-Harmonic  PRIMARY ib=0.3 om_sigma8     37591.1 -> 3.8e+04 (paper 3.7e+04)   /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc
+  Rubin-Real      PRIMARY ib=0.2 om_S8         93211.5 -> 9.3e+04 (paper 9.3e+04) MATCH  /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Real      PRIMARY ib=0.2 om_sigma8     96244.0 -> 9.6e+04 (paper 9.3e+04)   /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Real      PRIMARY ib=0.3 om_S8         94347.9 -> 9.4e+04 (paper 9.3e+04)   /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Real      PRIMARY ib=0.3 om_sigma8     97232.6 -> 9.7e+04 (paper 9.3e+04)   /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Harmonic  other   ib=0.2 om_S8         63128.3 -> 6.3e+04 (paper 1.1e+05)   /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy
+  Rubin-Harmonic  other   ib=0.2 om_sigma8     64857.4 -> 6.5e+04 (paper 1.1e+05)   /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy
+  Rubin-Harmonic  other   ib=0.3 om_S8         64298.6 -> 6.4e+04 (paper 1.1e+05)   /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy
+  Rubin-Harmonic  other   ib=0.3 om_sigma8     66043.4 -> 6.6e+04 (paper 1.1e+05)   /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy
+  Rubin-Harmonic  PRIMARY ib=0.2 om_S8        111232.7 -> 1.1e+05 (paper 1.1e+05) MATCH  /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Harmonic  PRIMARY ib=0.2 om_sigma8    114135.7 -> 1.1e+05 (paper 1.1e+05) MATCH  /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Harmonic  PRIMARY ib=0.3 om_S8        107549.8 -> 1.1e+05 (paper 1.1e+05) MATCH  /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Harmonic  PRIMARY ib=0.3 om_sigma8    110334.5 -> 1.1e+05 (paper 1.1e+05) MATCH  /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc
+
+== Roman-Real  (fiducial omegam=0.316, sigma8=0.81164266, S8=0.833005)
+   approximation           ib   old r   n fwd   n rev       dOm       dS8
+   Limber                 0.2  0.7298  0.2973  0.3258  -0.00676  -0.00141
+   Limber                 0.3  0.7293  0.2970  0.3222  -0.00671  -0.00132
+   noRSD                  0.2  0.7026  0.2777  0.3176  -0.00658  -0.00157
+   noRSD                  0.3  0.7031  0.2780  0.3108  -0.00656  -0.00152
+   HMCode                 0.2  0.6109  0.2150  0.2361  -0.00407  -0.00272
+   HMCode                 0.3  0.6106  0.2148  0.2355  -0.00421  -0.00270
+   Limber+noRSD+HMCode    0.2  0.9609  0.4814  0.5212  -0.00879  -0.00332
+   Limber+noRSD+HMCode    0.3  1.0264  0.5381  0.5802  -0.00946  -0.00341
+   chain                   ib  mean Om  mean S8   fid r   fid n  FoM(Om,S8)  FoM(Om,s8)  spread   dFoM%  cov68  cov95
+   baseline               0.2  0.31770  0.83285  0.2506  0.0387     29127.1     29925.8   0.112    0.00  0.691  0.951
+   baseline               0.3  0.31772  0.83284  0.2546  0.0400     29130.0     29912.5   0.110    0.00  0.690  0.951
+                              per-file FoM(Om,S8) at 0.2: 1.txt=28767 2.txt=30672 3.txt=27413 4.txt=29105
+   limber                 0.2  0.31094  0.83144  0.5575  0.1814     31088.3     31552.0   0.057    6.73  0.676  0.958
+   limber                 0.3  0.31101  0.83152  0.5461  0.1745     30848.1     31314.4   0.053    5.90  0.678  0.958
+                              per-file FoM(Om,S8) at 0.2: 1.txt=31970 2.txt=30187 3.txt=31775 4.txt=30889
+   noRSD                  0.2  0.31111  0.83128  0.5677  0.1877     32316.2     32941.0   0.106   10.95  0.671  0.962
+   noRSD                  0.3  0.31116  0.83132  0.5580  0.1817     31926.2     32562.0   0.098    9.60  0.672  0.963
+                              per-file FoM(Om,S8) at 0.2: 1.txt=33636 2.txt=33396 3.txt=30219 4.txt=32752
+   hmcode20               0.2  0.31363  0.83013  0.6770  0.2596     29665.1     30176.3   0.033    1.85  0.688  0.952
+   hmcode20               0.3  0.31351  0.83014  0.6742  0.2576     29874.1     30354.4   0.016    2.55  0.686  0.952
+                              per-file FoM(Om,S8) at 0.2: 1.txt=30198 2.txt=30088 3.txt=29738 4.txt=29220
+   limber_noRSD_hmcode20  0.2  0.30890  0.82953  0.8985  0.4291     32330.1     32669.7   0.291   11.00  0.676  0.953
+   limber_noRSD_hmcode20  0.3  0.30826  0.82943  0.9572  0.4782     32278.0     32725.7   0.192   10.81  0.674  0.957
+                              per-file FoM(Om,S8) at 0.2: 1.txt=30684 2.txt=34018 3.txt=29316 4.txt=38715
+
+== Roman-Harmonic  (fiducial omegam=0.316, sigma8=0.81164266, S8=0.833005)
+   approximation           ib   old r   n fwd   n rev       dOm       dS8
+   Limber                 0.2  0.7529  0.3145  0.3437  -0.00583  -0.00122
+   Limber                 0.3  0.7571  0.3176  0.3495  -0.00584  -0.00121
+   noRSD                  0.2  0.7498  0.3121  0.3469  -0.00578  -0.00118
+   noRSD                  0.3  0.7578  0.3181  0.3500  -0.00580  -0.00115
+   HMCode                 0.2  0.5612  0.1836  0.2032  -0.00349  -0.00241
+   HMCode                 0.3  0.5616  0.1839  0.2005  -0.00358  -0.00242
+   Limber+noRSD+HMCode    0.2  1.1244  0.6258  0.7066  -0.00906  -0.00257
+   Limber+noRSD+HMCode    0.3  1.1317  0.6325  0.7122  -0.00914  -0.00265
+   chain                   ib  mean Om  mean S8   fid r   fid n  FoM(Om,S8)  FoM(Om,s8)  spread   dFoM%  cov68  cov95
+   baseline               0.2  0.31679  0.83277  0.1817  0.0205     36784.1     37664.8   0.097    0.00  0.684  0.954
+   baseline               0.3  0.31686  0.83280  0.1854  0.0214     36719.5     37591.1   0.063    0.00  0.683  0.954
+                              per-file FoM(Om,S8) at 0.2: 1.txt=38150 2.txt=37462 3.txt=37989 4.txt=34582
+   limber                 0.2  0.31096  0.83154  0.6528  0.2429     37855.2     38608.6   0.174    2.91  0.680  0.959
+   limber                 0.3  0.31102  0.83158  0.6492  0.2404     37852.7     38582.5   0.169    3.09  0.677  0.959
+                              per-file FoM(Om,S8) at 0.2: 1.txt=41588 2.txt=38414 3.txt=34995 4.txt=37601
+   noRSD                  0.2  0.31101  0.83159  0.6623  0.2494     40035.9     40756.7   0.260    8.84  0.681  0.958
+   noRSD                  0.3  0.31106  0.83165  0.6552  0.2445     39869.9     40613.4   0.244    8.58  0.680  0.958
+                              per-file FoM(Om,S8) at 0.2: 1.txt=42275 2.txt=35018 3.txt=45441 4.txt=39613
+   hmcode20               0.2  0.31330  0.83035  0.6382  0.2330     35674.3     36418.9   0.118   -3.02  0.683  0.951
+   hmcode20               0.3  0.31328  0.83038  0.6237  0.2234     35387.3     36117.5   0.115   -3.63  0.680  0.952
+                              per-file FoM(Om,S8) at 0.2: 1.txt=38042 2.txt=35270 3.txt=33834 4.txt=36721
+   limber_noRSD_hmcode20  0.2  0.30773  0.83020  1.1046  0.6078     40683.4     41034.4   0.121   10.60  0.685  0.955
+   limber_noRSD_hmcode20  0.3  0.30772  0.83015  1.1036  0.6070     40350.5     40680.1   0.141    9.89  0.684  0.955
+                              per-file FoM(Om,S8) at 0.2: 1.txt=41731 2.txt=40408 3.txt=38639 4.txt=43556
+
+== Rubin-Real  (fiducial omegam=0.316, sigma8=0.81164266, S8=0.833005)
+   approximation           ib   old r   n fwd   n rev       dOm       dS8
+   Limber                 0.2  1.7865  1.2737  1.0491  -0.00785  -0.00092
+   Limber                 0.3  1.9001  1.3903  1.1526  -0.00831  -0.00092
+   noRSD                  0.2  2.0540  1.5493  1.3997  -0.00908  -0.00117
+   noRSD                  0.3  2.1892  1.6898  1.5013  -0.00959  -0.00111
+   HMCode                 0.2  0.9774  0.4955  0.5164  -0.00404  -0.00199
+   HMCode                 0.3  1.0746  0.5808  0.5710  -0.00455  -0.00191
+   Limber+noRSD+HMCode    0.2  2.7640  2.2916  2.0197  -0.01237  -0.00198
+   Limber+noRSD+HMCode    0.3  2.8934  2.4274  2.1576  -0.01284  -0.00197
+   chain                   ib  mean Om  mean S8   fid r   fid n  FoM(Om,S8)  FoM(Om,s8)  spread   dFoM%  cov68  cov95
+   baseline               0.2  0.31574  0.83283  0.0721  0.0033     93211.5     96244.0   0.164    0.00  0.703  0.948
+   baseline               0.3  0.31624  0.83280  0.1223  0.0093     94347.9     97232.6   0.062    0.00  0.690  0.951
+                              per-file FoM(Om,S8) at 0.2: 1.txt=99057 2.txt=98083 3.txt=105117 4.txt=89876
+   limber                 0.2  0.30789  0.83192  1.6093  1.0941     85821.2     86976.4   0.153   -7.93  0.689  0.949
+   limber                 0.3  0.30793  0.83188  1.6095  1.0943     86282.8     87467.2   0.214   -8.55  0.688  0.949
+                              per-file FoM(Om,S8) at 0.2: 1.txt=91275 2.txt=78872 3.txt=91981 4.txt=83807
+   noRSD                  0.2  0.30666  0.83166  1.9561  1.4480     92971.8     93907.5   0.100   -0.26  0.678  0.957
+   noRSD                  0.3  0.30665  0.83169  1.9431  1.4346     92642.4     93589.9   0.154   -1.81  0.679  0.956
+                              per-file FoM(Om,S8) at 0.2: 1.txt=96514 2.txt=93096 3.txt=97383 4.txt=88112
+   hmcode20               0.2  0.31170  0.83085  1.0762  0.5822     90586.2     92361.0   0.078   -2.82  0.680  0.958
+   hmcode20               0.3  0.31169  0.83089  1.0765  0.5825     92210.0     94016.8   0.100   -2.27  0.678  0.959
+                              per-file FoM(Om,S8) at 0.2: 1.txt=94864 2.txt=89304 3.txt=87789 4.txt=92479
+   limber_noRSD_hmcode20  0.2  0.30337  0.83085  2.5538  2.0711     92421.8     92785.6   0.214   -0.85  0.677  0.960
+   limber_noRSD_hmcode20  0.3  0.30340  0.83084  2.5789  2.0974     94350.4     94640.4   0.228    0.00  0.677  0.961
+                              per-file FoM(Om,S8) at 0.2: 1.txt=81721 2.txt=98055 3.txt=92928 4.txt=101483
+
+== Rubin-Harmonic  (fiducial omegam=0.316, sigma8=0.81164266, S8=0.833005)
+   approximation           ib   old r   n fwd   n rev       dOm       dS8
+   Limber                 0.2  1.9683  1.4606  1.6445  -0.00803  -0.00132
+   Limber                 0.3  1.9505  1.4422  1.6631  -0.00807  -0.00131
+   noRSD                  0.2  2.3064  1.8121  2.0953  -0.00928  -0.00131
+   noRSD                  0.3  2.2641  1.7680  2.1048  -0.00925  -0.00129
+   HMCode                 0.2  1.2426  0.7355  0.8525  -0.00527  -0.00156
+   HMCode                 0.3  1.2163  0.7107  0.8610  -0.00524  -0.00152
+   Limber+noRSD+HMCode    0.2  3.1237  2.6691  3.0019  -0.01253  -0.00168
+   Limber+noRSD+HMCode    0.3  3.0781  2.6212  3.0535  -0.01253  -0.00168
+   chain                   ib  mean Om  mean S8   fid r   fid n  FoM(Om,S8)  FoM(Om,s8)  spread   dFoM%  cov68  cov95
+   baseline               0.2  0.31625  0.83288  0.1114  0.0078    111232.7    114135.7   0.177    0.00  0.681  0.960
+   baseline               0.3  0.31627  0.83289  0.1124  0.0079    107549.8    110334.5   0.192    0.00  0.680  0.960
+                              per-file FoM(Om,S8) at 0.2: 1.txt=119625 2.txt=114760 3.txt=117867 4.txt=99898
+   limber                 0.2  0.30822  0.83156  2.0664  1.5622    122314.7    123845.0   0.245    9.96  0.683  0.951
+   limber                 0.3  0.30820  0.83158  2.0776  1.5739    121948.6    123491.4   0.278   13.39  0.682  0.952
+                              per-file FoM(Om,S8) at 0.2: 1.txt=120843 2.txt=128364 3.txt=141166 4.txt=111190 5.txt=114926 6.txt=129294
+   noRSD                  0.2  0.30696  0.83157  2.4965  2.0110    127246.0    128686.3   0.097   14.40  0.683  0.952
+   noRSD                  0.3  0.30702  0.83159  2.4995  2.0141    127450.7    128925.7   0.158   18.50  0.684  0.952
+                              per-file FoM(Om,S8) at 0.2: 1.txt=131770 2.txt=120464 3.txt=129189 4.txt=127223 5.txt=128560 6.txt=132826
+   hmcode20               0.2  0.31098  0.83132  1.3177  0.8069    121415.8    123464.2   0.142    9.15  0.679  0.955
+   hmcode20               0.3  0.31103  0.83136  1.3197  0.8088    122790.7    124864.8   0.180   14.17  0.680  0.958
+                              per-file FoM(Om,S8) at 0.2: 1.txt=131179 2.txt=123992 3.txt=113966 4.txt=122112 5.txt=118108 6.txt=123816
+   limber_noRSD_hmcode20  0.2  0.30372  0.83120  3.3597  2.9166    129668.5    130343.3   0.201   16.57  0.684  0.958
+   limber_noRSD_hmcode20  0.3  0.30374  0.83121  3.4029  2.9619    131850.9    132567.4   0.225   22.60  0.684  0.959
+                              per-file FoM(Om,S8) at 0.2: 1.txt=123516 2.txt=129400 3.txt=143390 4.txt=117381 5.txt=140645 6.txt=136180
+
+cov68/cov95: weighted fraction of samples inside the own 2D Mahalanobis ellipse d^2<2.2958 / <6.1801
+(0.683 / 0.954 for a Gaussian posterior; deviations indicate where n is only approximately calibrated).
+spread = (max-min)/combined of the per-file FoM(Om,S8). dFoM% relative to the baseline of the same scenario.
+
+BURN-IN FLAGS (|dn|>0.05, |dFoM|>half per-file spread): 11
+  {"chain": "limber_noRSD_hmcode20", "delta": 0.056748783318839036, "quantity": "n_fwd", "scenario": "roman_real"}
+  {"chain": "limber_noRSD_hmcode20", "delta": 0.05897770412689296, "quantity": "n_rev", "scenario": "roman_real"}
+  {"chain": "limber", "delta": 0.11659583125250816, "quantity": "n_fwd", "scenario": "lsst_real"}
+  {"chain": "limber", "delta": 0.10356640926773708, "quantity": "n_rev", "scenario": "lsst_real"}
+  {"chain": "noRSD", "delta": 0.14055377513417633, "quantity": "n_fwd", "scenario": "lsst_real"}
+  {"chain": "noRSD", "delta": 0.10159615369242836, "quantity": "n_rev", "scenario": "lsst_real"}
+  {"chain": "hmcode20", "delta": 0.08531159338061223, "quantity": "n_fwd", "scenario": "lsst_real"}
+  {"chain": "hmcode20", "delta": 0.054550848963155985, "quantity": "n_rev", "scenario": "lsst_real"}
+  {"chain": "limber_noRSD_hmcode20", "delta": 0.1358342732979665, "quantity": "n_fwd", "scenario": "lsst_real"}
+  {"chain": "limber_noRSD_hmcode20", "delta": 0.13787323672171725, "quantity": "n_rev", "scenario": "lsst_real"}
+  {"chain": "limber_noRSD_hmcode20", "delta": 0.05157063972335063, "quantity": "n_rev", "scenario": "lsst_fourier"}
+
+OLD r FOR EVERY COMBINATION OF CHAIN VERSIONS (ignore_rows 0.2)
+  Roman-Harmonic  Baseline mean vs fiducial      r=0.1945 paper=0.18 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=-
+  Roman-Harmonic  bias Limber                    r=1.0273 paper=0.75 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy
+  Roman-Harmonic  bias Limber                    r=0.7545 paper=0.75 MATCH base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc
+  Roman-Harmonic  bias noRSD                     r=1.2052 paper=0.75 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy
+  Roman-Harmonic  bias noRSD                     r=0.7467 paper=0.75 MATCH base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc
+  Roman-Harmonic  bias HMCode                    r=0.8350 paper=0.56 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy
+  Roman-Harmonic  bias HMCode                    r=0.6286 paper=0.56 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc
+  Roman-Harmonic  bias Limber+noRSD+HMCode       r=1.7445 paper=1.12 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+  Roman-Harmonic  bias Limber+noRSD+HMCode       r=1.1832 paper=1.12 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc
+  Roman-Harmonic  Baseline mean vs fiducial      r=0.1817 paper=0.18 MATCH base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=-
+  Roman-Harmonic  bias Limber                    r=1.5308 paper=0.75 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy
+  Roman-Harmonic  bias Limber                    r=0.7529 paper=0.75 MATCH base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc
+  Roman-Harmonic  bias noRSD                     r=1.8913 paper=0.75 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy
+  Roman-Harmonic  bias noRSD                     r=0.7498 paper=0.75 MATCH base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc
+  Roman-Harmonic  bias HMCode                    r=1.5970 paper=0.56 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy
+  Roman-Harmonic  bias HMCode                    r=0.5612 paper=0.56 MATCH base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc
+  Roman-Harmonic  bias Limber+noRSD+HMCode       r=2.8622 paper=1.12 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+  Roman-Harmonic  bias Limber+noRSD+HMCode       r=1.1244 paper=1.12 MATCH base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc
+  Rubin-Harmonic  Baseline mean vs fiducial      r=0.1483 paper=0.11 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=-
+  Rubin-Harmonic  bias Limber                    r=2.2248 paper=1.97 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy
+  Rubin-Harmonic  bias Limber                    r=1.8292 paper=1.97 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc
+  Rubin-Harmonic  bias noRSD                     r=2.7730 paper=2.31 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy
+  Rubin-Harmonic  bias noRSD                     r=2.0740 paper=2.31 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc
+  Rubin-Harmonic  bias HMCode                    r=1.5751 paper=1.24 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy
+  Rubin-Harmonic  bias HMCode                    r=1.3376 paper=1.24 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc
+  Rubin-Harmonic  bias Limber+noRSD+HMCode       r=3.6195 paper=3.12 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+  Rubin-Harmonic  bias Limber+noRSD+HMCode       r=2.7710 paper=3.12 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+  Rubin-Harmonic  Baseline mean vs fiducial      r=0.1114 paper=0.11 MATCH base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=-
+  Rubin-Harmonic  bias Limber                    r=2.2797 paper=1.97 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy
+  Rubin-Harmonic  bias Limber                    r=1.9683 paper=1.97 MATCH base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc
+  Rubin-Harmonic  bias noRSD                     r=3.2998 paper=2.31 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy
+  Rubin-Harmonic  bias noRSD                     r=2.3064 paper=2.31 MATCH base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc
+  Rubin-Harmonic  bias HMCode                    r=2.8211 paper=1.24 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy
+  Rubin-Harmonic  bias HMCode                    r=1.2426 paper=1.24 MATCH base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc
+  Rubin-Harmonic  bias Limber+noRSD+HMCode       r=4.9353 paper=3.12 no    base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+  Rubin-Harmonic  bias Limber+noRSD+HMCode       r=3.1237 paper=3.12 MATCH base=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc test=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+
+"Fiducial 0.107" in contours_roman_real_fourier_lcdm/plot.ipynb = Roman-Harmonic chain mean vs Roman-Real baseline mean, C_real_base:
+  baseline  r=0.1071 printed=0.107 match=True
+  limber    r=0.7326 printed=0.733 match=True
+  noRSD     r=0.7293 printed=0.729 match=True
+
+NUMPY CHECK (baseline and Limber+noRSD+HMCode, ignore_rows 0.2): ok=True
+  Roman-Real      FoM 29127.100980 vs 29127.100980; r(LNH) 0.9608585509 vs 0.9608585509; r(fid) 0.2505857273 vs 0.2505857273; max rel diff 3.1e-11
+  Roman-Harmonic  FoM 36784.149574 vs 36784.149574; r(LNH) 1.1243913373 vs 1.1243913373; r(fid) 0.1816717000 vs 0.1816717000; max rel diff 2.0e-11
+  Rubin-Real      FoM 93211.462282 vs 93211.462282; r(LNH) 2.7640256962 vs 2.7640256962; r(fid) 0.0720978779 vs 0.0720978779; max rel diff 2.8e-10
+  Rubin-Harmonic  FoM 111232.735421 vs 111232.735421; r(LNH) 3.1237158765 vs 3.1237158765; r(fid) 0.1114364531 vs 0.1114364531; max rel diff 3.4e-11
+
+CONVERGENCE (original folders)
+  Roman-Real      baseline               PRIMARY converged=True R-1=0.035705400750264196 mpi=4 N=638833 rows=638833 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc
+  Roman-Real      limber                 PRIMARY converged=True R-1=0.030160132831828675 mpi=4 N=453513 rows=453513 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_mcmc
+  Roman-Real      noRSD                  PRIMARY converged=True R-1=0.048486479722012824 mpi=4 N=333259 rows=333259 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_noRSD_mcmc
+  Roman-Real      hmcode20               PRIMARY converged=True R-1=0.044680216388810215 mpi=4 N=410739 rows=410739 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_hmcode20_mcmc
+  Roman-Real      limber_noRSD_hmcode20  PRIMARY converged=True R-1=0.04448350605502422 mpi=4 N=285234 rows=285234 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc
+  Roman-Harmonic  baseline               other   converged=True R-1=0.04577474135737318 mpi=8 N=318056 rows=318056 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy
+  Roman-Harmonic  baseline               PRIMARY converged=True R-1=0.04702644015631982 mpi=4 N=579739 rows=579739 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc
+  Roman-Harmonic  limber                 other   converged=True R-1=0.046252981152773084 mpi=4 N=306705 rows=306705 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy
+  Roman-Harmonic  limber                 PRIMARY converged=True R-1=0.04923710600935945 mpi=4 N=455824 rows=455824 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc
+  Roman-Harmonic  noRSD                  other   converged=True R-1=0.04924867826241438 mpi=4 N=267158 rows=267158 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy
+  Roman-Harmonic  noRSD                  PRIMARY converged=True R-1=0.04781922461961028 mpi=4 N=377669 rows=377669 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc
+  Roman-Harmonic  hmcode20               other   converged=True R-1=0.04777263697845111 mpi=4 N=309649 rows=309649 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy
+  Roman-Harmonic  hmcode20               PRIMARY converged=True R-1=0.04558558525528676 mpi=4 N=427154 rows=427154 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc
+  Roman-Harmonic  limber_noRSD_hmcode20  other   converged=True R-1=0.047208330180327884 mpi=4 N=329958 rows=329958 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+  Roman-Harmonic  limber_noRSD_hmcode20  PRIMARY converged=True R-1=0.04913094664018594 mpi=4 N=373539 rows=373539 logs_with_converged=1 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc
+  Rubin-Real      baseline               PRIMARY converged=True R-1=0.045943677734423746 mpi=4 N=599221 rows=599221 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Real      limber                 PRIMARY converged=True R-1=0.046244538128320606 mpi=4 N=272160 rows=272160 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_mcmc
+  Rubin-Real      noRSD                  PRIMARY converged=True R-1=0.048796131200215684 mpi=4 N=282069 rows=282069 logs_with_converged=2 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_noRSD_mcmc
+  Rubin-Real      hmcode20               PRIMARY converged=True R-1=0.04943482906417849 mpi=4 N=308234 rows=308234 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_hmcode20_mcmc
+  Rubin-Real      limber_noRSD_hmcode20  PRIMARY converged=True R-1=0.043480974183302296 mpi=4 N=251134 rows=251134 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+  Rubin-Harmonic  baseline               other   converged=True R-1=0.04572308353146196 mpi=4 N=262899 rows=262899 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy
+  Rubin-Harmonic  baseline               PRIMARY converged=True R-1=0.046505551977036 mpi=4 N=321876 rows=321876 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc
+  Rubin-Harmonic  limber                 other   converged=True R-1=0.046577129337171036 mpi=4 N=360621 rows=360621 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy
+  Rubin-Harmonic  limber                 PRIMARY converged=True R-1=0.04764816761784435 mpi=6 N=716940 rows=716940 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc
+  Rubin-Harmonic  noRSD                  other   converged=True R-1=0.04867724146661257 mpi=4 N=291196 rows=291196 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy
+  Rubin-Harmonic  noRSD                  PRIMARY converged=True R-1=0.04725619953294321 mpi=6 N=472456 rows=472456 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc
+  Rubin-Harmonic  hmcode20               other   converged=True R-1=0.04757774549641744 mpi=4 N=400798 rows=400798 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy
+  Rubin-Harmonic  hmcode20               PRIMARY converged=True R-1=0.04882762678191406 mpi=6 N=773418 rows=773418 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc
+  Rubin-Harmonic  limber_noRSD_hmcode20  other   converged=True R-1=0.04783668538647541 mpi=4 N=147044 rows=147044 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+  Rubin-Harmonic  limber_noRSD_hmcode20  PRIMARY converged=True R-1=0.047331815120606566 mpi=6 N=432904 rows=432904 logs_with_converged=1 /project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+
+VERSIONS AND COPIES (sha256 of each file in data/SOURCES)
+  Roman-Real      baseline               PRIMARY 4 files 663112806 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/chains/roman_lcdm_baseline_mcmc
+      copy ../FoM_all_lcdm/data/roman_real/roman_lcdm_baseline_mcmc
+      copy ../contours_all_lcdm/data/roman_real/roman_lcdm_baseline_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/real/roman_lcdm_baseline_mcmc
+      copy ../contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc
+  Roman-Real      limber                 PRIMARY 4 files 470750646 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_mcmc
+      copy ../FoM_all_lcdm/data/roman_real/roman_lcdm_limber_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/real/roman_lcdm_limber_mcmc
+      copy ../contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc
+  Roman-Real      noRSD                  PRIMARY 4 files 345926994 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_noRSD_mcmc
+      copy ../FoM_all_lcdm/data/roman_real/roman_lcdm_noRSD_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/real/roman_lcdm_noRSD_mcmc
+      copy ../contours_roman_real_lcdm/data/roman_lcdm_noRSD_mcmc
+  Roman-Real      hmcode20               PRIMARY 4 files 426351234 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_hmcode20_mcmc
+      copy ../FoM_all_lcdm/data/roman_real/roman_lcdm_hmcode20_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/real/roman_lcdm_hmcode20_mcmc
+      copy ../contours_roman_real_lcdm/data/roman_lcdm_hmcode20_mcmc
+  Roman-Real      limber_noRSD_hmcode20  PRIMARY 4 files 296077044 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../FoM_all_lcdm/data/roman_real/roman_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/real/roman_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_roman_real_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc
+  Roman-Harmonic  baseline               other   8 files 331104624 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy
+      copy ../FoM_all_lcdm/data/roman_fourier/roman_lcdm_baseline_mcmc
+      copy ../contours_all_lcdm/data/roman_fourier/roman_lcdm_baseline_mcmc
+      copy ../contours_roman_fourier_lcdm/data/legacy/roman_lcdm_baseline_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_baseline_mcmc_legacy
+  Roman-Harmonic  baseline               PRIMARY 4 files 603512463 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc
+      copy ../contours_roman_fourier_lcdm/data/roman_lcdm_baseline_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_baseline_mcmc
+  Roman-Harmonic  limber                 other   4 files 319284069 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy
+      copy ../FoM_all_lcdm/data/roman_fourier/roman_lcdm_limber_mcmc
+      copy ../contours_roman_fourier_lcdm/data/legacy/roman_lcdm_limber_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_mcmc_legacy
+  Roman-Harmonic  limber                 PRIMARY 4 files 474516948 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc
+      copy ../contours_roman_fourier_lcdm/data/roman_lcdm_limber_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_mcmc
+  Roman-Harmonic  noRSD                  other   4 files 278115642 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc_legacy
+      copy ../FoM_all_lcdm/data/roman_fourier/roman_lcdm_noRSD_mcmc
+      copy ../contours_roman_fourier_lcdm/data/legacy/roman_lcdm_noRSD_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_noRSD_mcmc_legacy
+  Roman-Harmonic  noRSD                  PRIMARY 4 files 393157593 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_noRSD_mcmc
+      copy ../contours_roman_fourier_lcdm/data/roman_lcdm_noRSD_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_noRSD_mcmc
+  Roman-Harmonic  hmcode20               other   4 files 322348773 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc_legacy
+      copy ../FoM_all_lcdm/data/roman_fourier/roman_lcdm_hmcode20_mcmc
+      copy ../contours_roman_fourier_lcdm/data/legacy/roman_lcdm_hmcode20_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_hmcode20_mcmc_legacy
+  Roman-Harmonic  hmcode20               PRIMARY 4 files 444671478 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_hmcode20_mcmc
+      copy ../contours_roman_fourier_lcdm/data/roman_lcdm_hmcode20_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_hmcode20_mcmc
+  Roman-Harmonic  limber_noRSD_hmcode20  other   4 files 343490442 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+      copy ../FoM_all_lcdm/data/roman_fourier/roman_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_roman_fourier_lcdm/data/legacy/roman_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+  Roman-Harmonic  limber_noRSD_hmcode20  PRIMARY 4 files 388858263 B orig=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_roman_fourier_lcdm/data/roman_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_roman_real_fourier_lcdm/data/fourier/roman_lcdm_limber_noRSD_hmcode20_mcmc
+  Rubin-Real      baseline               PRIMARY 4 files 563870725 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_baseline_mcmc
+      copy ../FoM_all_lcdm/data/lsst_real/lsst_lcdm_baseline_mcmc
+      copy ../contours_all_lcdm/data/lsst_real/lsst_lcdm_baseline_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_baseline_mcmc
+      copy ../contours_lsst_real_lcdm/data/lsst_lcdm_baseline_mcmc
+  Rubin-Real      limber                 PRIMARY 4 files 256106324 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_mcmc
+      copy ../FoM_all_lcdm/data/lsst_real/lsst_lcdm_limber_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_limber_mcmc
+      copy ../contours_lsst_real_lcdm/data/lsst_lcdm_limber_mcmc
+  Rubin-Real      noRSD                  PRIMARY 4 files 265430693 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_noRSD_mcmc
+      copy ../FoM_all_lcdm/data/lsst_real/lsst_lcdm_noRSD_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_noRSD_mcmc
+      copy ../contours_lsst_real_lcdm/data/lsst_lcdm_noRSD_mcmc
+  Rubin-Real      hmcode20               PRIMARY 4 files 290051958 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_hmcode20_mcmc
+      copy ../FoM_all_lcdm/data/lsst_real/lsst_lcdm_hmcode20_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_hmcode20_mcmc
+      copy ../contours_lsst_real_lcdm/data/lsst_lcdm_hmcode20_mcmc
+  Rubin-Real      limber_noRSD_hmcode20  PRIMARY 4 files 236320858 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_real/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../FoM_all_lcdm/data/lsst_real/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/real/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_lsst_real_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+  Rubin-Harmonic  baseline               other   4 files 248180432 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc_legacy
+      copy ../FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_baseline_mcmc
+      copy ../contours_all_lcdm/data/lsst_fourier/lsst_lcdm_baseline_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_baseline_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_baseline_mcmc_legacy
+  Rubin-Harmonic  baseline               PRIMARY 4 files 303854720 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_baseline_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/lsst_lcdm_baseline_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_baseline_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_baseline_mcmc
+  Rubin-Harmonic  limber                 other   4 files 340430000 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc_legacy
+      copy ../FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_limber_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_limber_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_limber_mcmc
+  Rubin-Harmonic  limber                 PRIMARY 6 files 676797024 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_limber_mcmc
+  Rubin-Harmonic  noRSD                  other   4 files 274892800 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc_legacy
+      copy ../FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_noRSD_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_noRSD_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_noRSD_mcmc
+  Rubin-Harmonic  noRSD                  PRIMARY 6 files 446004128 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_noRSD_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/lsst_lcdm_noRSD_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_noRSD_mcmc
+  Rubin-Harmonic  hmcode20               other   4 files 378357088 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc_legacy
+      copy ../FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_hmcode20_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_hmcode20_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_hmcode20_mcmc
+  Rubin-Harmonic  hmcode20               PRIMARY 6 files 730112256 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_hmcode20_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/lsst_lcdm_hmcode20_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_hmcode20_mcmc
+  Rubin-Harmonic  limber_noRSD_hmcode20  other   4 files 138813312 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc_legacy
+      copy ../FoM_all_lcdm/data/lsst_fourier/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/legacy/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/legacy/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+  Rubin-Harmonic  limber_noRSD_hmcode20  PRIMARY 6 files 408667040 B orig=/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/lsst_fourier/chains/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_lsst_fourier_lcdm/data/lsst_lcdm_limber_noRSD_hmcode20_mcmc
+      copy ../contours_lsst_real_fourier_lcdm/data/fourier/lsst_lcdm_limber_noRSD_hmcode20_mcmc

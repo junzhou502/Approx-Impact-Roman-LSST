@@ -1,0 +1,13 @@
+{
+ "python": "3.10.18",
+ "numpy": "1.26.3",
+ "scipy": "1.12.0",
+ "matplotlib": "3.10.1",
+ "getdist": "1.6.2",
+ "executable": "/project/chihway/junzhou/miniconda3/envs/cocoa/bin/python",
+ "host": "midway3-0222.rcc.local",
+ "mode": "script",
+ "nproc": 8,
+ "started": "2026-12-12 17:07:40",
+ "seconds": 45.4
+}
