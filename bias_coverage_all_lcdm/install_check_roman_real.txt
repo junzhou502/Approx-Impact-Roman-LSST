@@ -1,0 +1,117 @@
+# check_roman_real_installs.sh  2026-12-13 11:14:20 CST  host midway3-login6.rcc.local
+
+## 1. Chain configs (local copies, byte-identical to the originals; see data/SOURCES)
+baseline = cocoa_approx/projects/roman_real/chains/roman_lcdm_baseline_mcmc (Dec 12 2025 - Feb 3 2026)
+approximations = cocoa_caslake/projects/roman_real/chains/roman_lcdm_*_mcmc (Feb 3 - Feb 26 2026)
+--- updated.yaml baseline vs limber:
+<     adopt_limber_gg: 0
+>     adopt_limber_gg: 1
+--- updated.yaml baseline vs noRSD:
+<     adopt_RSD_gg: 1
+<     adopt_RSD_gs: 1
+>     adopt_RSD_gg: 0
+>     adopt_RSD_gs: 0
+--- updated.yaml baseline vs hmcode20:
+<     non_linear_emul: 1
+>     non_linear_emul: 2
+--- updated.yaml baseline vs limber_noRSD_hmcode20:
+<     non_linear_emul: 1
+>     non_linear_emul: 2
+<     adopt_limber_gg: 0
+>     adopt_limber_gg: 1
+<     adopt_RSD_gg: 1
+<     adopt_RSD_gs: 1
+>     adopt_RSD_gg: 0
+>     adopt_RSD_gs: 0
+<     covmat: null
+>     covmat: ./projects/roman_real/data/baseline.covmat
+(cobaya / CAMB versions in updated.yaml:)
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc/updated.yaml:3:    version: 1.5.9
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc/updated.yaml:8:      halofit_version: mead2020
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc/updated.yaml:959:    version: 3.5.6
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_baseline_mcmc/updated.yaml:963:version: 3.5.6
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc/updated.yaml:3:    version: 1.5.9
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc/updated.yaml:8:      halofit_version: mead2020
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc/updated.yaml:959:    version: 3.5.6
+/project/chihway/junzhou/plots/bias_coverage_all_lcdm/../contours_roman_real_lcdm/data/roman_lcdm_limber_mcmc/updated.yaml:963:version: 3.5.6
+
+## 2. Likelihood inputs: data/roman_mcmc.dataset and the files it names (sha256[:16] | size | mtime | git HEAD sha256[:16])
+roman_mcmc.dataset | cocoa_approx | 83205a4dd4d7fb51 | 245 | 2025-12-08 15:33:22 | HEAD 83205a4dd4d7fb51
+roman_mcmc.dataset | cocoa_caslake | 83205a4dd4d7fb51 | 245 | 2025-12-11 19:01:01 | HEAD untracked
+roman_baseline.modelvector | cocoa_approx | b6adb0b023ce76e9 | 64120 | 2026-05-06 11:00:05 | HEAD 9406c33820aae104
+roman_baseline.modelvector | cocoa_caslake | 9406c33820aae104 | 64121 | 2025-12-11 19:10:53 | HEAD untracked
+roman_baseline.modelvector_legacy | cocoa_approx | 9406c33820aae104 | 64121 | 2025-12-11 19:09:27 | HEAD untracked
+roman_baseline.modelvector_legacy | cocoa_caslake | MISSING
+cov_roman | cocoa_approx | d240b9dfe4e7667f | 371742364 | 2025-12-05 16:40:03 | HEAD untracked
+cov_roman | cocoa_caslake | d240b9dfe4e7667f | 371742364 | 2025-12-11 19:00:57 | HEAD untracked
+roman_Y3.mask | cocoa_approx | 7ae6cf531b334a35 | 162000 | 2025-12-08 14:58:23 | HEAD 7ae6cf531b334a35
+roman_Y3.mask | cocoa_caslake | 7ae6cf531b334a35 | 162000 | 2025-12-11 19:01:01 | HEAD untracked
+lsst_lens_4cosmolike.nz | cocoa_approx | 6f0f3b4333a2541b | 110275 | 2025-11-27 16:41:30 | HEAD 6f0f3b4333a2541b
+lsst_lens_4cosmolike.nz | cocoa_caslake | 6f0f3b4333a2541b | 110275 | 2025-12-11 19:01:00 | HEAD untracked
+fiducial.nz | cocoa_approx | 54267f52d08bf27c | 90000 | 2025-11-13 10:20:17 | HEAD 54267f52d08bf27c
+fiducial.nz | cocoa_caslake | 54267f52d08bf27c | 90000 | 2025-12-11 19:01:00 | HEAD untracked
+dataset contents (identical in both installs if the sha256 above agree):
+   data_file = roman_baseline.modelvector
+   cov_file = cov_roman
+   mask_file = roman_Y3.mask
+   nz_lens_file = lsst_lens_4cosmolike.nz
+   nz_source_file = fiducial.nz
+   lens_ntomo = 10
+   source_ntomo = 8
+   n_theta = 20
+   theta_min_arcmin = 1.
+   theta_max_arcmin = 500.
+
+## 3. roman_real project repos
+/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real: origin git@github.com:junzhou502/cocoa_roman_real.git branch main HEAD 34e83322e81c4af13dc29ce07589298972de6961 (2026-03-20) tracked-modified 15
+/project/chihway/junzhou/cocoa_caslake/Cocoa/projects/roman_real: origin https://github.com/CosmoLike/cocoa_roman_real.git branch main HEAD a333e380380f1096b30e029520306085e1a383d3 (2025-10-09) tracked-modified 8
+
+## 4. Likelihood / interface source: cocoa_approx git HEAD (34e8332, 2026-03-20 'initial commit'; the approx working
+##    tree was edited 2026-05-06, after the Feb chains) vs cocoa_caslake working tree (mtimes Dec 2025, before its Feb chains)
+interface/interface.cpp | approx HEAD 5f735789b4af566c | approx worktree 3c9fbfae96eaea85 | caslake worktree b3167d29815810ff (2025-12-13) | DIFFERENT
+interface/MakefileCosmolike | approx HEAD 52bc6b3817dc3797 | approx worktree 52bc6b3817dc3797 | caslake worktree 52bc6b3817dc3797 (2025-12-11) | HEAD == caslake
+interface/cosmolike_roman_real_interface.py | approx HEAD f29a8fe2ffca7f40 | approx worktree f29a8fe2ffca7f40 | caslake worktree f29a8fe2ffca7f40 (2025-12-11) | HEAD == caslake
+likelihood/_cosmolike_prototype_base.py | approx HEAD a2ffb0c44ac8d9ef | approx worktree af29aa9e7a618fd9 | caslake worktree a2ffb0c44ac8d9ef (2025-12-11) | HEAD == caslake
+likelihood/combo_3x2pt.py | approx HEAD 89ea489641709e66 | approx worktree 89ea489641709e66 | caslake worktree 89ea489641709e66 (2025-12-11) | HEAD == caslake
+likelihood/combo_3x2pt.yaml | approx HEAD 2e91baf9ff36bbd2 | approx worktree 545ad484256260e9 | caslake worktree 2e91baf9ff36bbd2 (2025-12-11) | HEAD == caslake
+likelihood/params_lens.yaml | approx HEAD 1b2b3feb7cdb577e | approx worktree 1b2b3feb7cdb577e | caslake worktree 1b2b3feb7cdb577e (2025-12-11) | HEAD == caslake
+likelihood/params_source.yaml | approx HEAD 757183d85313cb44 | approx worktree 757183d85313cb44 | caslake worktree 757183d85313cb44 (2025-12-11) | HEAD == caslake
+--- diff approx HEAD:interface/interface.cpp vs caslake interface/interface.cpp:
+440a441,447
+> 
+>   m.def("dlnxi_pm_dlnK_tomo_limber",
+>       &cosmolike_interface::dlnxi_pm_dlnK_tomo_cpp,
+>       py::arg("l").none(false),
+>       py::arg("k").none(false),
+>       py::return_value_policy::move
+>     );
+482a490,497
+>   m.def("dlnC_ss_dlnK_tomo_limber",
+>     py::overload_cast<const double, arma::Col<double>>(
+>       &cosmolike_interface::dlnC_ss_dlnK_tomo_limber
+>     ),
+>     py::arg("l").none(false),
+>     py::arg("k").none(false),
+>     py::return_value_policy::move
+>     );
+
+## 5. CosmoLike core (external_modules/code/cosmolike, compiled into the interface)
+/project/chihway/junzhou/cocoa_approx/Cocoa/external_modules/code/cosmolike -> /project/chihway/junzhou/cocoa_approx/Cocoa/external_modules/code/cosmolike_core/cosmolike (symlink made 2026-10-12); cosmo2D.c mtime 2026-05-13 12:37:27
+/project/chihway/junzhou/cocoa_caslake/Cocoa/external_modules/code/cosmolike -> /project/chihway/junzhou/cocoa_caslake/Cocoa/external_modules/code/cosmolike_core/cosmolike (symlink made 2026-10-01); cosmo2D.c mtime 2026-05-13 13:00:50
+caslake also has cosmolike_core_legacy, dir mtime 2026-02-11
+caslake cosmolike_core_legacy git: HEAD 5df93dc modified:  M cfftlog/cfftlog.c  M cfftlog/cfftlog.h  M cosmolike/basics.c  M cosmolike/basics.h  M cosmolike/cosmo2D.c  M cosmolike/cosmo2D.h  M cosmolike/cosmo2D_wrapper.cpp  M cosmolike/cosmo2D_wrapper.hpp  M cosmolike/cosmo3D.c  M cosmolike/cosmo3D.h  M cosmolike/generic_interface.cpp  M cosmolike/generic_interface.hpp  M cosmolike/structs.c  M cosmolike/structs.h  cosmo2D.c mtime 2026-02-24 12:29:24
+current cores identical between installs?
+   cosmo2D.c same
+   cosmo3D.c same
+   IA.c same
+   redshift_spline.c same
+   radial_weights.c same
+   bias.c same
+   basics.c same
+   halo.c same
+   baryons.c same
+   structs.c same
+   pt_cfastpt.c same
+   generic_interface.cpp same
+   generic_interface.hpp same
+interface binaries: approx 2026-10-12 /project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_real/interface/cosmolike_roman_real_interface.so; caslake .so: none (objects dated 2026-10-01)

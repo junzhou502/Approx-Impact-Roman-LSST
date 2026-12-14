@@ -38,10 +38,27 @@ for r in $JZ/plots $JZ/paper-accurate-modeling $JZ/cocoa_approx $JZ/cocoa_approx
   echo "repo $r: $(git -C $r rev-parse --abbrev-ref HEAD) $(git -C $r rev-parse HEAD) porcelain=$(git -C $r status --porcelain --untracked-files=no | wc -l) (tracked files only)"
 done
 
-# never overwrite products of an earlier run
-for f in $OUT/results.json $OUT/results.txt $OUT/notebook_run/results.json; do
-  if [ -e $f ]; then echo "RESULT: FAILED $f exists (refusing to overwrite)"; exit 1; fi
+# Never overwrite products that git does not hold: results.json / results.txt / run_info.json may be
+# overwritten only if they are committed and unchanged since HEAD (git keeps the old version); an
+# existing notebook_run/ (untracked) must be moved away first (e.g. into logs/run<N>_<job>_notebook_run).
+# plot.ipynb is regenerated from plot.py by build_notebook.py and is not checked here.
+for f in results.json results.txt run_info.json; do
+  if [ -e $OUT/$f ]; then
+    if ! git -C $OUT ls-files --error-unmatch $f >/dev/null 2>&1 || ! git -C $OUT diff --quiet HEAD -- $f; then
+      echo "RESULT: FAILED $f exists and is not committed unchanged (refusing to overwrite)"; exit 1
+    fi
+  fi
 done
+[ -e $OUT/notebook_run ] && { echo "RESULT: FAILED notebook_run/ exists (move it into logs/ first)"; exit 1; }
+# the previous committed results.json, for a number-by-number comparison with this run
+PREV=$(git -C $OUT rev-parse --short HEAD)
+if git -C $OUT cat-file -e HEAD:./results.json 2>/dev/null; then
+  git -C $OUT show HEAD:./results.json > $LOG/results_prev_${PREV}_$J.json
+fi
+# the default getdist cache (~/.cache/getdist_cache) must not be touched
+GDC=${XDG_CACHE_HOME:-$HOME/.cache}/getdist_cache
+ls -la --time-style=full-iso $GDC > $LOG/home_getdist_cache_ls_before_$J.txt 2>&1
+stat -c '%y %n' $GDC >> $LOG/home_getdist_cache_ls_before_$J.txt 2>&1
 
 source $CONDA/etc/profile.d/conda.sh
 conda activate cocoa
@@ -89,6 +106,14 @@ else
   echo "results.txt DIFFERS between script and notebook (see $LOG/diff_results_txt_$J.txt)"; rc_txt=1
 fi
 
+echo "=== this run vs previous commit $PREV (keys of the previous results.json only) $(date '+%H:%M:%S')"
+if [ -s $LOG/results_prev_${PREV}_$J.json ]; then
+  python $OUT/compare_runs.py $LOG/results_prev_${PREV}_$J.json $OUT/results.json --subset 2>&1 | tee $LOG/compare_prev_$J.log
+  rc_prev=${PIPESTATUS[0]}
+else
+  echo "no committed results.json at HEAD"; rc_prev=0
+fi
+
 echo "=== re-hash every copy and original listed in data/SOURCES $(date '+%H:%M:%S')"
 python $OUT/make_sources.py --verify 2>&1 | tee $LOG/verify_sources_$J.log
 rc_ver=${PIPESTATUS[0]}
@@ -96,6 +121,7 @@ rc_ver=${PIPESTATUS[0]}
 echo "=== error scan"
 grep -nE 'ERROR|Error|Traceback|LoggedError|Segmentation|Illegal instruction|not found|\bnan\b|\binf\b' \
     $LOG/plot_py_$J.log $LOG/nbconvert_$J.log $LOG/compare_runs_$J.log $LOG/verify_sources_$J.log \
+    $( [ -e $LOG/compare_prev_$J.log ] && echo $LOG/compare_prev_$J.log ) \
     && scan=1 || scan=0
 python - <<EOF
 import json
@@ -115,6 +141,16 @@ else
 fi
 ncache=$(ls -a $DIRS 2>/dev/null | grep -c py_mcsamples)
 echo "getdist cache files in input folders: $ncache"
+ls -la --time-style=full-iso $GDC > $LOG/home_getdist_cache_ls_after_$J.txt 2>&1
+stat -c '%y %n' $GDC >> $LOG/home_getdist_cache_ls_after_$J.txt 2>&1
+if cmp -s $LOG/home_getdist_cache_ls_before_$J.txt $LOG/home_getdist_cache_ls_after_$J.txt; then
+  echo "default getdist cache $GDC untouched"; homec=0
+else
+  echo "DEFAULT GETDIST CACHE $GDC CHANGED"; homec=1
+fi
+echo "getdist cache in this folder:"
+find $OUT/data/.getdist_cache -type f -printf '%s %p\n' 2>/dev/null | sort -k2 | tee $LOG/local_getdist_cache_$J.txt
+echo "local cache files: $(wc -l < $LOG/local_getdist_cache_$J.txt), total $(du -sh $OUT/data/.getdist_cache 2>/dev/null | cut -f1)"
 
 echo "products:"
 sha256sum $OUT/results.txt $OUT/results.json $OUT/run_info.json $OUT/plot.py $OUT/plot.ipynb \
@@ -122,11 +158,11 @@ sha256sum $OUT/results.txt $OUT/results.json $OUT/run_info.json $OUT/plot.py $OU
           $OUT/run_plot.sbatch $OUT/run_sources.sbatch $OUT/data/SOURCES
 date '+%Y-%m-%d %H:%M:%S %Z'
 okpy=$(grep -c 'SCRIPT_RESULT: OK' $LOG/plot_py_$J.log)
-if [ $rc_py -eq 0 ] && [ $okpy -eq 1 ] && [ $rc_nb -eq 0 ] && [ "$nberr" = "0" ] && [ $rc_cmp -eq 0 ] && \
+if [ $rc_py -eq 0 ] && [ $okpy -eq 1 ] && [ $rc_nb -eq 0 ] && [ "$nberr" = "0" ] && [ $rc_cmp -eq 0 ] && [ $rc_prev -eq 0 ] && [ $homec -eq 0 ] && \
    [ $rc_txt -eq 0 ] && [ $rc_ver -eq 0 ] && [ $prot -eq 0 ] && [ $scan -eq 0 ] && [ $ncache -eq 0 ] && \
    [ -s $OUT/results.txt ] && [ -s $OUT/results.json ]; then
   echo "RESULT: OK"
 else
-  echo "RESULT: FAILED py=$rc_py script_ok=$okpy nb=$rc_nb nberr=$nberr cmp=$rc_cmp txt=$rc_txt verify=$rc_ver protected=$prot scan=$scan cache=$ncache"
+  echo "RESULT: FAILED prev=$rc_prev homecache=$homec py=$rc_py script_ok=$okpy nb=$rc_nb nberr=$nberr cmp=$rc_cmp txt=$rc_txt verify=$rc_ver protected=$prot scan=$scan cache=$ncache"
   exit 1
 fi

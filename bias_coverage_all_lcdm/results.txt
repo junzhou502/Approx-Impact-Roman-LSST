@@ -183,6 +183,131 @@ BURN-IN FLAGS (|dn|>0.05, |dFoM|>half per-file spread): 11
   {"chain": "limber_noRSD_hmcode20", "delta": 0.13787323672171725, "quantity": "n_rev", "scenario": "lsst_real"}
   {"chain": "limber_noRSD_hmcode20", "delta": 0.05157063972335063, "quantity": "n_rev", "scenario": "lsst_fourier"}
 
+LEAVE-ONE-CHAIN-FILE-OUT RANGE OF n (forward metric; [min,max] over dropped files) and EMPIRICAL COVERAGE
+n_emp = sqrt2 erfinv(F), F = weighted fraction of baseline samples with d^2(C_base, baseline mean) < r^2 (diagnostic only)
+== Roman-Real
+   case                    ib      n   drop-base range   drop-test range  n_emp
+   Limber                 0.2  0.297 [ 0.293, 0.304] [ 0.277, 0.311]  0.299
+   noRSD                  0.2  0.278 [ 0.274, 0.286] [ 0.269, 0.288]  0.281
+   HMCode                 0.2  0.215 [ 0.200, 0.234] [ 0.199, 0.225]  0.219
+   Limber+noRSD+HMCode    0.2  0.481 [ 0.472, 0.500] [ 0.425, 0.512]  0.486
+   fiducial vs baseline   0.2  0.039 [ 0.036, 0.047]                    0.039
+   Limber                 0.3  0.297 [ 0.287, 0.314] [ 0.279, 0.315]  0.297
+   noRSD                  0.3  0.278 [ 0.269, 0.293] [ 0.271, 0.286]  0.279
+   HMCode                 0.3  0.215 [ 0.208, 0.222] [ 0.195, 0.228]  0.218
+   Limber+noRSD+HMCode    0.3  0.538 [ 0.533, 0.544] [ 0.514, 0.554]  0.538
+   fiducial vs baseline   0.3  0.040 [ 0.035, 0.050]                    0.039
+== Roman-Harmonic
+   case                    ib      n   drop-base range   drop-test range  n_emp
+   Limber                 0.2  0.314 [ 0.295, 0.334] [ 0.303, 0.327]  0.307
+   noRSD                  0.2  0.312 [ 0.293, 0.332] [ 0.293, 0.331]  0.303
+   HMCode                 0.2  0.184 [ 0.161, 0.202] [ 0.179, 0.192]  0.173
+   Limber+noRSD+HMCode    0.2  0.626 [ 0.596, 0.654] [ 0.597, 0.674]  0.610
+   fiducial vs baseline   0.2  0.021 [ 0.018, 0.023]                    0.019
+   Limber                 0.3  0.318 [ 0.302, 0.334] [ 0.307, 0.335]  0.312
+   noRSD                  0.3  0.318 [ 0.303, 0.334] [ 0.304, 0.336]  0.312
+   HMCode                 0.3  0.184 [ 0.156, 0.198] [ 0.181, 0.190]  0.171
+   Limber+noRSD+HMCode    0.3  0.632 [ 0.606, 0.655] [ 0.616, 0.674]  0.616
+   fiducial vs baseline   0.3  0.021 [ 0.017, 0.025]                    0.018
+== Rubin-Real
+   case                    ib      n   drop-base range   drop-test range  n_emp
+   Limber                 0.2  1.274 [ 1.183, 1.496] [ 1.266, 1.283]  1.319
+   noRSD                  0.2  1.549 [ 1.451, 1.794] [ 1.508, 1.596]  1.541
+   HMCode                 0.2  0.495 [ 0.410, 0.674] [ 0.481, 0.506]  0.508
+   Limber+noRSD+HMCode    0.2  2.292 [ 2.175, 2.595] [ 2.271, 2.318]  2.163
+   fiducial vs baseline   0.2  0.003 [ 0.003, 0.016]                    0.002
+   Limber                 0.3  1.390 [ 1.313, 1.549] [ 1.379, 1.416]  1.394
+   noRSD                  0.3  1.690 [ 1.611, 1.862] [ 1.641, 1.729]  1.659
+   HMCode                 0.3  0.581 [ 0.529, 0.710] [ 0.569, 0.592]  0.599
+   Limber+noRSD+HMCode    0.3  2.427 [ 2.348, 2.636] [ 2.405, 2.466]  2.311
+   fiducial vs baseline   0.3  0.009 [ 0.001, 0.019]                    0.008
+== Rubin-Harmonic
+   case                    ib      n   drop-base range   drop-test range  n_emp
+   Limber                 0.2  1.461 [ 1.424, 1.499] [ 1.433, 1.475]  1.476
+   noRSD                  0.2  1.812 [ 1.772, 1.850] [ 1.789, 1.833]  1.829
+   HMCode                 0.2  0.735 [ 0.707, 0.773] [ 0.729, 0.747]  0.728
+   Limber+noRSD+HMCode    0.2  2.669 [ 2.614, 2.712] [ 2.645, 2.693]  2.630
+   fiducial vs baseline   0.2  0.008 [ 0.004, 0.011]                    0.006
+   Limber                 0.3  1.442 [ 1.409, 1.486] [ 1.414, 1.462]  1.455
+   noRSD                  0.3  1.768 [ 1.730, 1.811] [ 1.749, 1.793]  1.787
+   HMCode                 0.3  0.711 [ 0.678, 0.753] [ 0.703, 0.721]  0.707
+   Limber+noRSD+HMCode    0.3  2.621 [ 2.564, 2.669] [ 2.602, 2.639]  2.599
+   fiducial vs baseline   0.3  0.008 [ 0.003, 0.011]                    0.006
+
+BURN-IN TRACE (primary versions; means relative to the baseline combined mean, in baseline marginal sigma)
+== Rubin-Real
+   ib=0.1 baseline mean Om=0.31540 S8=0.83291 sigma=(0.00447,0.00261)  Limber: r=1.701 n=1.187  noRSD: r=2.009 n=1.503  HMCode: r=0.946 n=0.469  Limber+noRSD+HMCode: r=2.744 n=2.271
+   ib=0.2 baseline mean Om=0.31574 S8=0.83283 sigma=(0.00455,0.00263)  Limber: r=1.786 n=1.274  noRSD: r=2.054 n=1.549  HMCode: r=0.977 n=0.495  Limber+noRSD+HMCode: r=2.764 n=2.292
+   ib=0.3 baseline mean Om=0.31624 S8=0.83280 sigma=(0.00449,0.00258)  Limber: r=1.900 n=1.390  noRSD: r=2.189 n=1.690  HMCode: r=1.075 n=0.581  Limber+noRSD+HMCode: r=2.893 n=2.427
+   ib=0.4 baseline mean Om=0.31644 S8=0.83261 sigma=(0.00477,0.00255)  Limber: r=1.870 n=1.360  noRSD: r=2.106 n=1.603  HMCode: r=1.067 n=0.574  Limber+noRSD+HMCode: r=2.777 n=2.305
+   ib=0.5 baseline mean Om=0.31674 S8=0.83268 sigma=(0.00497,0.00262)  Limber: r=1.829 n=1.317  noRSD: r=2.039 n=1.534  HMCode: r=1.089 n=0.594  Limber+noRSD+HMCode: r=2.718 n=2.244
+   ib=0.1 baseline               combined (+0.000,+0.000)  1.txt:(+0.02,+0.22;w=0.25) 2.txt:(+0.09,-0.18;w=0.25) 3.txt:(+0.24,+0.20;w=0.25) 4.txt:(-0.36,-0.25;w=0.25)
+   ib=0.1 limber                 combined (-1.654,-0.367)  1.txt:(-1.67,-0.33;w=0.25) 2.txt:(-1.69,-0.43;w=0.25) 3.txt:(-1.62,-0.40;w=0.25) 4.txt:(-1.64,-0.30;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.157 2.txt:1.146 3.txt:1.103 4.txt:1.385
+   ib=0.1 noRSD                  combined (-1.964,-0.478)  1.txt:(-2.01,-0.49;w=0.25) 2.txt:(-2.04,-0.46;w=0.25) 3.txt:(-1.86,-0.52;w=0.25) 4.txt:(-1.95,-0.45;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.460 2.txt:1.463 3.txt:1.415 4.txt:1.722
+   ib=0.1 hmcode20               combined (-0.814,-0.790)  1.txt:(-0.80,-0.77;w=0.25) 2.txt:(-0.80,-0.85;w=0.25) 3.txt:(-0.82,-0.80;w=0.25) 4.txt:(-0.84,-0.75;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.414 2.txt:0.469 3.txt:0.402 4.txt:0.621
+   ib=0.1 limber_noRSD_hmcode20  combined (-2.707,-0.780)  1.txt:(-2.75,-0.69;w=0.25) 2.txt:(-2.70,-0.84;w=0.25) 3.txt:(-2.62,-0.78;w=0.25) 4.txt:(-2.76,-0.82;w=0.25)
+                                 n with baseline file dropped: 1.txt:2.195 2.txt:2.233 3.txt:2.178 4.txt:2.536
+   ib=0.2 baseline               combined (+0.000,+0.000)  1.txt:(+0.01,+0.17;w=0.25) 2.txt:(+0.11,-0.15;w=0.25) 3.txt:(+0.23,+0.23;w=0.25) 4.txt:(-0.36,-0.24;w=0.25)
+   ib=0.2 limber                 combined (-1.726,-0.348)  1.txt:(-1.73,-0.28;w=0.25) 2.txt:(-1.74,-0.44;w=0.25) 3.txt:(-1.71,-0.37;w=0.25) 4.txt:(-1.73,-0.30;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.245 2.txt:1.223 3.txt:1.183 4.txt:1.496
+   ib=0.2 noRSD                  combined (-1.997,-0.447)  1.txt:(-2.02,-0.47;w=0.25) 2.txt:(-2.10,-0.43;w=0.25) 3.txt:(-1.88,-0.47;w=0.25) 4.txt:(-1.98,-0.42;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.510 2.txt:1.499 3.txt:1.451 4.txt:1.794
+   ib=0.2 hmcode20               combined (-0.889,-0.757)  1.txt:(-0.86,-0.75;w=0.25) 2.txt:(-0.91,-0.84;w=0.25) 3.txt:(-0.90,-0.75;w=0.25) 4.txt:(-0.89,-0.68;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.450 2.txt:0.487 3.txt:0.410 4.txt:0.674
+   ib=0.2 limber_noRSD_hmcode20  combined (-2.719,-0.754)  1.txt:(-2.76,-0.68;w=0.25) 2.txt:(-2.70,-0.80;w=0.25) 3.txt:(-2.65,-0.74;w=0.25) 4.txt:(-2.77,-0.80;w=0.25)
+                                 n with baseline file dropped: 1.txt:2.223 2.txt:2.244 3.txt:2.175 4.txt:2.595
+   ib=0.3 baseline               combined (+0.000,+0.000)  1.txt:(-0.05,+0.10;w=0.25) 2.txt:(+0.19,-0.10;w=0.25) 3.txt:(+0.14,+0.16;w=0.25) 4.txt:(-0.28,-0.17;w=0.25)
+   ib=0.3 limber                 combined (-1.851,-0.357)  1.txt:(-1.85,-0.27;w=0.25) 2.txt:(-1.90,-0.45;w=0.25) 3.txt:(-1.79,-0.39;w=0.25) 4.txt:(-1.87,-0.32;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.387 2.txt:1.313 3.txt:1.342 4.txt:1.549
+   ib=0.3 noRSD                  combined (-2.137,-0.431)  1.txt:(-2.14,-0.48;w=0.25) 2.txt:(-2.26,-0.40;w=0.25) 3.txt:(-2.04,-0.46;w=0.25) 4.txt:(-2.11,-0.37;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.680 2.txt:1.611 3.txt:1.638 4.txt:1.862
+   ib=0.3 hmcode20               combined (-1.013,-0.739)  1.txt:(-1.01,-0.74;w=0.25) 2.txt:(-1.03,-0.81;w=0.25) 3.txt:(-1.01,-0.73;w=0.25) 4.txt:(-1.00,-0.68;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.564 2.txt:0.540 3.txt:0.529 4.txt:0.710
+   ib=0.3 limber_noRSD_hmcode20  combined (-2.861,-0.761)  1.txt:(-2.89,-0.67;w=0.25) 2.txt:(-2.87,-0.80;w=0.25) 3.txt:(-2.75,-0.74;w=0.25) 4.txt:(-2.94,-0.84;w=0.25)
+                                 n with baseline file dropped: 1.txt:2.397 2.txt:2.348 3.txt:2.368 4.txt:2.636
+   ib=0.4 baseline               combined (+0.000,+0.000)  1.txt:(-0.05,-0.01;w=0.25) 2.txt:(+0.22,-0.08;w=0.25) 3.txt:(+0.02,+0.10;w=0.25) 4.txt:(-0.19,-0.00;w=0.25)
+   ib=0.4 limber                 combined (-1.816,-0.315)  1.txt:(-1.79,-0.24;w=0.25) 2.txt:(-1.86,-0.42;w=0.25) 3.txt:(-1.79,-0.35;w=0.25) 4.txt:(-1.82,-0.25;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.346 2.txt:1.269 3.txt:1.357 4.txt:1.485
+   ib=0.4 noRSD                  combined (-2.046,-0.360)  1.txt:(-2.12,-0.41;w=0.25) 2.txt:(-2.17,-0.36;w=0.25) 3.txt:(-1.94,-0.39;w=0.25) 4.txt:(-1.96,-0.28;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.585 2.txt:1.511 3.txt:1.600 4.txt:1.736
+   ib=0.4 hmcode20               combined (-1.018,-0.700)  1.txt:(-1.00,-0.69;w=0.25) 2.txt:(-1.08,-0.76;w=0.25) 3.txt:(-0.99,-0.71;w=0.25) 4.txt:(-1.00,-0.63;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.579 2.txt:0.528 3.txt:0.550 4.txt:0.651
+   ib=0.4 limber_noRSD_hmcode20  combined (-2.740,-0.678)  1.txt:(-2.85,-0.60;w=0.25) 2.txt:(-2.78,-0.73;w=0.25) 3.txt:(-2.62,-0.64;w=0.25) 4.txt:(-2.71,-0.74;w=0.25)
+                                 n with baseline file dropped: 1.txt:2.275 2.txt:2.213 3.txt:2.296 4.txt:2.463
+   ib=0.5 baseline               combined (+0.000,+0.000)  1.txt:(-0.11,-0.08;w=0.25) 2.txt:(+0.05,-0.05;w=0.25) 3.txt:(+0.03,+0.08;w=0.25) 4.txt:(+0.03,+0.05;w=0.25)
+   ib=0.5 limber                 combined (-1.784,-0.322)  1.txt:(-1.78,-0.26;w=0.25) 2.txt:(-1.86,-0.40;w=0.25) 3.txt:(-1.70,-0.37;w=0.25) 4.txt:(-1.79,-0.26;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.365 2.txt:1.282 3.txt:1.328 4.txt:1.300
+   ib=0.5 noRSD                  combined (-1.995,-0.388)  1.txt:(-2.05,-0.44;w=0.25) 2.txt:(-2.10,-0.39;w=0.25) 3.txt:(-1.93,-0.44;w=0.25) 4.txt:(-1.89,-0.29;w=0.25)
+                                 n with baseline file dropped: 1.txt:1.584 2.txt:1.496 3.txt:1.545 4.txt:1.515
+   ib=0.5 hmcode20               combined (-1.036,-0.712)  1.txt:(-1.02,-0.71;w=0.25) 2.txt:(-1.09,-0.78;w=0.25) 3.txt:(-1.00,-0.65;w=0.25) 4.txt:(-1.04,-0.71;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.644 2.txt:0.581 3.txt:0.570 4.txt:0.586
+   ib=0.5 limber_noRSD_hmcode20  combined (-2.689,-0.679)  1.txt:(-2.79,-0.60;w=0.25) 2.txt:(-2.75,-0.77;w=0.25) 3.txt:(-2.57,-0.63;w=0.25) 4.txt:(-2.65,-0.72;w=0.25)
+                                 n with baseline file dropped: 1.txt:2.303 2.txt:2.202 3.txt:2.254 4.txt:2.223
+== Roman-Real
+   ib=0.1 baseline mean Om=0.31793 S8=0.83294 sigma=(0.00922,0.00447)  Limber+noRSD+HMCode: r=0.957 n=0.478
+   ib=0.2 baseline mean Om=0.31770 S8=0.83285 sigma=(0.00943,0.00451)  Limber+noRSD+HMCode: r=0.961 n=0.481
+   ib=0.3 baseline mean Om=0.31772 S8=0.83284 sigma=(0.00941,0.00450)  Limber+noRSD+HMCode: r=1.026 n=0.538
+   ib=0.4 baseline mean Om=0.31764 S8=0.83286 sigma=(0.00950,0.00454)  Limber+noRSD+HMCode: r=0.990 n=0.507
+   ib=0.5 baseline mean Om=0.31763 S8=0.83283 sigma=(0.00945,0.00453)  Limber+noRSD+HMCode: r=0.984 n=0.501
+   ib=0.1 baseline               combined (+0.000,+0.000)  1.txt:(+0.07,+0.01;w=0.14) 2.txt:(-0.01,+0.05;w=0.26) 3.txt:(-0.06,-0.02;w=0.13) 4.txt:(+0.00,-0.03;w=0.47)
+   ib=0.1 limber_noRSD_hmcode20  combined (-0.915,-0.767)  1.txt:(-0.86,-0.70;w=0.25) 2.txt:(-1.19,-1.01;w=0.25) 3.txt:(-0.69,-0.63;w=0.25) 4.txt:(-0.91,-0.73;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.479 2.txt:0.466 3.txt:0.486 4.txt:0.481
+   ib=0.2 baseline               combined (+0.000,+0.000)  1.txt:(+0.05,+0.00;w=0.14) 2.txt:(-0.02,+0.05;w=0.26) 3.txt:(+0.04,+0.01;w=0.13) 4.txt:(-0.01,-0.03;w=0.47)
+   ib=0.2 limber_noRSD_hmcode20  combined (-0.933,-0.737)  1.txt:(-0.87,-0.70;w=0.25) 2.txt:(-1.12,-0.90;w=0.25) 3.txt:(-0.82,-0.66;w=0.25) 4.txt:(-0.91,-0.68;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.483 2.txt:0.472 3.txt:0.478 4.txt:0.500
+   ib=0.3 baseline               combined (+0.000,+0.000)  1.txt:(+0.08,-0.00;w=0.14) 2.txt:(-0.05,+0.03;w=0.26) 3.txt:(+0.04,+0.01;w=0.13) 4.txt:(-0.01,-0.01;w=0.47)
+   ib=0.3 limber_noRSD_hmcode20  combined (-1.005,-0.757)  1.txt:(-1.02,-0.79;w=0.25) 2.txt:(-1.08,-0.82;w=0.25) 3.txt:(-0.95,-0.71;w=0.25) 4.txt:(-0.97,-0.70;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.533 2.txt:0.544 3.txt:0.537 4.txt:0.541
+   ib=0.4 baseline               combined (+0.000,+0.000)  1.txt:(+0.08,-0.03;w=0.14) 2.txt:(-0.09,+0.00;w=0.26) 3.txt:(+0.05,-0.01;w=0.13) 4.txt:(+0.01,+0.01;w=0.47)
+   ib=0.4 limber_noRSD_hmcode20  combined (-0.969,-0.736)  1.txt:(-1.00,-0.73;w=0.25) 2.txt:(-1.00,-0.79;w=0.25) 3.txt:(-0.91,-0.71;w=0.25) 4.txt:(-0.96,-0.71;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.503 2.txt:0.522 3.txt:0.506 4.txt:0.495
+   ib=0.5 baseline               combined (+0.000,+0.000)  1.txt:(+0.01,-0.06;w=0.14) 2.txt:(-0.06,+0.04;w=0.26) 3.txt:(+0.11,+0.08;w=0.13) 4.txt:(+0.00,-0.03;w=0.47)
+   ib=0.5 limber_noRSD_hmcode20  combined (-0.968,-0.716)  1.txt:(-1.05,-0.75;w=0.25) 2.txt:(-1.01,-0.80;w=0.25) 3.txt:(-0.85,-0.65;w=0.25) 4.txt:(-0.96,-0.67;w=0.25)
+                                 n with baseline file dropped: 1.txt:0.509 2.txt:0.508 3.txt:0.491 4.txt:0.500
+
 OLD r FOR EVERY COMBINATION OF CHAIN VERSIONS (ignore_rows 0.2)
   Roman-Harmonic  Baseline mean vs fiducial      r=0.1945 paper=0.18 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=-
   Roman-Harmonic  bias Limber                    r=1.0273 paper=0.75 no    base=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_baseline_mcmc_legacy test=/project/chihway/junzhou/cocoa_approx/Cocoa/projects/roman_fourier/chains/roman_lcdm_limber_mcmc_legacy

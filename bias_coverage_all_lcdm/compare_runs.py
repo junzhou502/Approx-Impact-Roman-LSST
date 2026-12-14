@@ -1,8 +1,14 @@
-"""Compare every number in results.json (plot.py) with notebook_run/results.json (plot.ipynb)."""
+"""Compare every number in two results.json files (e.g. plot.py vs notebook_run/ from plot.ipynb).
+
+Usage: python compare_runs.py A.json B.json [--subset]
+--subset: only the keys present in A are compared (B may contain additional keys), e.g. A = the
+results.json of an earlier commit and B = a rerun that added new sections.
+"""
 import json
 import math
 import sys
 
+SUBSET = '--subset' in sys.argv
 a = json.load(open(sys.argv[1]))
 b = json.load(open(sys.argv[2]))
 stats = dict(n=0, exact=0, max_abs=0.0, max_rel=0.0, mismatched_keys=[])
@@ -10,7 +16,7 @@ stats = dict(n=0, exact=0, max_abs=0.0, max_rel=0.0, mismatched_keys=[])
 
 def walk(x, y, path):
     if isinstance(x, dict) and isinstance(y, dict):
-        if set(x) != set(y):
+        if (not set(x) <= set(y)) if SUBSET else (set(x) != set(y)):
             stats['mismatched_keys'].append(path)
         for k in set(x) & set(y):
             walk(x[k], y[k], path + '/' + str(k))

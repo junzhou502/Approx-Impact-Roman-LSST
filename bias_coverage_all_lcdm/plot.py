@@ -20,7 +20,9 @@
 # 3. recomputes every bias with the user's coverage-calibrated metric
 #    $n=\sqrt2\,\mathrm{erf}^{-1}(1-e^{-r^2/2})$ (forward, reverse, and fiducial versions),
 #    at burn-in 0.2 and 0.3;
-# 4. cross-checks a subset with plain NumPy on the raw chain files.
+# 4. cross-checks a subset with plain NumPy on the raw chain files;
+# 5. adds robustness diagnostics: leave-one-chain-file-out ranges of every bias, an empirical
+#    (non-Gaussian) coverage version of each bias, and a burn-in trace (0.1-0.5) for the flagged cases.
 #
 # The chains are read in place from the other folders (`../<folder>/data/...`) and never modified:
 # getdist's pickle cache is pointed at this folder's gitignored `data/.getdist_cache/` (never the default
@@ -313,7 +315,7 @@ def count_rows(path):
 
 
 def chain_stats(task):
-    rel, ib = task
+    rel, ib, keep_d2 = task
     path = os.path.join(PLOTS, rel)
     cache = os.path.join(OUTDIR, 'data', '.getdist_cache', f'getdist-{getdist.__version__}_ignore{ib}')
     assert os.path.realpath(cache).startswith(os.path.realpath(os.path.join(OUTDIR, 'data')) + os.sep)
@@ -334,10 +336,15 @@ def chain_stats(task):
     offs = np.asarray(s.chain_offsets)
     if len(offs) != len(files) + 1:
         raise RuntimeError(f'{rel}: {len(offs) - 1} chain segments for {len(files)} files')
-    per = []
+    per, moments = [], []
+    shift = np.array([m[io], m[i8]])
     for k, (a, b) in enumerate(zip(offs[:-1], offs[1:])):
         w = s.weights[a:b]
         x = s.samples[a:b][:, [io, i8]]
+        xs = x - shift                  # per-file weighted moments about the combined mean (for leave-one-out)
+        moments.append(dict(file=os.path.basename(files[k]), W=float(w.sum()), Sx=(w @ xs).tolist(),
+                            Sxx=((xs.T * w) @ xs).tolist(), shift=shift.tolist(),
+                            mean=(shift + (w @ xs) / w.sum()).tolist()))
         y = s.samples[a:b][:, [io, isg]]
         mu = w @ x / w.sum()
         Cx = ((x - mu).T * w) @ (x - mu) / w.sum()
@@ -365,17 +372,26 @@ def chain_stats(task):
     for key_, pair in (('om_S8', 'fom_om_S8'), ('om_sigma8', 'fom_om_sigma8')):
         f = [q[pair] for q in per]
         out[f'per_file_spread_{key_}'] = float((max(f) - min(f)) / out[pair])
+    out['per_file_moments'] = moments
+    if keep_d2:                          # reference chains: keep d^2 (own mean, own C) for the empirical coverage
+        out['_d2'], out['_w'] = d2, np.array(w)
     if ib == IB0:
         out['rows_raw'] = [count_rows(fn) for fn in files]
     return out
 
 
+# extra burn-ins for the burn-in trace (section 8d): primary versions only
+TRACE_IB = [0.1, 0.2, 0.3, 0.4, 0.5]
+TRACE = {'lsst_real': CHAINS, 'roman_real': ['baseline', 'limber_noRSD_hmcode20']}
 tasks = []
 for s in SCENARIOS:
     for c in CHAINS:
         for vname, v in VERS[s][c].items():
-            for ib in BURNINS:
-                tasks.append((v['rep'], ib))
+            ibs = list(BURNINS)
+            if v['primary'] and c in TRACE.get(s, []):
+                ibs += [ib for ib in TRACE_IB if ib not in BURNINS]
+            for ib in ibs:
+                tasks.append((v['rep'], ib, c == 'baseline'))
 print(f'{len(tasks)} getdist loads on {NPROC} processes')
 t1 = time.time()
 with Pool(NPROC) as pool:
@@ -614,6 +630,155 @@ for s in SCENARIOS:
                   f"{o['gauss_cover_1sig']:6.3f} {o['gauss_cover_2sig']:6.3f}")
 
 # %% [markdown]
+# ### 8b. Leave-one-chain-file-out range of every bias
+#
+# Analogous to the per-file FoM spread: each bias is recomputed with one chain file removed
+# (after burn-in), once for every file of the reference (baseline) chain and separately for every file of
+# the test chain. The mean and covariance of the remaining files are combined exactly from per-file
+# weighted moments. The reported range is [min, max] of $n$ over the dropped files. Fiducial biases:
+# drop each file of the chain itself.
+
+# %%
+def combine(moms, idx):
+    """Weighted mean and covariance of the files idx from their moments about a common shift."""
+    W = sum(moms[k]['W'] for k in idx)
+    Sx = sum(np.array(moms[k]['Sx']) for k in idx)
+    Sxx = sum(np.array(moms[k]['Sxx']) for k in idx)
+    a = Sx / W
+    return np.array(moms[0]['shift']) + a, Sxx / W - np.outer(a, a)
+
+
+# sanity: all files together reproduce the getdist mean and covariance
+for (rel, kib), o in STATS.items():
+    mu_c, C_c = combine(o['per_file_moments'], range(len(o['per_file_moments'])))
+    assert np.allclose(mu_c, mu2(o), rtol=0, atol=1e-12) and np.allclose(C_c, o['cov_om_S8'], rtol=1e-9, atol=0), rel
+
+
+def loo_bias(b, t):
+    """n with one file of the baseline b (or of the test t) dropped; forward metric (C_base)."""
+    Mb, Mt = b['per_file_moments'], t['per_file_moments']
+    mt, mb, Cb = mu2(t), mu2(b), np.array(b['cov_om_S8'])
+    drop_b, drop_t = [], []
+    for k in range(len(Mb)):
+        m_k, C_k = combine(Mb, [j for j in range(len(Mb)) if j != k])
+        drop_b.append(n_of(r_of(mt - m_k, C_k)))
+    for k in range(len(Mt)):
+        m_k, _ = combine(Mt, [j for j in range(len(Mt)) if j != k])
+        drop_t.append(n_of(r_of(m_k - mb, Cb)))
+    return dict(n_drop_baseline_file=drop_b, n_drop_test_file=drop_t,
+                range_drop_baseline=[min(drop_b), max(drop_b)], range_drop_test=[min(drop_t), max(drop_t)],
+                range_all=[min(drop_b + drop_t), max(drop_b + drop_t)])
+
+
+def loo_fid(s, o):
+    M = o['per_file_moments']
+    f = np.array([FID[s]['omegam'], FID[s]['S8']])
+    d = []
+    for k in range(len(M)):
+        m_k, C_k = combine(M, [j for j in range(len(M)) if j != k])
+        d.append(n_of(r_of(f - m_k, C_k)))
+    return dict(n_drop_file=d, range=[min(d), max(d)])
+
+
+LOO = {}
+for s in SCENARIOS:
+    LOO[s] = {'bias': {}, 'fiducial': {}}
+    for c in APPROX:
+        LOO[s]['bias'][c] = {key(ib): loo_bias(st(s, 'baseline', ib), st(s, c, ib)) for ib in BURNINS}
+    for c in CHAINS:
+        LOO[s]['fiducial'][c] = {key(ib): loo_fid(s, st(s, c, ib)) for ib in BURNINS}
+    print(f'== {LABEL[s]}  leave-one-file-out n range (ignore_rows 0.2)')
+    for c in APPROX:
+        e, n0 = LOO[s]['bias'][c]['0.2'], BIAS[s][c]['0.2']['n_fwd']
+        print(f"   {APPROX_LABEL[c]:22s} n={n0:.3f}  drop baseline file [{e['range_drop_baseline'][0]:.3f}, "
+              f"{e['range_drop_baseline'][1]:.3f}]  drop test file [{e['range_drop_test'][0]:.3f}, {e['range_drop_test'][1]:.3f}]")
+    e = LOO[s]['fiducial']['baseline']['0.2']
+    print(f"   {'fiducial vs baseline':22s} n={FIDB[s]['baseline']['0.2']['n']:.3f}  drop baseline file "
+          f"[{e['range'][0]:.3f}, {e['range'][1]:.3f}]")
+
+# %% [markdown]
+# ### 8c. Empirical (non-Gaussian) coverage of each forward bias
+#
+# Diagnostic only; $n$ stays the headline. For a forward bias with distance $r$, $F$ = weighted fraction of
+# the **baseline** samples whose Mahalanobis distance from the baseline mean (with $C_\mathrm{base}$) is
+# below $r$, i.e. the actual posterior mass inside the ellipse through the test mean;
+# $n_\mathrm{emp}=\sqrt2\,\mathrm{erf}^{-1}(F)$. For a Gaussian posterior $F = 1-e^{-r^2/2}$ and
+# $n_\mathrm{emp}=n$. The same for the fiducial point vs the baseline.
+
+# %%
+def n_emp(b, r):
+    F = float(b['_w'][b['_d2'] < r * r].sum() / b['_w'].sum())
+    return dict(F=F, P_gauss=float(-np.expm1(-r * r / 2)),
+                n_emp=float(np.sqrt(2.0) * erfinv(F)) if F < 1 else float('inf'))
+
+
+NEMP = {}
+for s in SCENARIOS:
+    NEMP[s] = {'bias': {}, 'fiducial': {}}
+    for ib in BURNINS:
+        b = st(s, 'baseline', ib)
+        for c in APPROX:
+            e = n_emp(b, BIAS[s][c][key(ib)]['r_old'])
+            e['n'] = BIAS[s][c][key(ib)]['n_fwd']
+            NEMP[s]['bias'].setdefault(c, {})[key(ib)] = e
+        e = n_emp(b, FIDB[s]['baseline'][key(ib)]['r'])
+        e['n'] = FIDB[s]['baseline'][key(ib)]['n']
+        NEMP[s]['fiducial'][key(ib)] = e
+    print(f'== {LABEL[s]}  n (Gaussian) vs n_emp (baseline samples), ignore_rows 0.2')
+    for c in APPROX:
+        e = NEMP[s]['bias'][c]['0.2']
+        print(f"   {APPROX_LABEL[c]:22s} n={e['n']:.3f}  n_emp={e['n_emp']:.3f}  (P={e['P_gauss']:.4f}, F={e['F']:.4f})")
+    e = NEMP[s]['fiducial']['0.2']
+    print(f"   {'fiducial vs baseline':22s} n={e['n']:.3f}  n_emp={e['n_emp']:.3f}  (P={e['P_gauss']:.4f}, F={e['F']:.4f})")
+
+# %% [markdown]
+# ### 8d. Burn-in trace for the flagged cases (Rubin-Real, Roman-Real Limber+noRSD+HMCode)
+#
+# For `ignore_rows` = 0.1 ... 0.5: the baseline combined mean, the bias $r$ and $n$ of each traced
+# approximation, the combined mean and the mean of every chain file of every traced chain, all in units of
+# the baseline marginal $\sigma$ at the same burn-in (relative to the baseline combined mean), the weight
+# fraction of each file, and the bias with one **baseline** file dropped (which file drives a shift).
+# Reported only; the burn-in convention (0.2) is not changed here.
+
+# %%
+TRACE_OUT = {}
+for s, chains in TRACE.items():
+    TRACE_OUT[s] = {}
+    for ib in TRACE_IB:
+        b = st(s, 'baseline', ib)
+        mb = mu2(b)
+        sig = np.sqrt(np.diag(b['cov_om_S8']))
+        e = dict(baseline_mean=mb.tolist(), baseline_sigma=sig.tolist(), chains={})
+        for c in chains:
+            o = st(s, c, ib)
+            M = o['per_file_moments']
+            W = sum(q['W'] for q in M)
+            ce = dict(mean_in_base_sigma=((mu2(o) - mb) / sig).tolist(),
+                      file_mean_in_base_sigma={q['file']: ((np.array(q['mean']) - mb) / sig).tolist() for q in M},
+                      file_weight_fraction={q['file']: q['W'] / W for q in M})
+            if c != 'baseline':
+                bb = bias_block(b, o)
+                ce.update(r=bb['r_old'], n=bb['n_fwd'],
+                          n_drop_baseline_file=dict(zip([q['file'] for q in b['per_file_moments']],
+                                                        loo_bias(b, o)['n_drop_baseline_file'])))
+            e['chains'][c] = ce
+        TRACE_OUT[s][key(ib)] = e
+    print(f'== {LABEL[s]} burn-in trace')
+    for ib in TRACE_IB:
+        e = TRACE_OUT[s][key(ib)]
+        line = f"   ib={ib:.1f} base mean Om={e['baseline_mean'][0]:.5f} S8={e['baseline_mean'][1]:.5f}"
+        for c in chains[1:]:
+            line += f"  {APPROX_LABEL[c]} n={e['chains'][c]['n']:.3f}"
+        print(line)
+    for ib in (0.2, 0.3):
+        e = TRACE_OUT[s][key(ib)]
+        for c in chains:
+            fm = e['chains'][c]['file_mean_in_base_sigma']
+            print(f"   ib={ib:.1f} {c:22s} combined (dOm,dS8)/sig_base=({e['chains'][c]['mean_in_base_sigma'][0]:+.3f},"
+                  f"{e['chains'][c]['mean_in_base_sigma'][1]:+.3f})  files: " +
+                  ' '.join(f"{f}:({v[0]:+.2f},{v[1]:+.2f})" for f, v in fm.items()))
+
+# %% [markdown]
 # ## 9. Independent NumPy recomputation
 #
 # For each scenario, the baseline and the `Limber+noRSD+HMCode` chains of the primary version are read
@@ -754,6 +919,7 @@ RESULTS = dict(
     fom_setting_search=FOM_SEARCH, candidates_old_r=CANDIDATES, notebook_fiducial_0p107=NB0107,
     numpy_check=NUMPY_CHECK, numpy_check_ok=NUMPY_OK, convergence=CONV,
     missing_originals=sorted(set(missing_orig)),
+    leave_one_file_out=LOO, n_empirical=NEMP, burnin_trace=TRACE_OUT,
 )
 with open(os.path.join(RUNDIR, 'results.json'), 'w') as f:
     json.dump(RESULTS, f, indent=1, sort_keys=True)
@@ -814,6 +980,40 @@ L.append('')
 L.append(f'BURN-IN FLAGS (|dn|>0.05, |dFoM|>half per-file spread): {len(FLAGS)}')
 for f in FLAGS:
     L.append('  ' + json.dumps(f, sort_keys=True))
+L.append('')
+L.append('LEAVE-ONE-CHAIN-FILE-OUT RANGE OF n (forward metric; [min,max] over dropped files) and EMPIRICAL COVERAGE')
+L.append('n_emp = sqrt2 erfinv(F), F = weighted fraction of baseline samples with d^2(C_base, baseline mean) < r^2 (diagnostic only)')
+for s in SCENARIOS:
+    L.append(f'== {LABEL[s]}')
+    L.append(f"   {'case':22s} {'ib':>3s} {'n':>6s} {'drop-base range':>17s} {'drop-test range':>17s} {'n_emp':>6s}")
+    for ib in BURNINS:
+        for c in APPROX:
+            e, ne = LOO[s]['bias'][c][key(ib)], NEMP[s]['bias'][c][key(ib)]
+            L.append(f"   {APPROX_LABEL[c]:22s} {ib:3.1f} {BIAS[s][c][key(ib)]['n_fwd']:6.3f} "
+                     f"[{e['range_drop_baseline'][0]:6.3f},{e['range_drop_baseline'][1]:6.3f}] "
+                     f"[{e['range_drop_test'][0]:6.3f},{e['range_drop_test'][1]:6.3f}] {ne['n_emp']:6.3f}")
+        e, ne = LOO[s]['fiducial']['baseline'][key(ib)], NEMP[s]['fiducial'][key(ib)]
+        L.append(f"   {'fiducial vs baseline':22s} {ib:3.1f} {FIDB[s]['baseline'][key(ib)]['n']:6.3f} "
+                 f"[{e['range'][0]:6.3f},{e['range'][1]:6.3f}] {'':17s} {ne['n_emp']:6.3f}")
+L.append('')
+L.append('BURN-IN TRACE (primary versions; means relative to the baseline combined mean, in baseline marginal sigma)')
+for s, chains in TRACE.items():
+    L.append(f'== {LABEL[s]}')
+    for ib in TRACE_IB:
+        e = TRACE_OUT[s][key(ib)]
+        L.append(f"   ib={ib:.1f} baseline mean Om={e['baseline_mean'][0]:.5f} S8={e['baseline_mean'][1]:.5f} "
+                 f"sigma=({e['baseline_sigma'][0]:.5f},{e['baseline_sigma'][1]:.5f})  " +
+                 '  '.join(f"{APPROX_LABEL[c]}: r={e['chains'][c]['r']:.3f} n={e['chains'][c]['n']:.3f}" for c in chains[1:]))
+    for ib in TRACE_IB:
+        e = TRACE_OUT[s][key(ib)]
+        for c in chains:
+            ce = e['chains'][c]
+            L.append(f"   ib={ib:.1f} {c:22s} combined ({ce['mean_in_base_sigma'][0]:+.3f},{ce['mean_in_base_sigma'][1]:+.3f})  "
+                     + ' '.join(f"{f}:({v[0]:+.2f},{v[1]:+.2f};w={ce['file_weight_fraction'][f]:.2f})"
+                                for f, v in ce['file_mean_in_base_sigma'].items()))
+            if c != 'baseline':
+                L.append(f"   {'':6s} {'':22s} n with baseline file dropped: " +
+                         ' '.join(f"{f}:{v:.3f}" for f, v in ce['n_drop_baseline_file'].items()))
 L.append('')
 L.append('OLD r FOR EVERY COMBINATION OF CHAIN VERSIONS (ignore_rows 0.2)')
 for s in SCENARIOS:
