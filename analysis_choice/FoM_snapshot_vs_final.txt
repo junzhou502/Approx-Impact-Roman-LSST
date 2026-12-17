@@ -1,0 +1,46 @@
+# Analysis-choice FoM figure (paper L761): pre-final snapshot chains vs final chains
+# job 65313855; cells 0,1,2,4 of plot.ipynb run unchanged (kernel plot_dist, getdist 1.7.5, matplotlib 3.10.8); burn-in 0.2 per chain file; 68% limits
+# FoM = 1/sqrt(det Cov) as in cell 4 (the figure uses (Omega_m, sigma_8)); dFoM = % vs the baseline LSST x DES-like
+
+setup              chains       rows               Om mean [68%]               s8 mean [68%]               S8 mean [68%] FoM(Om,s8)   dFoM% FoM(Om,S8)   dFoM%  fid n
+LSSTxDES-like      snapshot   507244 0.31768 [0.30831,0.32698] 0.80958 [0.79955,0.81952] 0.83286 [0.82835,0.83735]    29865.2   +0.00    29068.3   +0.00  0.038
+LSSTxDES-like      final      511066 0.31770 [0.30835,0.32696] 0.80955 [0.79956,0.81950] 0.83285 [0.82835,0.83732]    29925.8   +0.00    29127.1   +0.00  0.039
+LESxDES-like       snapshot   207969 0.31746 [0.30877,0.32468] 0.80978 [0.80224,0.81848] 0.83284 [0.82893,0.83682]    41819.4  +40.03    40518.2  +39.39  0.046
+LESxDES-like       final      237770 0.31709 [0.30886,0.32427] 0.81018 [0.80267,0.81838] 0.83278 [0.82874,0.83674]    42929.1  +43.45    41680.3  +43.10  0.035
+E21xDES-like       snapshot   207998 0.31701 [0.30898,0.32485] 0.81028 [0.80248,0.81852] 0.83277 [0.82836,0.83722]    38406.1  +28.60    37341.9  +28.46  0.030
+E21xDES-like       final      207998 0.31701 [0.30898,0.32485] 0.81028 [0.80248,0.81852] 0.83277 [0.82836,0.83722]    38406.1  +28.34    37341.9  +28.20  0.030
+LSSTxSRD-like      snapshot   320825 0.31726 [0.30959,0.32486] 0.81010 [0.80237,0.81730] 0.83293 [0.82908,0.83658]    53321.6  +78.54    52017.3  +78.95  0.045
+LSSTxSRD-like      final      370485 0.31718 [0.30963,0.32455] 0.81017 [0.80297,0.81749] 0.83290 [0.82905,0.83652]    53964.2  +80.33    52633.1  +80.70  0.043
+LESxSRD-like       snapshot   225957 0.31721 [0.30989,0.32441] 0.81017 [0.80320,0.81720] 0.83295 [0.82907,0.83650]    56709.5  +89.88    55248.2  +90.06  0.044
+LESxSRD-like       final      241273 0.31725 [0.30986,0.32450] 0.81010 [0.80313,0.81719] 0.83292 [0.82904,0.83647]    56248.1  +87.96    54773.9  +88.05  0.048
+E21xSRD-like       snapshot   224783 0.31666 [0.30918,0.32395] 0.81055 [0.80325,0.81776] 0.83262 [0.82896,0.83625]    56650.6  +89.69    55300.9  +90.24  0.045
+E21xSRD-like       final      224783 0.31666 [0.30918,0.32395] 0.81055 [0.80325,0.81776] 0.83262 [0.82896,0.83625]    56650.6  +89.30    55300.9  +89.86  0.045
+
+Change snapshot -> final (FoM in %, dFoM in percentage points, mean shifts in units of the final marginal sd):
+  LSSTxDES-like      FoM(Om,s8)  +0.20%   dFoM  +0.00 pts   shift omegam +0.001 sigma8 -0.003 S8 -0.003
+  LESxDES-like       FoM(Om,s8)  +2.65%   dFoM  +3.42 pts   shift omegam -0.048 sigma8 +0.051 S8 -0.017
+  E21xDES-like       FoM(Om,s8)  +0.00%   dFoM  -0.26 pts   shift omegam +0.000 sigma8 +0.000 S8 +0.000   (unchanged chain)
+  LSSTxSRD-like      FoM(Om,s8)  +1.21%   dFoM  +1.79 pts   shift omegam -0.011 sigma8 +0.010 S8 -0.008
+  LESxSRD-like       FoM(Om,s8)  -0.81%   dFoM  -1.93 pts   shift omegam +0.005 sigma8 -0.010 S8 -0.007
+  E21xSRD-like       FoM(Om,s8)  +0.00%   dFoM  -0.38 pts   shift omegam +0.000 sigma8 +0.000 S8 +0.000   (unchanged chain)
+
+Per-chain-file FoM(Om,s8) of the final chains (burn-in 0.2 per file) and spread = (max-min)/combined:
+  LSSTxDES-like        29554.8   31514.6   27962.4   29981.5   spread 0.119   (Om,S8 spread 0.112)
+  LESxDES-like         44418.9   43993.2   39890.8   45693.7   spread 0.135   (Om,S8 spread 0.151)
+  E21xDES-like         36950.7   35605.5   39583.6   43232.4   spread 0.199   (Om,S8 spread 0.195)
+  LSSTxSRD-like        56756.2   54842.3   53033.0   52028.3   spread 0.088   (Om,S8 spread 0.084)
+  LESxSRD-like         59399.0   54581.2   58216.9   55179.2   spread 0.086   (Om,S8 spread 0.076)
+  E21xSRD-like         61695.3   53583.4   58577.1   54295.2   spread 0.143   (Om,S8 spread 0.141)
+Per-chain-file FoM(Om,s8) of the snapshot chains, for reference:
+  LSSTxDES-like        29349.6   31311.1   28166.1   29950.1   spread 0.105
+  LESxDES-like         45112.6   44477.4   36840.3   45883.8   spread 0.216
+  E21xDES-like         36950.7   35605.5   39583.6   43232.4   spread 0.199
+  LSSTxSRD-like        55883.6   53614.0   50824.9   53836.3   spread 0.095
+  LESxSRD-like         60457.6   54895.1   58604.2   55096.1   spread 0.098
+  E21xSRD-like         61695.3   53583.4   58577.1   54295.2   spread 0.143
+
+check unchanged_chains_identical: True
+check snapshot_rerun_pdf_equals_paper_pdf_except_CreationDate: True
+check finite: True
+
+COMPARE_RESULT: OK
